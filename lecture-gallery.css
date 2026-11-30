@@ -2,7 +2,7 @@
 .institutional .lecture-gallery{background:#f2f6f6;border-bottom:1px solid var(--line);scroll-margin-top:100px}
 .institutional .lecture-gallery .section-head{margin-bottom:34px}
 .institutional .lecture-gallery .section-head h2{max-width:620px}
-.institutional .lecture-record-top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:30px;align-items:start}
+.institutional .lecture-record-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;align-items:start}
 .institutional .lecture-record-card,.institutional .lecture-record-event{min-width:0;margin:0;background:#fff;border:1px solid var(--line)}
 .institutional .lecture-record-card>.media-image,.institutional .lecture-overseas-pair>.media-image{display:flex;width:100%;aspect-ratio:4/3;align-items:center;justify-content:center;overflow:hidden;background:#e8eeee}
 .institutional .lecture-record-card>.media-image img,.institutional .lecture-overseas-pair>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
