@@ -121,3 +121,401 @@
  .institutional .education-foundation .education-foundation-inner{grid-template-columns:minmax(0,1fr);gap:25px}
  .institutional .education-foundation-inner .wide-visual{padding:13px}
 }
+
+
+/* Course identity and readable process diagrams. Scoped to the education page. */
+.institutional.page-education .course-overview-link,
+.institutional.page-education .course-model-card {
+  --course-accent:#246b66;
+  --course-soft:#eef6f3;
+  --course-line:#cadfd9;
+}
+.institutional.page-education .course-overview-link[href="#course-model-ai"],
+.institutional.page-education #course-model-ai {
+  --course-accent:#2f5078;
+  --course-soft:#f0f4f9;
+  --course-line:#cedae8;
+}
+.institutional.page-education .course-overview-link[href="#course-model-business"],
+.institutional.page-education #course-model-business {
+  --course-accent:#246b66;
+  --course-soft:#eef6f3;
+  --course-line:#cadfd9;
+}
+.institutional.page-education .course-overview-link[href="#course-model-lifecare"],
+.institutional.page-education #course-model-lifecare {
+  --course-accent:#306d91;
+  --course-soft:#eff6fa;
+  --course-line:#ccdee9;
+}
+.institutional.page-education .course-overview-link[href="#course-model-marketing"],
+.institutional.page-education #course-model-marketing {
+  --course-accent:#71576f;
+  --course-soft:#f7f2f6;
+  --course-line:#dfd1dd;
+}
+.institutional.page-education .course-overview-link[href="#course-model-trust"],
+.institutional.page-education #course-model-trust {
+  --course-accent:#89682e;
+  --course-soft:#faf6ed;
+  --course-line:#e5d9c1;
+}
+
+/* Matching course numbers and icon badges make the overview easier to scan. */
+.institutional.page-education .course-overview {
+  gap:16px;
+  margin-bottom:44px;
+}
+.institutional.page-education .course-overview-link {
+  border:1px solid var(--course-line);
+  border-top:4px solid var(--course-accent);
+  border-radius:6px;
+  padding:19px 17px 17px;
+  box-shadow:0 2px 6px #18344205;
+}
+.institutional.page-education .course-overview-link:hover,
+.institutional.page-education .course-overview-link.is-current {
+  border-color:var(--course-accent);
+  box-shadow:0 5px 16px #18344212;
+}
+.institutional.page-education .course-overview-top { margin-bottom:15px; }
+.institutional.page-education .course-overview-number {
+  color:var(--course-accent);
+  font-size:1.625rem;
+  font-weight:750;
+  letter-spacing:-.04em;
+  line-height:1.2;
+  font-variant-numeric:tabular-nums;
+}
+.institutional.page-education .course-overview-icon {
+  width:42px;
+  height:42px;
+  padding:8px;
+  border:1px solid var(--course-line);
+  border-radius:6px;
+  color:var(--course-accent);
+  background:var(--course-soft);
+}
+.institutional.page-education .course-overview-link strong {
+  font-size:1rem;
+  line-height:1.6;
+}
+.institutional.page-education .course-overview-domain {
+  font-size:.875rem;
+  line-height:1.7;
+}
+.institutional.page-education .course-overview-action {
+  color:var(--course-accent);
+  font-size:.875rem;
+  padding-top:17px;
+}
+.institutional.page-education .course-overview-planned .course-overview-icon,
+.institutional.page-education .course-overview-planned .course-overview-action {
+  color:var(--course-accent);
+}
+
+/* The course body retains its original white, editorial layout. */
+.institutional.page-education .course-model-grid { gap:38px; }
+.institutional.page-education .course-model-card {
+  border:1px solid var(--course-line);
+  border-left:5px solid var(--course-accent);
+  border-radius:8px;
+  padding:29px 29px 0;
+  box-shadow:0 4px 14px #18344207;
+}
+.institutional.page-education .course-model-card:target {
+  border-color:var(--course-accent);
+  box-shadow:0 0 0 1px var(--course-line),0 4px 14px #18344207;
+}
+.institutional.page-education .course-model-meta { gap:12px; margin-bottom:18px; }
+.institutional.page-education .course-model-symbol {
+  flex-basis:46px;
+  width:46px;
+  height:46px;
+  padding:9px;
+  border:1px solid var(--course-line);
+  border-radius:7px;
+  color:var(--course-accent);
+  background:var(--course-soft);
+}
+.institutional.page-education .course-model-number {
+  color:var(--course-accent);
+  font-size:1.875rem;
+  font-weight:750;
+  letter-spacing:-.045em;
+  line-height:1.2;
+  font-variant-numeric:tabular-nums;
+}
+.institutional.page-education .course-model-status {
+  padding:5px 9px;
+  border-radius:4px;
+  color:var(--course-accent);
+  background:var(--course-soft);
+  font-size:.875rem;
+}
+.institutional.page-education .course-model-planned .course-model-symbol,
+.institutional.page-education .course-model-planned .course-model-status {
+  color:var(--course-accent);
+  background:var(--course-soft);
+}
+.institutional.page-education .course-model-header h3 {
+  font-size:1.625rem;
+  line-height:1.5;
+  margin-bottom:14px;
+}
+.institutional.page-education .course-model-header>p {
+  font-size:1rem;
+  line-height:1.85;
+}
+.institutional.page-education .course-model-facts { gap:18px; }
+.institutional.page-education .course-model-facts>div { border-color:var(--course-line); }
+.institutional.page-education .course-model-facts dt {
+  color:var(--course-accent);
+  font-size:.875rem;
+  margin-bottom:9px;
+}
+.institutional.page-education .course-model-facts dd {
+  font-size:1rem;
+  line-height:1.85;
+}
+.institutional.page-education .course-model-facts .course-model-deliverables {
+  padding:16px 17px;
+  border:1px solid var(--course-line);
+  border-left:3px solid var(--course-accent);
+  border-radius:5px;
+  background:var(--course-soft);
+}
+
+/* Existing native disclosures stay open by default; their labels frame the process. */
+.institutional.page-education .course-model-disclosure {
+  margin-top:28px;
+  border-top-color:var(--course-line);
+}
+.institutional.page-education .course-model-disclosure>summary {
+  gap:12px;
+  min-height:64px;
+  padding:17px 0;
+  color:var(--course-accent);
+  font-size:1rem;
+}
+.institutional.page-education .course-process-label {
+  font-size:1rem;
+  font-weight:700;
+}
+.institutional.page-education .course-summary-kind {
+  font-size:.875rem;
+  line-height:1.6;
+}
+.institutional.page-education .course-toggle-action {
+  flex:0 0 auto;
+  color:var(--muted);
+  font-size:.875rem;
+  font-weight:500;
+}
+.institutional.page-education .course-model-disclosure>summary::after {
+  color:var(--course-accent);
+  font-size:20px;
+}
+.institutional.page-education .course-model-details-content { padding:5px 0 27px; }
+
+/* Numbered stage tiles. CSS-only connectors remain decorative to assistive tools. */
+.institutional.page-education .course-model-flow {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:24px;
+}
+.institutional.page-education .course-model-flow-three {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.institutional.page-education .course-model-flow li {
+  position:relative;
+  min-width:0;
+  padding:19px 17px 20px;
+  border:1px solid var(--course-line);
+  border-top:3px solid var(--course-accent);
+  border-radius:6px;
+  background:var(--course-soft);
+}
+.institutional.page-education .course-model-flow li:last-child {
+  border-color:var(--course-accent);
+  background:#fff;
+}
+.institutional.page-education .course-model-flow li:not(:last-child)::before {
+  content:"";
+  position:absolute;
+  right:-20px;
+  top:38px;
+  width:16px;
+  height:2px;
+  background:var(--course-accent);
+}
+.institutional.page-education .course-model-flow li:not(:last-child)::after {
+  content:"";
+  display:block;
+  position:absolute;
+  right:-20px;
+  top:35px;
+  width:7px;
+  height:7px;
+  border-top:2px solid var(--course-accent);
+  border-right:2px solid var(--course-accent);
+  transform:rotate(45deg);
+}
+.institutional.page-education .course-step-number {
+  width:38px;
+  height:38px;
+  margin-bottom:16px;
+  border-radius:50%;
+  color:#fff;
+  background:var(--course-accent);
+  font-size:1rem;
+  font-weight:750;
+  font-variant-numeric:tabular-nums;
+}
+.institutional.page-education .course-step-icon {
+  position:absolute;
+  top:23px;
+  right:17px;
+  display:flex;
+  width:27px;
+  height:27px;
+  align-items:center;
+  justify-content:center;
+  color:var(--course-accent);
+}
+.institutional.page-education .course-step-icon svg {
+  display:block;
+  width:100%;
+  height:100%;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.65;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.institutional.page-education .course-model-flow h4 {
+  font-size:1.0625rem;
+  line-height:1.6;
+  margin:0 0 10px;
+  color:var(--ink);
+}
+.institutional.page-education .course-model-flow p {
+  font-size:1rem;
+  line-height:1.85;
+  color:var(--muted);
+}
+.institutional.page-education .course-time-example {
+  background:#f8fafb;
+  border-color:var(--course-line);
+  border-radius:5px;
+}
+.institutional.page-education .course-time-example h4,
+.institutional.page-education .course-model-expertise h4 {
+  color:var(--course-accent);
+  font-size:.875rem;
+}
+.institutional.page-education .course-time-example strong { font-size:1rem; }
+.institutional.page-education .course-time-example li>span,
+.institutional.page-education .course-model-expertise>p { font-size:1rem; }
+.institutional.page-education .course-model-note,
+.institutional.page-education .course-model-research-link { font-size:.875rem; }
+.institutional.page-education .course-model-expertise li {
+  font-size:.875rem;
+  border-color:var(--course-line);
+  border-radius:4px;
+  background:var(--course-soft);
+}
+.institutional.page-education .course-back-link {
+  color:var(--course-accent);
+  font-size:.875rem;
+  min-height:44px;
+  margin-top:16px;
+}
+
+@media(max-width:1100px) {
+  .institutional.page-education .course-overview { gap:12px; }
+  .institutional.page-education .course-overview-link { padding:17px 14px 15px; }
+  .institutional.page-education .course-model-card { padding:26px 25px 0; column-gap:26px; }
+  .institutional.page-education .course-model-flow { gap:22px; }
+  .institutional.page-education .course-model-flow li { padding:18px 14px; }
+  .institutional.page-education .course-step-icon { right:14px; }
+}
+
+/* A single vertical sequence avoids a misleading two-row arrow path on tablets. */
+@media(max-width:900px) {
+  .institutional.page-education .course-model-card { gap:24px; }
+  .institutional.page-education .course-model-disclosure { margin-top:0; }
+  .institutional.page-education .course-model-flow,
+  .institutional.page-education .course-model-flow-three {
+    grid-template-columns:minmax(0,1fr);
+    gap:19px;
+    padding-left:8px;
+  }
+  .institutional.page-education .course-model-flow li {
+    margin-left:22px;
+    padding:19px 19px 20px 32px;
+    border-top-width:1px;
+  }
+  .institutional.page-education .course-step-number {
+    position:absolute;
+    left:-22px;
+    top:18px;
+    margin:0;
+  }
+  .institutional.page-education .course-step-icon { top:20px; right:18px; width:25px; height:25px; }
+  .institutional.page-education .course-model-flow h4 { padding-right:34px; }
+  .institutional.page-education .course-model-flow li:not(:last-child)::before {
+    left:-4px;
+    right:auto;
+    top:57px;
+    bottom:-37px;
+    width:2px;
+    height:auto;
+    background:var(--course-line);
+  }
+  .institutional.page-education .course-model-flow li:not(:last-child)::after {
+    display:block;
+    left:-7px;
+    right:auto;
+    top:auto;
+    bottom:-13px;
+    width:7px;
+    height:7px;
+    border-top:0;
+    border-right:2px solid var(--course-accent);
+    border-bottom:2px solid var(--course-accent);
+    transform:rotate(45deg);
+  }
+}
+
+@media(max-width:600px) {
+  .institutional.page-education .course-overview { gap:12px; margin-bottom:32px; }
+  .institutional.page-education .course-overview-link { padding:15px 13px 14px; }
+  .institutional.page-education .course-overview-top { margin-bottom:12px; }
+  .institutional.page-education .course-overview-number { font-size:1.5rem; }
+  .institutional.page-education .course-overview-icon { width:38px; height:38px; padding:7px; }
+  .institutional.page-education .course-overview-link strong { font-size:1rem; }
+  .institutional.page-education .course-overview-domain { font-size:.875rem; margin-top:7px; }
+  .institutional.page-education .course-overview-action { font-size:.875rem; padding-top:14px; }
+  .institutional.page-education .course-model-grid { gap:29px; }
+  .institutional.page-education .course-model-card { padding:23px 18px 0; gap:21px; border-radius:6px; }
+  .institutional.page-education .course-model-meta { gap:10px; margin-bottom:16px; }
+  .institutional.page-education .course-model-symbol { flex-basis:40px; width:40px; height:40px; padding:8px; }
+  .institutional.page-education .course-model-number { font-size:1.75rem; }
+  .institutional.page-education .course-model-status { font-size:.875rem; padding:4px 7px; }
+  .institutional.page-education .course-model-header h3 { font-size:1.5rem; line-height:1.5; }
+  .institutional.page-education .course-model-header>p { font-size:1rem; }
+  .institutional.page-education .course-model-facts { gap:17px; }
+  .institutional.page-education .course-model-facts dd { font-size:1rem; }
+  .institutional.page-education .course-model-facts .course-model-deliverables { padding:14px 15px; }
+  .institutional.page-education .course-model-disclosure>summary { display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:3px 10px; min-height:62px; padding:15px 0; }
+  .institutional.page-education .course-process-label { grid-column:1; grid-row:1; font-size:1rem; }
+  .institutional.page-education .course-summary-kind { grid-column:1; grid-row:2; margin-left:0; font-size:.875rem; }
+  .institutional.page-education .course-toggle-action { grid-column:2; grid-row:1 / span 2; font-size:.875rem; }
+  .institutional.page-education .course-model-disclosure>summary::after { grid-column:3; grid-row:1 / span 2; }
+  .institutional.page-education .course-model-flow li { padding:17px 15px 18px 30px; }
+  .institutional.page-education .course-model-flow h4 { font-size:1.0625rem; }
+  .institutional.page-education .course-model-flow p { font-size:1rem; }
+  .institutional.page-education .course-step-icon { top:19px; right:14px; width:24px; height:24px; }
+  .institutional.page-education .course-model-details-content { padding-bottom:22px; }
+  .institutional.page-education .course-time-example { padding:17px; }
+}
