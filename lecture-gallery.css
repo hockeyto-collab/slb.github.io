@@ -61,3 +61,17 @@
 .institutional .lecture-photo-pair>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:1000px){.institutional .lecture-photo-pair{gap:20px}}
 @media(max-width:760px){.institutional .lecture-photo-pair{grid-template-columns:minmax(0,1fr);gap:25px}.institutional .lecture-record-university{margin-top:0;margin-bottom:25px}}
+
+/* CEO forum follows the university program and precedes the paired event cards. */
+.institutional .lecture-record-ceo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:32px;margin:0 0 30px;padding:24px;border-left:3px solid #327d82;scroll-margin-top:110px}
+.institutional .lecture-record-ceo>.media-image{display:flex;width:100%;aspect-ratio:900/676;align-items:center;justify-content:center;overflow:hidden;background:#e8eeee}
+.institutional .lecture-record-ceo>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
+.institutional .lecture-record-ceo figcaption{margin:0;padding:12px 8px}
+.institutional .lecture-record-ceo figcaption .lecture-record-kicker{color:#17686d;font-size:14px;font-weight:650;letter-spacing:.08em;margin:0 0 13px}
+.institutional .lecture-record-ceo figcaption h3{font-size:28px;margin-bottom:13px}
+.institutional .lecture-record-ceo figcaption p:not(.lecture-record-kicker){font-size:16px;line-height:1.9}
+@media(max-width:760px){
+ .institutional .lecture-record-ceo{grid-template-columns:minmax(0,1fr);gap:0;margin:0 0 25px;padding:16px;scroll-margin-top:85px}
+ .institutional .lecture-record-ceo figcaption{padding:20px 5px 6px}
+ .institutional .lecture-record-ceo figcaption h3{font-size:23px}
+}
