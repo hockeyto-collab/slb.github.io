@@ -53,3 +53,11 @@
  .institutional .lecture-media-note{align-items:flex-start;flex-direction:column;gap:16px;padding:22px 21px;margin-top:27px}
  .institutional .lecture-media-note>a{max-width:100%;font-size:13px;gap:10px}
 }
+
+/* Paired university-course records; existing photographs stay in their own groups. */
+.institutional .lecture-record-university{margin-top:0;margin-bottom:30px}
+.institutional .lecture-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.institutional .lecture-photo-pair>.media-image{display:flex;width:100%;aspect-ratio:4/3;align-items:center;justify-content:center;overflow:hidden;background:#e8eeee}
+.institutional .lecture-photo-pair>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:1000px){.institutional .lecture-photo-pair{gap:20px}}
+@media(max-width:760px){.institutional .lecture-photo-pair{grid-template-columns:minmax(0,1fr);gap:25px}.institutional .lecture-record-university{margin-top:0;margin-bottom:25px}}
