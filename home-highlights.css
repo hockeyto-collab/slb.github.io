@@ -66,7 +66,7 @@
 .institutional.page-home .home-course-action{font-size:14px;font-weight:700;color:var(--course-accent);margin-top:auto;padding:5px 0}
 .institutional.page-home .home-scope-note{font-size:14px;color:var(--muted);margin:18px 0 0;text-align:right;line-height:1.75}
 
-/* A quiet contact sheet: all nine existing scenes are visible without a slider. */
+/* A quiet contact sheet: all existing scenes are visible without a slider. */
 .institutional.page-home .home-lecture-highlights{background:#f3f6f6;border-top:1px solid #e4ebed;border-bottom:1px solid #e4ebed}
 .institutional.page-home .home-lecture-layout{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2.25fr);gap:40px;align-items:start}
 .institutional.page-home .home-lecture-intro{padding-top:7px}
@@ -199,3 +199,10 @@
 @media(prefers-reduced-motion:reduce){
  .institutional.page-home .home-course-link,.institutional.page-home .home-scene img{transition:none}
 }
+
+/* The additional facility scene completes the mobile pairs and has a compact desktop row. */
+.institutional.page-home .home-scene--facility{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:24px;align-items:center;padding:18px;background:#fff;border:1px solid #d3dfe2;border-radius:3px;scroll-margin-top:100px}
+.institutional.page-home .home-scene--facility figcaption{margin:0;min-width:0}
+.institutional.page-home .home-scene--facility figcaption strong{display:block;font-size:20px;line-height:1.55;margin-bottom:9px;color:var(--navy)}
+.institutional.page-home .home-scene--facility figcaption span{display:block;white-space:normal;font-size:15px;line-height:1.85}
+@media(max-width:760px){.institutional.page-home .home-scene--facility{grid-column:auto;display:block;padding:0;border:0;background:transparent}.institutional.page-home .home-scene--facility figcaption{margin-top:9px}.institutional.page-home .home-scene--facility figcaption strong{font-size:14px;line-height:1.65;margin:0;font-weight:650;color:#294754}.institutional.page-home .home-scene--facility figcaption span{display:none}}
