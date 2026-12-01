@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="내 브라우저의 방문을 일반 방문과 구분하기 위한 기기 표시 설정입니다.">
+  <title>내 기기 방문 표시 | 시니어라이프비즈니스</title>
+  <link rel="stylesheet" href="style.css?v=teaching-model-20261127">
+  <link rel="stylesheet" href="institutional.css?v=20261127">
+  <style>
+    .institutional.owner-settings{background:var(--soft)}
+    .institutional .owner-header{background:var(--navy);color:#fff;border:0}
+    .owner-header-inner{max-width:920px;margin:auto;min-height:84px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .owner-header .brand{color:#fff;font-size:18px}
+    .owner-header-link{color:#d5e7e7;font-size:15px;text-decoration:none;white-space:nowrap}
+    .owner-main{max-width:860px;margin:auto;padding:58px 28px 70px}
+    .institutional .owner-main h1{font-size:clamp(29px,4vw,38px);margin:0 0 16px;line-height:1.4}
+    .owner-intro{color:var(--muted);max-width:690px;margin-bottom:30px}
+    .owner-panel{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);padding:28px 30px}
+    .institutional .owner-panel h2{font-size:16px;letter-spacing:0;color:var(--muted);margin:0 0 9px}
+    .owner-status{font-size:21px;font-weight:700;line-height:1.5;margin:0;color:var(--navy)}
+    .owner-status[data-state="owner"]{color:#126b70}
+    .owner-feedback{color:#8c342c;font-size:15px;margin:12px 0 0}
+    .owner-choices{border:0;padding:0;margin:28px 0 0;min-width:0}
+    .owner-choices legend{padding:0;font-size:16px;font-weight:650;margin-bottom:15px}
+    .owner-device-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .owner-device-button{display:flex;align-items:center;gap:16px;justify-content:flex-start;min-height:100px;width:100%;padding:20px;background:#fff;border:1px solid #aec4c9;color:var(--navy);text-align:left;cursor:pointer;font-weight:650;font-size:16px;line-height:1.6}
+    .owner-device-button svg{flex:0 0 34px;width:34px;height:34px;color:var(--blue)}
+    .owner-device-button:hover{border-color:var(--blue);background:#f0f8f6}
+    .owner-device-button[aria-pressed="true"]{border:2px solid var(--blue);padding:19px;background:#eaf5f2}
+    .owner-device-button[aria-pressed="true"]::after{content:"등록됨";margin-left:auto;flex-shrink:0;color:var(--blue);font-size:14px}
+    .owner-secondary-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+    .institutional .owner-secondary-actions .button{font-size:15px;white-space:normal}
+    .institutional .owner-secondary-actions .button[aria-pressed="true"]{background:#eaf5f2;border-color:var(--blue);color:var(--blue)}
+    .owner-settings button:disabled{opacity:.55;cursor:not-allowed}
+    .owner-notes{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;line-height:1.85}
+    .owner-notes p{margin:0 0 10px}
+    .owner-notes strong{color:var(--ink);font-weight:650}
+    .owner-return{margin-top:28px}
+    .owner-settings noscript p{padding:18px;background:#fff5ed;border:1px solid #d8bda7}
+    @media(max-width:640px){.owner-header-inner{padding:20px;min-height:76px;gap:14px}.owner-header .brand{font-size:16px}.owner-header-link{font-size:14px}.owner-main{padding:34px 20px 48px}.owner-panel{padding:24px 20px}.owner-status{font-size:19px}.owner-device-grid{grid-template-columns:1fr}.owner-device-button{min-height:86px}.owner-secondary-actions{display:grid;grid-template-columns:1fr}.owner-return .button{width:100%}}
+  </style>
+  <script defer src="assets/analytics-settings.js?v=20261201"></script>
+</head>
+<body class="institutional owner-settings">
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+  <header class="site-header owner-header">
+    <div class="owner-header-inner">
+      <a class="brand" href="index.html">시니어라이프비즈니스</a>
+      <a class="owner-header-link" href="index.html">홈으로 돌아가기</a>
+    </div>
+  </header>
+  <main class="owner-main" id="main-content">
+    <p class="label">VISIT SETTINGS</p>
+    <h1>내 기기 방문 표시</h1>
+    <p class="owner-intro">내가 홈페이지를 확인한 방문을 일반 방문과 구분합니다. 노트북과 휴대폰에서 이 페이지를 각각 열고 해당 버튼을 눌러 주세요.</p>
+    <noscript><p>기기 표시를 저장하려면 브라우저에서 JavaScript를 허용한 뒤 이 페이지를 다시 열어 주세요.</p></noscript>
+    <section class="owner-panel" aria-labelledby="owner-status-heading">
+      <h2 id="owner-status-heading">현재 이 브라우저의 표시</h2>
+      <p class="owner-status" id="owner-status" role="status" aria-live="polite" aria-atomic="true">저장된 표시를 확인하고 있습니다.</p>
+      <p class="owner-feedback" id="owner-feedback" role="alert" hidden></p>
+    </section>
+    <fieldset class="owner-choices">
+      <legend>지금 사용 중인 기기를 선택해 주세요.</legend>
+      <div class="owner-device-grid">
+        <button class="owner-device-button" type="button" data-owner-device="laptop" aria-label="이 브라우저를 내 노트북으로 등록" aria-pressed="false" disabled>
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><rect x="7" y="6" width="22" height="17" rx="1"></rect><path d="M7 23 3 29h30l-4-6M14 26h8"></path></svg>
+          <span>이 브라우저를<br>내 노트북으로 등록</span>
+        </button>
+        <button class="owner-device-button" type="button" data-owner-device="phone" aria-label="이 브라우저를 내 휴대폰으로 등록" aria-pressed="false" disabled>
+          <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><rect x="10" y="3" width="16" height="30" rx="2"></rect><path d="M14 7h8M16 29h4"></path></svg>
+          <span>이 브라우저를<br>내 휴대폰으로 등록</span>
+        </button>
+      </div>
+      <div class="owner-secondary-actions">
+        <button class="button light" type="button" data-owner-device="other" aria-pressed="false" disabled>이 브라우저를 내 다른 기기로 등록</button>
+        <button class="button light" type="button" id="owner-device-clear" disabled>내 기기 표시 해제</button>
+      </div>
+    </fieldset>
+    <div class="owner-notes">
+      <p><strong>등록 후 방문부터 구분됩니다.</strong> 이미 홈페이지가 열려 있다면 새로고침하거나 아래 버튼으로 홈에 다시 들어가 주세요. 내 방문도 통계에 남으며, 별도로 구분해 볼 수 있습니다.</p>
+      <p>표시는 <strong>지금 사용하는 브라우저에만</strong> 저장됩니다. 다른 브라우저를 사용하거나 브라우저 저장 데이터를 지우면 다시 등록해야 합니다. 시크릿 모드의 표시는 창을 닫으면 사라질 수 있습니다.</p>
+      <p>Wi-Fi와 모바일 데이터 사이를 이동해도 같은 브라우저에서는 표시가 유지됩니다. 이 설정은 방문을 구분하는 표시이며 계정 로그인이나 소유자 인증 기능은 아닙니다.</p>
+      <p>내 방문을 따로 보는 보고서 설정은 Google Analytics에서 진행합니다.</p>
+    </div>
+    <div class="owner-return"><a class="button" href="index.html">홈페이지로 돌아가기</a></div>
+  </main>
+</body>
+</html>
