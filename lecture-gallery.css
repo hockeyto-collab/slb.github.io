@@ -75,3 +75,13 @@
  .institutional .lecture-record-ceo figcaption{padding:20px 5px 6px}
  .institutional .lecture-record-ceo figcaption h3{font-size:23px}
 }
+
+/* Senior facility lecture: preserve the full photograph beside its caption. */
+.institutional .lecture-record-facility{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:28px;scroll-margin-top:110px}
+.institutional .lecture-record-facility>.media-image{display:flex;width:100%;aspect-ratio:959/710;align-items:center;justify-content:center;overflow:hidden;background:#e8eeee}
+.institutional .lecture-record-facility>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
+.institutional .lecture-record-facility figcaption{margin:0;padding:12px 8px}
+.institutional .lecture-record-facility figcaption .lecture-record-kicker{font-size:14px;letter-spacing:.08em;font-weight:650;color:#17686d;margin:0 0 13px}
+.institutional .lecture-record-facility figcaption h3{font-size:26px;margin-bottom:13px}
+.institutional .lecture-record-facility figcaption p:not(.lecture-record-kicker){font-size:16px;line-height:1.9}
+@media(max-width:760px){.institutional .lecture-record-facility{grid-template-columns:minmax(0,1fr);gap:18px;scroll-margin-top:85px}.institutional .lecture-record-facility figcaption{padding:2px 5px 6px}.institutional .lecture-record-facility figcaption h3{font-size:23px}}
