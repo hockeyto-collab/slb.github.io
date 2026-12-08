@@ -218,3 +218,6 @@
 .institutional.page-home .home-scene--facility-paired{grid-template-columns:minmax(0,1fr)}
 .institutional.page-home .home-scene--facility-paired figcaption{margin-top:8px}
 @media(max-width:760px){.institutional.page-home .home-scene--facility-paired{grid-column:1/-1}.institutional .facility-photo-pair{gap:12px}}
+
+/* Preserve the complete business-training photograph within the existing field-record row. */
+.institutional.page-home .home-scene--business>.media-image{aspect-ratio:907/540}

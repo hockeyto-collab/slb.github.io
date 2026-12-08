@@ -96,3 +96,6 @@
 .institutional .facility-photo-pair>.media-image img{display:block;width:100%;height:100%;object-fit:contain}
 .institutional .lecture-record-facility-paired{display:block}
 .institutional .lecture-record-facility-paired figcaption{margin-top:21px}
+
+/* Business capacity-building session uses the same full-photo layout as other field records. */
+.institutional .lecture-record-business>.media-image{aspect-ratio:907/540}
