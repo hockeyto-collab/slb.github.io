@@ -85,3 +85,8 @@
 .institutional .lecture-record-facility figcaption h3{font-size:26px;margin-bottom:13px}
 .institutional .lecture-record-facility figcaption p:not(.lecture-record-kicker){font-size:16px;line-height:1.9}
 @media(max-width:760px){.institutional .lecture-record-facility{grid-template-columns:minmax(0,1fr);gap:18px;scroll-margin-top:85px}.institutional .lecture-record-facility figcaption{padding:2px 5px 6px}.institutional .lecture-record-facility figcaption h3{font-size:23px}}
+
+/* Original proportions keep the photograph and complete library posters visible. */
+.institutional .lecture-record-50plus>.media-image{aspect-ratio:959/618}
+.institutional .lecture-record-library>.media-image{aspect-ratio:1800/1050}
+.institutional .lecture-record-50plus figcaption p.lecture-photo-credit{font-size:13px;line-height:1.8;margin-top:16px}

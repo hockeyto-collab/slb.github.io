@@ -33,7 +33,9 @@
   var photos = {
     'lecture-classroom.webp': true, 'lecture-university-completion.webp': true,
     'lecture-ceo-forum.png': true,
-    'lecture-senior-facility.png': true, 'lecture-global-strategy-workshop.webp': true,
+    'lecture-senior-facility.png': true,
+    'lecture-50plus-center.png': true,
+    'lecture-library-records.webp': true, 'lecture-global-strategy-workshop.webp': true,
     'lecture-press-seminar.webp': true, 'lecture-public-forum.webp': true,
     'lecture-mice-seminar-original.png': true, 'lecture-overseas-stage.webp': true,
     'lecture-overseas-audience.webp': true

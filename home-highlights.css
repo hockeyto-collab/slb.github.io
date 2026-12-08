@@ -206,3 +206,8 @@
 .institutional.page-home .home-scene--facility figcaption strong{display:block;font-size:20px;line-height:1.55;margin-bottom:9px;color:var(--navy)}
 .institutional.page-home .home-scene--facility figcaption span{display:block;white-space:normal;font-size:15px;line-height:1.85}
 @media(max-width:760px){.institutional.page-home .home-scene--facility{grid-column:auto;display:block;padding:0;border:0;background:transparent}.institutional.page-home .home-scene--facility figcaption{margin-top:9px}.institutional.page-home .home-scene--facility figcaption strong{font-size:14px;line-height:1.65;margin:0;font-weight:650;color:#294754}.institutional.page-home .home-scene--facility figcaption span{display:none}}
+
+/* Additional field records reuse the compact rows; photo credit stays visible on mobile. */
+.institutional.page-home .home-scene--50plus>.media-image{aspect-ratio:959/618}
+.institutional.page-home .home-scene--library>.media-image{aspect-ratio:1800/1050}
+.institutional.page-home .home-scene--50plus .home-scene-source{display:block;font-size:13px;line-height:1.8;font-weight:400;letter-spacing:0;color:#526975;margin-top:10px}
