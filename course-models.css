@@ -1,7 +1,7 @@
 /* One course catalogue: equal presentation, compact overview and native disclosures. */
 .institutional.page-education .course-models{background:#f2f6f6;border-bottom:1px solid var(--line)}
 .institutional.page-education .course-models .section-head{margin-bottom:30px}
-.institutional.page-education .course-overview{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0 0 36px;scroll-margin-top:112px}
+.institutional.page-education .course-overview{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:0 0 36px;scroll-margin-top:112px}
 .institutional.page-education .course-overview-link{display:flex;flex-direction:column;min-width:0;padding:19px 18px 17px;background:#fff;border:1px solid #cbdcdd;border-top:3px solid #327d82;color:var(--ink);text-decoration:none;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .institutional.page-education .course-overview-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
 .institutional.page-education .course-overview-number{font-size:12px;line-height:1.5;font-weight:650;letter-spacing:.08em;color:#59858a}
@@ -518,4 +518,52 @@
   .institutional.page-education .course-step-icon { top:19px; right:14px; width:24px; height:24px; }
   .institutional.page-education .course-model-details-content { padding-bottom:22px; }
   .institutional.page-education .course-time-example { padding:17px; }
+}
+
+/* Keep the six courses at the same level, with the established icon and disclosure treatment. */
+.institutional.page-education .course-overview-link[href="#course-model-lifelog"],
+.institutional.page-education #course-model-lifelog {
+  --course-accent:#096853;--course-soft:#eef8f3;--course-line:#c1ded3;
+}
+.institutional.page-education .lifelog-actions,
+.institutional.page-education .lifelog-foot {
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;grid-column:1/-1;
+}
+.institutional.page-education .lifelog-actions{margin-top:20px}
+.institutional.page-education .lifelog-actions a{
+  min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-size:1rem;font-weight:650;line-height:1.5;text-underline-offset:4px;
+}
+.institutional.page-education .lifelog-inquiry {
+  color:#fff;background:var(--course-accent);border-radius:5px;padding:10px 18px;text-decoration:none;
+}
+.institutional.page-education .lifelog-inquiry svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.institutional.page-education .lifelog-inquiry:hover {background:#064d3e}
+.institutional.page-education .lifelog-try,.institutional.page-education .lifelog-foot a{color:var(--course-accent);text-underline-offset:4px}
+.institutional.page-education .lifelog-try:hover {text-decoration-thickness:2px}
+.institutional.page-education .lifelog-foot{justify-content:space-between;font-size:.875rem;color:var(--muted);margin-top:14px}
+.institutional.page-education .lifelog-foot .course-back-link{margin:0 0 0 auto}
+@media(min-width:901px){
+  .institutional.page-education .lifelog-flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px}
+  .institutional.page-education .lifelog-flow li:nth-child(3)::after,
+  .institutional.page-education .lifelog-flow li:nth-child(3)::before {display:none}
+  .institutional.page-education .lifelog-flow li{padding:15px 17px}
+  .institutional.page-education .lifelog-flow .course-step-icon{top:19px}
+  .institutional.page-education .lifelog-flow .course-step-number{margin-bottom:10px}
+  .institutional.page-education .lifelog-flow h4{margin-bottom:5px}
+}
+@media(max-width:1239px) and (min-width:601px){
+  .institutional.page-education .course-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:900px){
+  .institutional.page-education .lifelog-actions{margin-top:0}
+}
+@media(max-width:600px){
+  .institutional.page-education .lifelog-actions{gap:6px 12px}
+  .institutional.page-education .lifelog-actions a{font-size:.9375rem}
+  .institutional.page-education .lifelog-inquiry{padding:10px 12px}
+  .institutional.page-education .lifelog-foot{margin-top:18px;gap:4px 15px}
+}
+@media(max-width:395px){
+  .institutional.page-education .lifelog-actions a{width:100%}
 }

@@ -29,7 +29,7 @@
   } catch (ignore) { /* Storage restrictions must not break the site or measurement. */ }
   var visitorType = ownerDevice === 'none' ? 'general' : 'owner';
 
-  var courses = { ai: true, business: true, lifecare: true, marketing: true, trust: true };
+  var courses = { ai: true, business: true, lifecare: true, marketing: true, trust: true, lifelog: true };
   var photos = {
     'lecture-classroom.webp': true, 'lecture-university-completion.webp': true,
     'lecture-ceo-forum.png': true,
