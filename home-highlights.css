@@ -257,3 +257,27 @@
   .institutional.page-home .home-course-link{padding:16px 12px 11px}
   .institutional.page-home .home-course-heading .textlink{font-size:14px}
 }
+
+/* One small, linked image. The two thumbnail rows share a 13-column sheet. */
+.institutional.page-home .home-youtube{
+ display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;
+ margin-top:14px;padding:20px 0 0;border-top:1px solid #cedbdd;
+ text-decoration:none;color:var(--navy);line-height:1.55
+}
+.home-yt-label{display:inline-flex;gap:8px;align-items:center;font-size:17px;letter-spacing:-.035em;font-weight:700}
+.home-yt-label svg{width:21px;height:auto}
+.home-yt-link{font-size:14px;color:#116760;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.home-yt-strip{display:block;line-height:0;max-width:640px;width:100%;justify-self:center;min-width:0;overflow:hidden}
+.home-yt-strip img{display:block;width:100%;height:auto}
+.home-youtube:is(:hover,:focus-visible) .home-yt-link{color:var(--navy);text-decoration-thickness:2px}
+@media(max-width:760px){
+ .institutional.page-home .home-youtube{grid-template-columns:1fr auto;gap:11px 14px;padding-top:17px}
+ .home-yt-strip{grid-column:1/-1;grid-row:2}
+ .home-yt-link{grid-column:2;grid-row:1}
+}
+@media(max-width:560px){
+ /* Show the first seven columns, then the remaining six at the same scale. */
+ .home-yt-strip{max-width:380px;display:grid;gap:0}
+ .institutional.page-home .home-yt-strip img{width:185.7142857%;max-width:none}
+ .home-yt-strip::after{content:"";display:block;justify-self:center;width:85.7142857%;aspect-ratio:720/142;background:url("assets/youtube/overview.webp") no-repeat right top/216.666667% 100%}
+}

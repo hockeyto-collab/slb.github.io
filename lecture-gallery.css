@@ -99,3 +99,42 @@
 
 /* Business capacity-building session uses the same full-photo layout as other field records. */
 .institutional .lecture-record-business>.media-image{aspect-ratio:907/540}
+
+/* Keep YouTube secondary to the full-size lecture photographs. */
+.institutional .lecture-youtube{margin-top:34px;padding-top:25px;border-top:1px solid #cbdada}
+.institutional .lecture-youtube>h3{display:flex;align-items:center;gap:9px;font-size:22px;line-height:1.45;margin:0 0 17px}
+.institutional .yt-topics{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:20px 36px}
+.institutional .yt-topic h4{font-weight:650;font-size:15px;line-height:1.5;color:#315462;margin:0 0 8px;letter-spacing:-.02em}
+.yt-tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:7px}
+.yt-tiles--6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.institutional .yt-thumb{display:flex;align-items:center;min-height:44px;width:100%;padding:0;border:0;background:transparent;box-shadow:none;cursor:zoom-in}
+.institutional .yt-thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:3px;outline:1px solid #102a3a18;outline-offset:-1px}
+.institutional .yt-thumb:hover img{outline:2px solid var(--blue);outline-offset:1px}
+.institutional .yt-thumb:focus-visible{outline-offset:2px}
+.institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-title{font-size:16px;line-height:1.55;margin:0;letter-spacing:-.015em;color:#edf7fa;word-break:keep-all}
+.institutional.page-lecture .media-lightbox:has(.lightbox-view img[src^="assets/youtube/"]){width:min(690px,calc(100% - 24px));height:fit-content;margin:auto;max-height:calc(100% - 24px)}
+.institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-view{height:auto;padding:20px;max-height:75vh}
+.institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-tools{flex-shrink:0}
+@media(max-width:960px){
+ .institutional .yt-topics{grid-template-columns:minmax(0,1fr);gap:14px}
+ .yt-tiles{max-width:665px}
+ .yt-tiles--6{max-width:569px}
+}
+@media(max-width:760px){
+ .institutional .lecture-youtube{margin-top:26px;padding-top:21px;scroll-margin-top:92px}
+ .institutional .lecture-youtube>h3{font-size:20px;margin-bottom:14px}
+ .institutional .yt-topic h4{font-size:14px;margin-bottom:4px}
+ .institutional .yt-topics{gap:11px}
+ .yt-tiles{gap:5px}
+ .institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-head{flex-wrap:wrap;gap:8px;padding:13px}
+ .institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-title{font-size:15px;max-width:none;width:100%}
+ .institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-tools{margin-left:auto}
+ .institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) .lightbox-view{padding:10px}
+}
+@media(max-width:370px){
+ .yt-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 6px}
+ .yt-tiles--6{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:641px){
+ .institutional.page-lecture .media-lightbox:has(img[src^="assets/youtube/"]) #lightbox-zoom{display:none}
+}
