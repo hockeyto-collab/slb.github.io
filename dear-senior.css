@@ -1,46 +1,82 @@
-/* Dear Senior: a planned participatory story and life-design research model. */
-.institutional .dear-senior{background:#fff;border-top:1px solid #dce5e7;scroll-margin-top:100px}
-.institutional .dear-panel{border:1px solid #cddcde;background:#f7faf9;padding:36px}
-.institutional .dear-hero{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:48px;align-items:center}
-.institutional .dear-cover{padding:28px 27px;max-width:360px;width:100%;min-height:360px;background:#153d40;color:#fff;border-left:4px solid #b69a63;box-shadow:9px 9px 0 #dfe9e5;align-self:stretch}
-.institutional .dear-cover-top{display:flex;flex-wrap:wrap;gap:9px 16px;justify-content:space-between;font-size:12px;line-height:1.8;letter-spacing:.06em;color:#cee1db}
-.institutional .dear-cover-name{font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,5vw,68px);line-height:1.05;letter-spacing:-.035em;color:#fff;margin:27px 0 22px}
-.institutional .dear-cover-name em{font-weight:400;color:#c7e4d6}
-.institutional .dear-cover-line{width:45px;height:2px;background:#b69a63;margin-bottom:23px}
-.institutional .dear-cover-message{font-size:25px;line-height:1.5;font-weight:650;color:#fff;margin:0 0 20px}
-.institutional .dear-cover-foot{font-size:13px;line-height:1.85;color:#cee1db;margin:0}
-.institutional .dear-copy{min-width:0}
-.institutional .dear-copy .dear-status{display:inline-block;font-size:14px;line-height:1.8;color:#31695f;border-bottom:1px solid #bdcec7;padding-bottom:8px;margin:0 0 20px}
-.institutional .dear-copy h3{font-size:32px;line-height:1.5;letter-spacing:-.04em;margin:0 0 16px;color:#17343f;word-break:keep-all}
-.institutional .dear-copy h3 small{font-size:16px;font-weight:500;color:#5a7079;white-space:nowrap}
-.institutional .dear-copy .dear-lead{font-size:25px;line-height:1.55;font-weight:650;color:#234e4b;margin:0 0 19px;letter-spacing:-.03em}
-.institutional .dear-copy>p:not(.dear-status):not(.dear-lead){font-size:16px;line-height:1.95;color:#536873;margin:0 0 20px;word-break:keep-all;overflow-wrap:anywhere}
-.institutional .dear-ages{list-style:none;display:flex;flex-wrap:wrap;gap:9px;padding:0;margin:24px 0 16px}
-.institutional .dear-ages li{font-size:23px;line-height:1.5;font-weight:650;color:#275c56;background:#fff;border:1px solid #cadbd4;padding:8px 13px;font-variant-numeric:tabular-nums}
-.institutional .dear-ages li span{font-size:14px;font-weight:500;margin-left:3px}
-.institutional .dear-copy>p.dear-age-note{font-size:14px;color:#5a7079;margin-bottom:0}
-.institutional .dear-preview-flow{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:18px 0 23px}
-.institutional .dear-preview-flow li{font-size:14px;line-height:1.8;color:#4e6869;padding:4px 9px;border:1px solid #d7e2df;background:#fff}
-.institutional .dear-link{display:inline-flex;align-items:center;min-height:44px;font-size:15px;line-height:1.8;font-weight:650;color:#25675e;text-decoration:underline;text-underline-offset:6px}
-.institutional .dear-link:focus-visible{outline:2px solid #25675e;outline-offset:5px}
-.institutional .dear-process{margin-top:40px;padding-top:30px;border-top:1px solid #cadbd4}
-.institutional .dear-panel h4{font-size:21px;line-height:1.6;margin:0 0 22px;color:#17343f;word-break:keep-all}
-.institutional .dear-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;padding:0;margin:0;gap:14px}
-.institutional .dear-steps li{padding:18px 16px;background:#fff;border:1px solid #d6e2de;border-top:3px solid #3d7b6b;min-width:0}
-.institutional .dear-step-number{font-size:14px;font-weight:650;color:#387465}
-.institutional .dear-steps h5{font-size:17px;line-height:1.6;margin:10px 0;color:#173f3c;word-break:keep-all}
-.institutional .dear-steps p{font-size:16px;line-height:1.85;color:#536873;margin:0;word-break:keep-all;overflow-wrap:anywhere}
-.institutional .dear-prompts{margin-top:30px;padding:24px 26px;border-left:3px solid #b69a63;background:#fff}
-.institutional .dear-prompts h4{font-size:18px;margin-bottom:13px}
-.institutional .dear-prompts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 25px;padding:0;margin:0}
-.institutional .dear-prompts li{font-size:16px;line-height:1.9;color:#536873}
-.institutional .dear-project-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px 30px;margin-top:24px}
-.institutional .dear-project-foot p{font-size:14px;line-height:1.9;color:#5d7279;max-width:650px;margin:0;word-break:keep-all}
-@media(max-width:1050px){.institutional .dear-panel{padding:28px}.institutional .dear-hero{gap:30px}.institutional .dear-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.institutional .dear-cover{padding:25px 22px}.institutional .dear-cover-top{font-size:12px}}
-@media(max-width:760px){.institutional .dear-panel{padding:24px 20px}.institutional .dear-hero{grid-template-columns:minmax(0,1fr);gap:30px}.institutional .dear-cover{min-height:0;max-width:100%;padding:24px}.institutional .dear-cover-name{font-size:47px;margin:22px 0}.institutional .dear-cover-name br{display:none}.institutional .dear-cover-name em{margin-left:.15em}.institutional .dear-cover-message{font-size:23px}.institutional .dear-cover-message br{display:none}.institutional .dear-cover-foot{font-size:13px}.institutional .dear-copy h3{font-size:28px}.institutional .dear-copy .dear-lead{font-size:23px}.institutional .dear-ages{gap:7px}.institutional .dear-ages li{font-size:21px;padding:6px 10px}.institutional .dear-process{margin-top:30px;padding-top:25px}.institutional .dear-steps{grid-template-columns:minmax(0,1fr);gap:12px}.institutional .dear-steps li{padding:18px 20px}.institutional .dear-steps h5{font-size:18px;margin-top:6px}.institutional .dear-prompts{padding:20px}.institutional .dear-prompts ul{display:block}.institutional .dear-prompts li+li{margin-top:8px}}
-
-.institutional .dear-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 23px}
-.institutional .dear-actions .dear-visit{display:inline-flex;justify-content:center;align-items:center;text-align:center;box-sizing:border-box;min-height:48px;padding:11px 20px;border-radius:7px;background:#155a52;color:#fff;line-height:1.6;text-decoration:none;letter-spacing:-.025em;font-weight:700;font-size:16px;word-break:keep-all}
-.institutional .dear-actions .dear-visit:hover{background:#0b423e;color:#fff}
-.institutional .dear-actions .dear-visit:focus-visible{outline:3px solid #995022;outline-offset:4px}
-@media(max-width:550px){.institutional .dear-actions{width:100%;justify-content:center}.institutional .dear-actions .dear-visit{width:100%}}
+/* Dear Senior, shared with the writing space. */
+@font-face{font-family:DSLetter;src:url('/dear-senior/media/script.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:DSPaper;src:url('/dear-senior/media/paper.woff') format('woff');font-weight:700;font-display:swap}
+.institutional .dear-senior{background:#fff;border-top:1px solid #dce5e7;scroll-margin-top:98px;word-break:keep-all}
+.institutional .dear-senior .section-head{align-items:center;margin-bottom:30px}
+.institutional .dear-senior .section-head h2{margin-bottom:0}
+.institutional .dear-senior .section-head small{font-weight:500;font-size:18px;color:#526663;letter-spacing:-.04em}
+.institutional .dear-senior .section-head>p{font-size:17px;line-height:1.8;color:#40565b}
+.institutional .dear-art{isolation:isolate;position:relative;overflow:hidden;background:#fff8eb;border-radius:12px;display:flex;align-items:center;min-height:clamp(414px,34.5vw,460px)}
+.institutional .dear-art>img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;object-position:85% center;z-index:-2}
+.institutional .dear-art::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff9eef0 0%,#fff9eedc 26%,#fff9eeb8 39%,#fff9ee00 57%)}
+.institutional .dear-invitation{padding:38px 0 40px 5%;max-width:56%;text-align:left}
+.institutional .dear-art .dear-sign{display:inline-block;position:relative;color:#125850;transform:rotate(-5deg);font:400 clamp(30px,2.7vw,41px)/1 DSLetter,cursive;letter-spacing:-.02em;text-decoration:none;margin:0 0 20px}
+.institutional .dear-sign svg{position:absolute;width:56%;bottom:-8px;right:-2%;color:#db7937}
+.institutional .dear-art h3{margin:0 0 13px;color:#123d3b;font:700 clamp(34px,3.32vw,47px)/1.37 DSPaper,'Noto Serif KR',serif;letter-spacing:-.065em}
+.institutional .dear-art h3 span{color:#c36326}
+.institutional .dear-invitation>p{font-size:clamp(17px,1.38vw,19px);line-height:1.8;color:#233f3d;margin:0;letter-spacing:-.035em}
+.institutional .dear-invitation .dear-format{display:flex;align-items:center;flex-wrap:wrap;gap:4px 0;font-size:16px;line-height:1.58;color:#24534f;margin:20px 0 24px;font-weight:550}
+.institutional .dear-format span{white-space:nowrap}
+.institutional .dear-format span:before{content:"";display:inline-block;vertical-align:middle;border-left:1px solid #96aba0;height:14px;margin:0 12px}
+.institutional .dear-actions,.institutional .dear-visit,.institutional .dear-link{display:flex;align-items:center;flex-wrap:wrap}
+.institutional .dear-actions{gap:10px 27px}
+.institutional .dear-senior .dear-visit,.institutional .dear-senior .dear-link{display:inline-flex;justify-content:center;gap:9px;text-decoration:none;line-height:1.5;font-size:17px;font-weight:700;letter-spacing:-.03em;min-height:48px}
+.institutional .dear-senior .dear-visit{padding:14px 25px;color:white;background:#115951;border-radius:40px}
+.institutional .dear-senior .dear-visit:hover{background:#073f39}
+.institutional .dear-senior .dear-link{color:#104d48}
+.institutional .dear-senior .dear-link:hover{text-decoration:underline;text-underline-offset:5px}
+.institutional .dear-senior a:focus-visible{outline:3px solid #a55119;outline-offset:4px}
+.institutional .dear-process{margin:42px 0 28px}
+.institutional .dear-process h4{font-size:25px;line-height:1.5;margin-bottom:24px;color:#153d40}
+.institutional .dear-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;padding:0;margin:0;gap:22px}
+.institutional .dear-steps li{padding-top:15px;border-top:2px solid #8bab9e;min-width:0}
+.institutional .dear-steps li>span{font:italic 24px/1.15 Georgia,serif;color:#316e5f}
+.institutional .dear-steps h5{font-size:19px;line-height:1.5;letter-spacing:-.045em;margin:10px 0;color:#143835}
+.institutional .dear-steps p,.institutional .dear-project-foot p{font-size:16px;line-height:1.85;color:#435b60;margin:0;overflow-wrap:anywhere}
+.institutional .dear-project-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:23px 0 0;border-top:1px solid #d6e3df}
+.institutional .dear-project-foot p{max-width:760px;flex:1 1 60%}
+@media(max-width:1170px){
+.institutional .dear-art::before{background:linear-gradient(90deg,#fff9eefc 0%,#fff9eef5 35%,#fff9eec9 48%,#fff9ee00 69%)}
+.institutional .dear-invitation{padding-left:4%;max-width:60%}
+.institutional .dear-invitation .dear-format{font-size:15px}
+.institutional .dear-format span:before{margin:0 9px}
+.institutional .dear-senior .section-head br{display:none}
+.institutional .dear-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:950px){
+.institutional .dear-art>img{object-position:87% center}
+.institutional .dear-art::before{background:linear-gradient(90deg,#fff9eefc 0%,#fff9eee8 47%,#fff9ee00 76%)}
+.institutional .dear-actions{gap:6px 18px}
+.institutional .dear-senior .dear-visit,.institutional .dear-senior .dear-link{font-size:16px}
+.institutional .dear-senior .dear-visit{padding:12px 19px}
+.institutional .dear-invitation{max-width:62%}
+.institutional .dear-invitation>p br{display:none}
+}
+@media(max-width:800px){
+.institutional .dear-senior .section-head{display:block;margin-bottom:22px}
+.institutional .dear-senior .section-head>p{margin-top:12px;font-size:16px}
+.institutional .dear-art{display:block;background:#fff9ee}
+.institutional .dear-art>img{position:relative;display:block;height:clamp(195px,52vw,348px);object-position:100% 57%}
+.institutional .dear-art::before{inset:0 0 auto;height:clamp(195px,52vw,348px);background:linear-gradient(0deg,#fff9ee 0%,#fff9ee00 24%)}
+.institutional .dear-invitation{max-width:none;text-align:center;padding:0 22px 26px}
+.institutional .dear-art .dear-sign{font-size:32px;margin-top:-10px;margin-bottom:15px}
+.institutional .dear-art h3{font-size:clamp(26px,6.9vw,36px);margin-bottom:10px}
+.institutional .dear-actions,.institutional .dear-invitation .dear-format{justify-content:center}
+.institutional .dear-invitation>p{font-size:17px;line-height:1.7;text-wrap:pretty}
+.institutional .dear-invitation .dear-format{margin:16px 0 20px;font-size:16px}
+.institutional .dear-steps{grid-template-columns:1fr;gap:15px}
+.institutional .dear-steps li{display:grid;grid-template-columns:42px 1fr;align-items:baseline;border-top:1px solid #bccec7}
+.institutional .dear-steps li>span{grid-row:1 / 3;font-size:21px}
+.institutional .dear-steps h5{margin:0 0 6px;font-size:18px}
+.institutional .dear-steps p{grid-column:2}
+.institutional .dear-process h4{font-size:22px;margin-bottom:16px}
+.institutional .dear-project-foot{display:block}
+.institutional .dear-project-foot .dear-link{margin-top:10px}
+}
+@media(max-width:520px){
+.institutional .dear-invitation{padding:0 17px 17px}
+.institutional .dear-invitation .dear-format span:last-child{width:100%}
+.institutional .dear-invitation .dear-format span:last-child:before{display:none}
+.institutional .dear-senior .dear-visit{width:100%;font-size:17px}
+.institutional .dear-senior .dear-link{min-height:44px}
+}
