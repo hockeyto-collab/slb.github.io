@@ -14,3 +14,8 @@
 .institutional .daily-life-bottom p{font-size:15px;color:#536873;margin:0;line-height:1.9}
 @media(max-width:900px){.institutional .daily-life-grid{gap:16px}.institutional .daily-life-card{padding:22px}}
 @media(max-width:760px){.institutional .daily-life-grid{grid-template-columns:minmax(0,1fr)}.institutional .daily-life-card{padding:25px}.institutional .daily-life-card h3{font-size:22px}.institutional .daily-life-symbol{margin-bottom:16px}.institutional .daily-life-bottom{display:block}.institutional .daily-life-bottom a{display:inline-block;margin-top:14px}}
+
+/* Three named first-person walking records, with comfortable separate link targets. */
+.institutional .daily-life-links--walking{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.institutional .daily-life-links--walking a{padding:4px 0;word-break:keep-all;overflow-wrap:anywhere}
+.institutional .daily-life-links--walking .daily-life-all{font-size:13px;margin-top:4px}
