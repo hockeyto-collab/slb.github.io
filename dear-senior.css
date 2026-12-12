@@ -72,7 +72,7 @@
 .institutional .dear-senior .ds-path{--ds-number:2.125rem;--ds-rail:#95b5a9;background:#f1f6f0;color:#143f3b;position:relative;box-sizing:border-box;word-break:keep-all;overflow-wrap:anywhere}
 .institutional .dear-senior .ds-path .ds-path-inner{padding-block:1.65rem 1.82rem;margin-inline:auto}
 .institutional .dear-senior .ds-path .ds-path-question{font:700 clamp(1.5rem,2.04vw,1.93rem)/1.42 var(--ds-serif);letter-spacing:-.059em;text-align:center;color:#113c37;margin:0 0 1.05rem}
-.institutional .dear-senior .ds-path .ds-stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;list-style:none;margin:0}
+.institutional .dear-senior .ds-path .ds-stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0;list-style:none;margin:0}
 .institutional .dear-senior .ds-path .ds-stages li{display:flex;position:relative;flex-direction:column;align-items:center;min-width:0;padding:0 .45rem;margin:0;gap:.45rem;text-align:center}
 .institutional .dear-senior .ds-path .ds-stages li:not(:last-child)::after,.institutional .dear-senior .ds-path .ds-stages li:not(:last-child)::before{content:"";position:absolute;top:calc(var(--ds-number) / 2);pointer-events:none}
 .institutional .dear-senior .ds-path .ds-stages li:not(:last-child)::after{left:calc(50% + var(--ds-number) / 2 + .7rem);width:calc(100% - var(--ds-number) - 1.4rem);height:1px;background:var(--ds-rail)}
@@ -81,10 +81,10 @@
 .institutional .dear-senior .ds-path .ds-stages strong{display:block;color:#15443e;font-size:1.23rem;line-height:1.46;letter-spacing:-.043em}
 .institutional .dear-senior .ds-path .ds-stages p{margin:.22rem 0 0;font-size:1.055rem;line-height:1.56;letter-spacing:-.032em;color:#354e48;text-wrap:balance}
 .institutional .dear-senior .ds-path .ds-stages p span{display:block}
-@media(max-width:1130px){
+@media(max-width:1210px){
  .institutional .dear-senior .ds-path .ds-stages p span{display:inline}
 }
-@media(max-width:940px){
+@media(max-width:1030px){
  .institutional .dear-senior .ds-path{--ds-number:1.92rem}
  .institutional .dear-senior .ds-path .ds-path-inner{max-width:35rem;padding-block:1.35rem 1.55rem}
  .institutional .dear-senior .ds-path .ds-path-question{margin:0 0 1.05rem}
@@ -104,7 +104,7 @@
 .institutional .dear-senior .dear-next h4{font-size:1.36rem;margin:0 0 .43rem}
 .institutional .dear-senior .dear-next p{font-size:1.05rem;line-height:1.75;max-width:48rem;margin:0;color:#35534e}
 .institutional .dear-senior .dear-next a{flex:none}
-@media(max-width:940px){
+@media(max-width:1030px){
  .institutional .dear-senior .ds-path-inner{width:89%}
  .institutional .dear-senior .dear-next{display:block}
  .institutional .dear-senior .dear-next a{margin-top:1rem}
