@@ -1,10 +1,22 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-14",
   "period": {
     "from": "2023-12-27",
-    "to": "2026-11-27"
+    "to": "2026-12-14"
   },
   "items": [
+    {
+      "date": "2026-12-14",
+      "dateType": "발행일",
+      "publisher": "한국보험신문",
+      "title": "[최학희의 금융경제 이야기] 부모의 집 한 채, 노후 생활비로 이어지는 길을 찾자",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94282",
+      "kind": "기고·칼럼",
+      "detail": "기고·칼럼",
+      "topic": "금융·생활설계",
+      "id": "media-insnews-94282",
+      "seriesId": "insnews-finance"
+    },
     {
       "date": "2026-11-23",
       "dateType": "발행일",
@@ -15,7 +27,8 @@
       "detail": "기고·칼럼",
       "topic": "금융·생활설계",
       "id": "media-492b3a7f",
-      "thumbnail": "https://cdn.insnews.co.kr/news/photo/202611/93864_59014_3123.png"
+      "thumbnail": "https://cdn.insnews.co.kr/news/photo/202611/93864_59014_3123.png",
+      "seriesId": "insnews-finance"
     },
     {
       "date": "2026-11-02",
@@ -27,7 +40,8 @@
       "detail": "기고·칼럼",
       "topic": "금융·생활설계",
       "id": "media-60af4b49",
-      "thumbnail": "https://cdn.insnews.co.kr/news/photo/202610/93503_58594_3546.png"
+      "thumbnail": "https://cdn.insnews.co.kr/news/photo/202610/93503_58594_3546.png",
+      "seriesId": "insnews-finance"
     },
     {
       "date": "2026-10-30",
@@ -464,12 +478,12 @@
     }
   ],
   "homeFeatured": [
-    "media-492b3a7f",
+    "media-insnews-94282",
     "media-04bf7475",
     "media-f61ea2d6",
     "media-b03f5a87"
   ],
-  "homeSelectionNote": "주요 매체별 대표 자료를 한 건씩 골라 최신순으로 표시",
+  "homeSelectionNote": "한국보험신문 연재는 최신 회차의 seriesId로 전체를 묶고, 다른 매체는 대표 자료를 한 건씩 표시",
   "programs": [
     {
       "id": "seniortv-trend2025-mc",
