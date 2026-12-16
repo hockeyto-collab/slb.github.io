@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/dear-senior/media/script.woff",
+      "destination": "https://hockeyto-collab.github.io/dear-senior/media/script.woff"
+    },
+    {
+      "source": "/dear-senior/media/paper.woff",
+      "destination": "https://hockeyto-collab.github.io/dear-senior/media/paper.woff"
+    }
+  ]
+}
