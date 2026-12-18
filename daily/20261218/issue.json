@@ -21,7 +21,8 @@
       "url": "https://prtimes.jp/main/html/rd/p/000000228.000068011.html",
       "topic": "생활 지원",
       "pick": "노후 지원 서비스, 요금이 싸다는 말보다 궁금한 건?",
-      "note": "일본의 조사에서 명확한 요금 체계는 1위, 타사보다 저렴한 가격은 7위였다."
+      "note": "일본의 조사에서 명확한 요금 체계는 1위, 타사보다 저렴한 가격은 7위였다.",
+      "short": "노후 지원 서비스 선택 명확한 요금 체계가 1위"
     },
     {
       "category": "global",
@@ -43,7 +44,8 @@
       "title": "스코틀랜드 고령인구가 17% 늘 때 공적 돌봄 이용자는 28% 늘 전망이다",
       "summary": "스코틀랜드 정부는 2027~2037년 65세 이상 인구가 17% 늘 것으로 봤다. 같은 연령대의 공적 돌봄 이용자는 19만 1천 명에서 24만 5천 명으로 늘어날 전망이다.",
       "url": "https://www.gov.scot/publications/projected-social-care-needs-scotland-2027-2037/",
-      "topic": "돌봄"
+      "topic": "돌봄",
+      "short": "고령인구 17% 늘 때 돌봄 이용자 28% 증가 전망"
     },
     {
       "category": "global",
@@ -54,7 +56,8 @@
       "title": "시니어 주택 개발에 돈을 빌려준 펀드가 운영사 지분 절반을 샀다",
       "summary": "덱서스 펀드는 시니어 주택 운영사 LDK헬스케어에 개발 자금을 빌려준 데 이어 지분 50%를 인수했다. 덱서스가 밝힌 3개 단지의 전체 입주율은 95% 이상이다.",
       "url": "https://www.dexus.com/news-insights/insights/beyond-demographics-opportunity-australian-seniors-living.html",
-      "topic": "시니어 주택"
+      "topic": "시니어 주택",
+      "short": "시니어 주택에 투자한 펀드 대출에서 공동 소유로"
     },
     {
       "category": "business",

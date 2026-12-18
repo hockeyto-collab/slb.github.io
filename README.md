@@ -8,7 +8,10 @@ GitHub Pages는 `main` 브랜치의 루트(`/`)를 게시 소스로 사용합니
 
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 최학희 소개, 전문 분야와 연구 콘텐츠 |
+| `index.html` | 최학희 소개, 오늘의 질문, 전문 분야와 연구 콘텐츠 |
+| `daily.html` | 최학희의 Daily Trend Research 최신호 |
+| `daily-YYYYMMDD.html` | 발행일별 공유용 고정 페이지 |
+| `daily/` | 발행 목록, 호별 원고, 한 장 PDF, SNS 요약 이미지와 공유용 표지 |
 | `publication.html` | 연구, 시니어트렌드 시리즈와 관련 저서 |
 | `magazine.html` | 마케팅·비즈니스·빈틈 1·2 매거진 |
 | `education.html` | 교육 소개와 생활 질문·대전환 지도 |
@@ -126,3 +129,12 @@ GA4 데이터 스트림 설정에서는 **향상된 측정 스위치를 끈 상�
 2026년 12월 18일 배포분부터 GA4 ‘페이지 및 화면’ 보고서의 ‘콘텐츠 그룹’은 **내 점검**, **일반 방문**, **구분 불가**로 나뉩니다. 예전 콘텐츠 그룹은 페이지 종류이며 과거 데이터는 바뀌지 않습니다. 페이지 종류는 기존 페이지 제목(`SLB | home` 등)과 `page_type`으로 확인합니다. 기기별 분석에는 GA4 관리 → 데이터 표시 → 맞춤 정의에서 이벤트 범위의 **방문자 구분 / visitor_type**, **내 기기 구분 / owner_device**를 사용합니다. 두 주소는 저장 공간이 달라 각각 사용하는 브라우저에서 한 번씩 등록합니다.
 
 기기 자체가 아니라 등록한 브라우저를 기준으로 구분합니다. 다른 브라우저·시크릿 모드·사이트 데이터 삭제 시 다시 등록해야 합니다. 과거 접속을 소급 분류하지 않으며, 공유 기기의 다른 사용자도 같은 브라우저 표시를 따릅니다. 등록을 해제하려면 같은 설정 페이지에서 '내 기기 표시 해제'를 사용합니다. 이는 로그인 또는 보안 기능이 아닙니다.
+
+
+## Daily Trend Research 발행
+
+1. 저장소 루트에서 `daily/20261218/issue.json` 양식에 따라 `daily/YYYYMMDD/issue.json`을 작성합니다. 발행일은 한국시간, 호수는 2026년 12월 18일을 001호로 센 날짜입니다. 원문을 각각 확인한 뒤 글로벌 4건, 비즈니스 3건, 라이프스타일 3건 순서로 정리합니다.
+2. `highlights`에는 분야별 대표 기사의 순번(1부터 시작)을 적습니다. 해당 기사의 `pick`과 `note`를 웹과 SNS에 함께 사용합니다. PDF에 긴 제목은 `short`, 긴 요약은 `abstract`에 의미가 같은 짧은 문장으로 적을 수 있습니다. `comment`는 사실과 구분해 싣는 편집 해설입니다.
+3. Linux에서 Noto Sans CJK, fontconfig와 Python 패키지 fonttools, reportlab, pymupdf, qrcode, Pillow, zxing-cpp를 준비하고 `python3 scripts/issue.py daily/YYYYMMDD/issue.json`을 실행합니다. 홈페이지의 `assets/trend-2027.webp` 표지를 사용합니다. 이미 발행 목록에 있는 날짜는 중복 발행을 중단합니다.
+4. A4 한 장, QR 두 개, 기사 원문 10개, 책·홈페이지·최신호 링크를 자동 검사합니다. 결과물의 수치, 출처, 줄바꿈과 링크 미리보기도 확인합니다. 해당 일자 폴더의 네 파일, 날짜별 HTML, daily.html, daily/archive.json, index.html의 데일리 영역과 sitemap.xml을 함께 반영합니다.
+5. GitHub Pages 배포 후 공식 사이트에서 최신호와 날짜별 공유 주소를 각각 확인합니다. 상시 안내는 https://seniorlifebusiness.vercel.app/daily.html 을 사용하고 특정 호를 나눌 때는 해당 호의 공유 버튼에서 복사합니다.
