@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-18",
+  "number": "001",
+  "question": "2027년, 내 집 한 채로 생활비와 돌봄비를 감당할 수 있을까?",
+  "lede": "살던 집에 머물 때와 이사할 때, 매달 수입에서 주거비와 돌봄비를 빼고 비교해 보자.",
+  "comment": "집을 옮기면 생활비가 얼마나 달라질까. 한국의 주택연금 제도 변화와 일본의 주거 상담 사례를 함께 읽다 보니, 이사할 동네에서 누가 나를 돌봐 줄지 궁금해진다. 일주일에 세 번 돌봄을 받는다고 가정해 보자. 지금 사는 곳과 이사할 곳에서 비용과 대기 기간은 얼마나 다를까?",
+  "highlights": [
+    1,
+    6,
+    8
+  ],
+  "items": [
+    {
+      "category": "global",
+      "country": "일본",
+      "source": "일본종합연구소",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "노후 지원 서비스, 가장 많이 따진 건 명확한 요금 체계였다",
+      "summary": "7월 일본의 40~80대 8,308명이 답한 선택 기준 중 ‘명확한 요금 체계’가 49.7%로 가장 높았다. ‘다른 회사보다 저렴한 가격’은 30.4%로 7위였다(복수응답).",
+      "url": "https://prtimes.jp/main/html/rd/p/000000228.000068011.html",
+      "topic": "생활 지원",
+      "pick": "노후 지원 서비스, 요금이 싸다는 말보다 궁금한 건?",
+      "note": "일본의 조사에서 명확한 요금 체계는 1위, 타사보다 저렴한 가격은 7위였다."
+    },
+    {
+      "category": "global",
+      "country": "미국",
+      "source": "AARP",
+      "published": "2026-12-16",
+      "updated": true,
+      "title": "미국 50세 이상 절반이 내년엔 더 싼 상품을 찾는다",
+      "summary": "11월에 미국 50세 이상 1,076명에게 내년 소비 계획을 물었다. 50%는 일상용품을 더 싸게 살 방법을 찾고, 49%는 외식이나 여가에 돈을 덜 쓸 것으로 내다봤다.",
+      "url": "https://www.aarp.org/pri/topics/work-finances-retirement/financial-security-retirement/price-pressures-and-consumer-spending/",
+      "topic": "소비"
+    },
+    {
+      "category": "global",
+      "country": "영국",
+      "source": "스코틀랜드 정부",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "스코틀랜드 고령인구가 17% 늘 때 공적 돌봄 이용자는 28% 늘 전망이다",
+      "summary": "스코틀랜드 정부는 2027~2037년 65세 이상 인구가 17% 늘 것으로 봤다. 같은 연령대의 공적 돌봄 이용자는 19만 1천 명에서 24만 5천 명으로 늘어날 전망이다.",
+      "url": "https://www.gov.scot/publications/projected-social-care-needs-scotland-2027-2037/",
+      "topic": "돌봄"
+    },
+    {
+      "category": "global",
+      "country": "호주",
+      "source": "덱서스",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "시니어 주택 개발에 돈을 빌려준 펀드가 운영사 지분 절반을 샀다",
+      "summary": "덱서스 펀드는 시니어 주택 운영사 LDK헬스케어에 개발 자금을 빌려준 데 이어 지분 50%를 인수했다. 덱서스가 밝힌 3개 단지의 전체 입주율은 95% 이상이다.",
+      "url": "https://www.dexus.com/news-insights/insights/beyond-demographics-opportunity-australian-seniors-living.html",
+      "topic": "시니어 주택"
+    },
+    {
+      "category": "business",
+      "country": "한국",
+      "source": "국토교통부",
+      "published": "2026-12-17",
+      "updated": false,
+      "title": "수도권 집을 임대해도 주택연금을 받을 길이 열린다",
+      "summary": "내년 1월 1일부터 주택연금과 전월세 안심신탁을 연계한다. 수도권 담보주택 2년 이상 실거주, 비수도권 이주 등 요건을 갖추고 주택금융공사의 승인을 받아야 한다.",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978205&pWise=mSub&pWiseSub=RT1",
+      "topic": "주택연금"
+    },
+    {
+      "category": "business",
+      "country": "일본",
+      "source": "도큐리버블",
+      "published": "2026-12-17",
+      "updated": false,
+      "title": "복지용구를 빌리던 가족이 집 처분 상담까지 받는다",
+      "summary": "프랑스베드는 시설 입주를 앞두고 집을 어떻게 할지 고민하는 고객을 도큐리버블에 소개한다. 도큐리버블은 돌봄이 필요한 고객에게 복지용구 대여를 안내한다.",
+      "url": "https://www.livable.co.jp/corp/release/2026/20261217.html",
+      "topic": "주거 상담",
+      "pick": "부모님이 시설로 옮기시면 집은 어떻게 하죠?",
+      "note": "일본 복지용구 대여사가 고객의 질문을 부동산 회사의 매각 상담으로 연결했다."
+    },
+    {
+      "category": "business",
+      "country": "일본",
+      "source": "스마트아이디어",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "가계부 앱이 부모님 재산을 얼마나 아는지 묻는다",
+      "summary": "가계부 앱 오카네레코는 3분 상속 준비 점검에서 ‘모른다’는 답도 미리 살필 문제로 짚어준다. 이용자는 결과를 보고 30분 무료 온라인 상담을 신청할 수 있다.",
+      "url": "https://prtimes.jp/main/html/rd/p/000000061.000012167.html",
+      "topic": "상속"
+    },
+    {
+      "category": "life",
+      "country": "한국",
+      "source": "에어비앤비",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "국내 에어비앤비 60세 이상 호스트가 5년 새 두 배로 늘었다",
+      "summary": "9월 말 국내 에어비앤비의 60세 이상 호스트 수는 5년 전의 두 배로 늘었다. 같은 기간 60세 미만은 약 15% 늘었다. 국내 호스트 약 5명 중 1명이 60세 이상이다.",
+      "url": "https://news.airbnb.com/ko/korea-senior-hosts",
+      "topic": "일과 소득",
+      "pick": "숙소를 운영하는 60세 이상, 5년 새 두 배로",
+      "note": "국내 에어비앤비 호스트 약 다섯 명 중 한 명이 60세 이상이다."
+    },
+    {
+      "category": "life",
+      "country": "한국",
+      "source": "매일경제 MK픽",
+      "published": "2026-12-17",
+      "updated": false,
+      "title": "결혼 후 부모님께 가장 드리고 싶은 선물은 여행이었다",
+      "summary": "메링이 예비·신혼부부에게 결혼 후 부모님께 드리고 싶은 선물을 물었다. 응답 3,151건 중 여행이 43.8%로 가장 많았다. 여행에는 호텔 숙박과 나들이도 포함됐다.",
+      "url": "https://www.mk.co.kr/news/pick/12235338",
+      "topic": "여행"
+    },
+    {
+      "category": "life",
+      "country": "일본",
+      "source": "하쿠주생과학연구소",
+      "published": "2026-12-16",
+      "updated": false,
+      "title": "겨울에 몸이 불편할 때 어떤 활동을 줄였을까?",
+      "summary": "겨울철 몸이 불편했던 60~79세 317명 중 30.6%가 활동을 줄이거나 포기한 적이 있다고 답했다. 외출·산책은 17.0%, 여행·장거리 외출은 13.2%였다.",
+      "url": "https://prtimes.jp/main/html/rd/p/000000120.000078951.html",
+      "topic": "건강"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+/* Daily research in the shared masthead and the opening feature. */
+.institutional .site-header a.daily-nav,
+.institutional .daily-shortcut{color:#0a6761;font-weight:700}
+.institutional .daily-shortcut{display:none}
+.institutional .daily-nav::before,
+.institutional .daily-shortcut::before{
+  content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  margin-right:6px;background:#bc8d46;flex-shrink:0
+}
+.institutional .daily-invite{
+  display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:12px;
+  font-size:1rem;line-height:1.5;font-weight:700;color:#095f5c;text-decoration:none
+}
+.institutional .daily-invite:hover{text-decoration:underline;text-underline-offset:.32em}
+.institutional .daily-entry{display:block;background:#fff;color:var(--navy);text-decoration:none;border-bottom:1px solid #e0e9e8}
+.institutional .daily-entry:focus-visible{outline-offset:-5px}
+.institutional .daily-entry:hover{background:#f7faf9}
+.daily-entry .daily-entry-inner{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;
+  gap:clamp(18px,2.1vw,36px);padding:23px 0;line-height:1.55
+}
+.daily-entry-label{
+  display:inline-flex;align-items:center;gap:12px;font-family:Arial,sans-serif;
+  font-size:.93rem;letter-spacing:.005em;font-weight:700;color:#0d6660
+}
+.daily-entry-label time{font-variant-numeric:tabular-nums;padding-right:12px;border-right:1px solid #c4d4d3;color:#274852}
+.daily-entry-question{font-size:clamp(1.06rem,1.52vw,1.28rem);letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.daily-entry-link{display:inline-flex;align-items:center;gap:10px;font-size:1rem;font-weight:700;letter-spacing:-.03em;color:#0d655c}
+.daily-entry:is(:hover,:focus-visible) .daily-entry-link{text-decoration:underline;text-underline-offset:.3em}
+@media(min-width:1001px) and (max-width:1240px){
+  .institutional .navlinks{gap:clamp(13px,calc(5vw - 36px),24px)}
+}
+@media(max-width:1000px){
+  .institutional .daily-shortcut{
+    margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+    min-height:44px;line-height:1.4;white-space:nowrap;font-size:.9375rem;text-decoration:none
+  }
+  .institutional .mobile-menu summary{padding-left:0}
+  .daily-entry .daily-entry-inner{grid-template-columns:1fr auto;gap:6px 16px;padding:18px 0 21px}
+  .daily-entry-label{grid-area:1/1}
+  .daily-entry-link{grid-area:1/2}
+  .daily-entry-question{grid-area:2/1/auto/-1;font-size:1.18rem}
+}
+@media(max-width:540px){
+  .institutional .site-nav{gap:14px}
+  .daily-entry .daily-entry-inner{gap:7px 10px;padding:17px 0 18px}
+  .daily-entry-label{font-size:.87rem;gap:9px}
+  .daily-entry-label time{padding-right:9px}
+  .daily-entry-link{font-size:.88rem;gap:5px}
+  .daily-entry-link svg{width:18px}
+  .daily-entry-question{font-size:1.125rem;line-height:1.55;letter-spacing:-.03em}
+}
+@media(max-width:380px){
+  .institutional .site-nav{gap:9px}
+  .institutional .daily-shortcut::before{display:none}
+  .institutional .mobile-menu summary{gap:5px}
+  .daily-entry-label{font-size:.81rem;gap:7px}
+  .daily-entry-label time{padding-right:7px}
+  .daily-entry-link{font-size:.81rem;gap:4px}
+  .daily-entry-link svg{width:16px}
+}
+@media(max-width:350px){
+  .institutional .site-nav .brand{font-size:.93rem}
+  .institutional .site-nav .brand small{font-size:.58rem}
+  .daily-entry-link{font-size:0;gap:0}
+  .daily-entry-link svg{width:22px}
+}
+@media print{.institutional .daily-shortcut{display:none}}
