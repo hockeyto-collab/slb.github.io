@@ -23,6 +23,7 @@
   var file = path.slice(prefix.length) || 'index.html';
   var page = allowed(pages, file) ? pages[file] : null;
   if (/^daily-[0-9]{8}\.html$/.test(file)) page = 'daily_issue';
+  if (/^thought-[0-9]+\.html$/.test(file)) page = 'research_note';
   if (config.enabled !== true || typeof id !== 'string' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
   if (path.indexOf(prefix) !== 0 || !page) return;
   if (window['ga-disable-' + id] === true) return;

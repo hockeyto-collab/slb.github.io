@@ -138,3 +138,13 @@ GA4 데이터 스트림 설정에서는 **향상된 측정 스위치를 끈 상�
 3. Linux에서 Noto Sans CJK, fontconfig와 Python 패키지 fonttools, reportlab, pymupdf, qrcode, Pillow, zxing-cpp를 준비하고 `python3 scripts/issue.py daily/YYYYMMDD/issue.json`을 실행합니다. 홈페이지의 `assets/trend-2027.webp` 표지를 사용합니다. 이미 발행 목록에 있는 날짜는 중복 발행을 중단합니다.
 4. A4 한 장, QR 두 개, 기사 원문 10개, 책·홈페이지·최신호 링크를 자동 검사합니다. 결과물의 수치, 출처, 줄바꿈과 링크 미리보기도 확인합니다. 해당 일자 폴더의 네 파일, 날짜별 HTML, daily.html, daily/archive.json, index.html의 데일리 영역과 sitemap.xml을 함께 반영합니다.
 5. GitHub Pages 배포 후 공식 사이트에서 최신호와 날짜별 공유 주소를 각각 확인합니다. 상시 안내는 https://seniorlifebusiness.vercel.app/daily.html 을 사용하고 특정 호를 나눌 때는 해당 호의 공유 버튼에서 복사합니다.
+
+## 최학희의 단상
+
+[데일리 리서치의 단상](https://seniorlifebusiness.vercel.app/daily.html#thoughts)에는 [최학희 브런치](https://brunch.co.kr/@hockeyto)의 공개 글 중 본문과 직접 만든 썸네일, 별도의 한 장 요약이 모두 있는 리서치만 싣습니다. 첫 글은 2026년 12월 17일 「부모님과 여행」입니다.
+
+1. 글에 들어 있는 그림을 눈으로 확인합니다. 브런치가 자동으로 잘라 주는 목록 이미지, 사진, 광고, 책 표지, 같은 그림의 다른 크기를 썸네일과 요약 한 쌍으로 간주하지 않습니다. 둘 중 하나라도 없으면 현행 글을 유지합니다.
+2. 원래 발행일과 제목·본문·서명을 보존합니다. 글 번호별로 두 원본을 해상도와 구도를 유지한 WebP 형식으로 보관합니다. 경로는 `thoughts/글번호/cover.webp`와 `thoughts/글번호/summary.webp`입니다. 같은 글의 ID를 중복해서 넣지 않습니다.
+3. `thoughts/archive.json`에 첫 글과 같은 형식의 항목을 추가합니다. `paragraphs`에는 본문만, `signature`에는 원래 서명, `summaryTitle`에는 요약 그림의 제목을 넣습니다. 대체 텍스트에는 그림을 읽기 어려운 독자에게 필요한 내용을 담습니다.
+4. 프로젝트 루트에서 Pillow가 있는 Python으로 `python3 scripts/thoughts.py 글번호`를 실행합니다. 여러 글이 있을 때는 글번호를 공백으로 구분합니다. 홈과 데일리 최신호, 다음 호 템플릿, 자료실 목록과 사이트맵, 글별 고정 페이지와 공유용 JPEG가 함께 갱신됩니다. 이미 발행한 일자별 리서치는 발행 당시 단상을 유지합니다.
+5. 새 글만 추가하고 날짜별 링크와 이미지 연결을 확인합니다. 새 글이 없을 때는 기존 게시물과 발행일을 그대로 유지합니다.
