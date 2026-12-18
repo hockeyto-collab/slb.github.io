@@ -41,7 +41,7 @@
     .owner-settings noscript p{padding:18px;background:#fff5ed;border:1px solid #d8bda7}
     @media(max-width:640px){.owner-header-inner{padding:20px;min-height:76px;gap:14px}.owner-header .brand{font-size:16px}.owner-header-link{font-size:14px}.owner-main{padding:34px 20px 48px}.owner-panel{padding:24px 20px}.owner-status{font-size:19px}.owner-device-grid{grid-template-columns:1fr}.owner-device-button{min-height:86px}.owner-secondary-actions{display:grid;grid-template-columns:1fr}.owner-return .button{width:100%}}
   </style>
-  <script defer src="assets/analytics-settings.js?v=20261201"></script>
+  <script defer src="assets/analytics-settings.js?v=20261218"></script>
 </head>
 <body class="institutional owner-settings">
   <a class="skip-link" href="#main-content">본문 바로가기</a>
@@ -54,7 +54,7 @@
   <main class="owner-main" id="main-content">
     <p class="label">VISIT SETTINGS</p>
     <h1>내 기기 방문 표시</h1>
-    <p class="owner-intro">내가 홈페이지를 확인한 방문을 일반 방문과 구분합니다. 노트북과 휴대폰에서 이 페이지를 각각 열고 해당 버튼을 눌러 주세요.</p>
+    <p class="owner-intro">홈페이지를 점검할 때 쓰는 브라우저에서 아래 기기를 한 번만 선택하세요. 다음 방문부터 ‘내 점검’으로 구분합니다. 이 설정 화면은 조회수에 포함되지 않습니다.</p>
     <noscript><p>기기 표시를 저장하려면 브라우저에서 JavaScript를 허용한 뒤 이 페이지를 다시 열어 주세요.</p></noscript>
     <section class="owner-panel" aria-labelledby="owner-status-heading">
       <h2 id="owner-status-heading">현재 이 브라우저의 표시</h2>
@@ -78,13 +78,14 @@
         <button class="button light" type="button" id="owner-device-clear" disabled>내 기기 표시 해제</button>
       </div>
     </fieldset>
+    <div class="owner-return"><a class="button" href="index.html">홈페이지로 돌아가기</a></div>
     <div class="owner-notes">
       <p><strong>등록 후 방문부터 구분됩니다.</strong> 이미 홈페이지가 열려 있다면 새로고침하거나 아래 버튼으로 홈에 다시 들어가 주세요. 내 방문도 통계에 남으며, 별도로 구분해 볼 수 있습니다.</p>
       <p>표시는 <strong>지금 사용하는 브라우저에만</strong> 저장됩니다. 다른 브라우저를 사용하거나 브라우저 저장 데이터를 지우면 다시 등록해야 합니다. 시크릿 모드의 표시는 창을 닫으면 사라질 수 있습니다.</p>
       <p>Wi-Fi와 모바일 데이터 사이를 이동해도 같은 브라우저에서는 표시가 유지됩니다. 이 설정은 방문을 구분하는 표시이며 계정 로그인이나 소유자 인증 기능은 아닙니다.</p>
-      <p>내 방문을 따로 보는 보고서 설정은 Google Analytics에서 진행합니다.</p>
+      <p><strong>두 주소를 모두 이용한다면</strong> 같은 기기라도 주소마다 한 번씩 등록하세요. <a id="other-site-settings" hidden target="_blank" rel="noopener noreferrer"></a></p>
+      <p><strong>통계를 볼 때</strong> Google 애널리틱스의 ‘페이지 및 화면’ 보고서에서 ‘콘텐츠 그룹’을 선택하세요. ‘내 점검’은 등록한 브라우저, ‘일반 방문’은 미등록 브라우저입니다. 저장된 표시를 읽지 못한 경우는 ‘구분 불가’로 표시됩니다.</p>
     </div>
-    <div class="owner-return"><a class="button" href="index.html">홈페이지로 돌아가기</a></div>
   </main>
 </body>
 </html>

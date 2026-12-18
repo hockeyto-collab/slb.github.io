@@ -9,6 +9,21 @@
   var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-owner-device]'));
   if (!status || !feedback || !clear) return;
 
+  // Device labels belong to the origin on which they were set. Never pass
+  // an owner marker in shareable URLs or silently register a second site.
+  var other = document.getElementById('other-site-settings');
+  if (other) {
+    if (window.location.origin === 'https://seniorlifebusiness.vercel.app') {
+      other.href = 'https://hockeyto-collab.github.io/slb.github.io/analytics-settings.html';
+      other.textContent = '기존 GitHub 주소에서 등록하기 ↗';
+      other.hidden = false;
+    } else if (window.location.origin === 'https://hockeyto-collab.github.io') {
+      other.href = 'https://seniorlifebusiness.vercel.app/analytics-settings.html';
+      other.textContent = '공식 Vercel 주소에서 등록하기 ↗';
+      other.hidden = false;
+    }
+  }
+
   function valid(value) {
     return Object.prototype.hasOwnProperty.call(names, value) ? value : '';
   }
@@ -18,8 +33,8 @@
   }
   function render(value, saved) {
     value = valid(value);
-    status.textContent = value ? names[value] + ' 방문으로 표시됩니다.' : '일반 방문으로 표시됩니다.';
-    if (saved) status.textContent += ' 설정을 저장했습니다.';
+    status.textContent = value ? '내 점검 · ' + names[value] : '일반 방문 · 미등록 브라우저';
+    if (saved) status.textContent += ' (저장 완료)';
     status.setAttribute('data-state', value ? 'owner' : 'general');
     buttons.forEach(function (button) {
       button.disabled = false;
@@ -57,6 +72,7 @@
     button.addEventListener('click', function () { save(button.getAttribute('data-owner-device')); });
   });
   clear.addEventListener('click', function () { save(''); });
+  window.addEventListener('pageshow', refresh);
   window.addEventListener('storage', function (event) {
     if (event.key === key || event.key === null) refresh();
   });

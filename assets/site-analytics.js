@@ -6,7 +6,13 @@
 
   var config = window.SLB_ANALYTICS_CONFIG || {};
   var id = config.measurementId;
-  var prefix = '/slb.github.io/';
+  // The Vercel production alias serves the same site from the domain root.
+  // Exclude previews, the rest of the GitHub account, and other aliases.
+  var origin = window.location.origin;
+  var prefix;
+  if (origin === 'https://seniorlifebusiness.vercel.app') prefix = '/';
+  else if (origin === 'https://hockeyto-collab.github.io') prefix = '/slb.github.io/';
+  else return;
   var pages = {
     'index.html': 'home', 'education.html': 'education', 'lecture.html': 'lecture',
     'consulting.html': 'consulting', 'publication.html': 'research',
@@ -17,7 +23,7 @@
   var file = path.slice(prefix.length) || 'index.html';
   var page = allowed(pages, file) ? pages[file] : null;
   if (config.enabled !== true || typeof id !== 'string' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
-  if (window.location.hostname !== 'hockeyto-collab.github.io' || path.indexOf(prefix) !== 0 || !page) return;
+  if (path.indexOf(prefix) !== 0 || !page) return;
   if (window['ga-disable-' + id] === true) return;
 
   // A device label set explicitly by the owner, scoped to this browser.
@@ -26,8 +32,10 @@
   try {
     var storedDevice = window.localStorage.getItem('slb_owner_device');
     if (storedDevice === 'laptop' || storedDevice === 'phone' || storedDevice === 'other') ownerDevice = storedDevice;
-  } catch (ignore) { /* Storage restrictions must not break the site or measurement. */ }
-  var visitorType = ownerDevice === 'none' ? 'general' : 'owner';
+  } catch (ignore) { ownerDevice = 'unknown'; }
+  var visitorType = ownerDevice === 'unknown' ? 'unknown' : (ownerDevice === 'none' ? 'general' : 'owner');
+  // Built-in Pages and screens breakdown, even without GA4 custom definitions.
+  var visitGroup = { general: '일반 방문', owner: '내 점검', unknown: '구분 불가' }[visitorType];
 
   var courses = { ai: true, business: true, lifecare: true, marketing: true, trust: true, lifelog: true };
   var photos = {
@@ -91,7 +99,8 @@
       page_location: cleanLocation(),
       page_referrer: cleanReferrer(),
       page_title: 'SLB | ' + page,
-      content_group: page,
+      content_group: visitGroup,
+      page_type: page,
       visitor_type: visitorType,
       owner_device: ownerDevice,
       allow_google_signals: false,
@@ -105,6 +114,7 @@
 
   function send(name, params) {
     try {
+      params.content_group = visitGroup;
       params.page_type = page;
       params.visitor_type = visitorType;
       params.owner_device = ownerDevice;
