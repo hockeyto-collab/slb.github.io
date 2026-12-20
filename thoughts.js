@@ -107,23 +107,33 @@
   function compact(value) {
     return value.normalize('NFC').toLowerCase().replace(/(\d)[년월일]/g, '$1').replace(/[\s./-]+/g, '');
   }
-  function bindArchive(data) {
-    if (!Array.isArray(data)) return;
+  // Brunch post numbers and in-house research slugs share the reading list only.
+  function bindArchive([essays, research]) {
     const seen = new Set([feature.dataset.id]), others = [];
-    for (const item of data) {
-      if (!item || !/^[1-9]\d*$/.test(String(item.id)) || seen.has(String(item.id)) ||
+    const dated = $('.dt-top .dt-latest') && $('main[data-edition]');
+    for (const item of [...research, ...essays]) {
+      if (!item || seen.has(String(item.id)) || (dated && item.date > dated.dataset.edition) ||
           !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || typeof item.title !== 'string' ||
           typeof item.summaryTitle !== 'string') continue;
+      const report = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
+      if (report ? report[2] !== item.date.replace(/-/g, '') : !/^[1-9]\d*$/.test(String(item.id))) continue;
       seen.add(String(item.id));
       const tags = Array.isArray(item.tags) ? item.tags : [];
-      others.push({...item, key: compact([item.title, item.summaryTitle, item.date, ...tags].join(' '))});
+      const thumbnail = report ? report[2] + '-' + report[1] + '/share.jpg' : item.id + '/cover.webp';
+      const kind = report ? '한 장 리서치' : '';
+      others.push({...item, thumbnail, kind, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
     }
+    others.sort((a,b) => b.date.localeCompare(a.date));
     if (!others.length) return;
     const input = $('#th-query'), list = $('#th-list'), more = $('#th-more'), count = $('#th-count');
-    const batch = 4;
+    const batch = $('#briefing') ? 2 : 4;
     let limit = batch;
+    const firstReport = others.findIndex(item => item.kind);
+    if (location.hash === '#thought-research') limit = Math.max(limit, firstReport + 1);
     function draw() {
-      const tokens = input.value.trim().split(/\s+/).map(compact);
+      // Treat a spaced date as one search term so "20" cannot match the year 2026.
+      const query = input.value.trim().replace(/(\d)\s*([년월./-])\s*(?=\d)/g, '$1$2');
+      const tokens = query.split(/\s+/).map(compact);
       const hits = others.filter(item => tokens.every(term => item.key.includes(term)));
       const fragment = document.createDocumentFragment();
       for (const item of hits.slice(0, limit)) {
@@ -133,13 +143,24 @@
         a.href = 'thought-' + item.id + '.html';
         thumb.loading = 'lazy';
         thumb.alt = '';
-        thumb.src = 'thoughts/' + item.id + '/cover.webp';
+        thumb.src = 'thoughts/' + item.thumbnail;
         time.dateTime = item.date;
         time.textContent = item.date.replace(/-/g, '. ');
         title.textContent = item.title;
         summary.textContent = item.summaryTitle;
-        info.append(time, title, summary);
-        a.append(thumb, info);
+        info.append(time);
+        if (item.kind) {
+          const kind = document.createElement('small');
+          kind.textContent = item.kind;
+          info.append(kind);
+          a.className = 'th-research';
+          if (item === others[firstReport]) a.id = 'thought-research';
+        }
+        info.append(title, summary);
+        const frame = document.createElement('div');
+        frame.className = 'th-thumb';
+        frame.append(thumb);
+        a.append(frame, info);
         fragment.append(a);
       }
       if (!hits.length) fragment.append('검색 결과가 없습니다. 다른 단어나 날짜를 입력해 보세요.');
@@ -147,7 +168,7 @@
       more.hidden = hits.length <= limit;
       count.textContent = '단상 ' + hits.length + '편 중 ' + Math.min(limit, hits.length) + '편 표시';
     }
-    input.addEventListener('input', () => { limit = batch; draw(); });
+    input.addEventListener('input', () => { limit = input.value.trim() ? 8 : batch; draw(); });
     more.addEventListener('click', () => {
       const start = limit;
       limit += batch;
@@ -156,9 +177,16 @@
     });
     draw();
     archive.hidden = false;
+    if (location.hash === '#thought-research') $('#thought-research')?.scrollIntoView();
   }
-  fetch('thoughts/archive.json', {cache:'no-cache'})
-    .then(response => response.ok ? response.json() : [])
-    .then(bindArchive)
-    .catch(() => { /* The current essay remains fully readable. */ });
+  async function readIndex(path) {
+    try {
+      const response = await fetch(path, {cache:'no-cache'});
+      const items = response.ok ? await response.json() : [];
+      return Array.isArray(items) ? items : [];
+    } catch {
+      return []; // Keep the other collection usable if one request fails.
+    }
+  }
+  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json')]).then(bindArchive);
 })();

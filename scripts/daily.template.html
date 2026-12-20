@@ -24,9 +24,8 @@
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-daily"></script>
 <script defer src="daily.js?v=20261218"></script>
-<link rel="stylesheet" href="thoughts.css?v=1">
-<script defer src="thoughts.js?v=1"></script>
-<link rel="stylesheet" href="one-page-research.css?v=20261220">
+<link rel="stylesheet" href="thoughts.css?v=20261221">
+<script defer src="thoughts.js?v=20261221"></script>
 </head>
 <body class="institutional page-daily">
 <a class="skip-link" href="#main-content">본문 바로가기</a>
@@ -34,44 +33,7 @@ $header
 <main id="main-content" class="dt" data-url="$root$slug" data-latest="${root}daily.html" data-edition="$date">
  <div class="wrap dt-top">
   <div class="dt-title"><a href="daily.html" lang="en">Daily Trend Research</a> <span>최학희의 시니어트렌드</span></div>
-  <nav aria-label="데일리 바로가기">$latest<a href="#thoughts" class="th-nav">최학희의 단상</a><a href="#archive">발행호 찾기</a><a href="#shelf">연구 서가</a></nav>
- </div>
- <section class="dt-lead" aria-labelledby="question">
-  <div class="wrap dt-issue">
-   <div class="dt-copy">
-    <div class="dt-date"><span>NO. $no</span><time datetime="$date">$stamp</time></div>
-    <div class="dt-key">오늘의 질문</div>
-    <h1 id="question">$question</h1>
-    <p class="dt-deck">$description</p>
-    <div class="dt-actions">
-     <a class="dt-btn fill" href="#brief">10건 읽기 $down</a>
-     <a class="dt-btn" href="$folder/brief.pdf" download="시니어라이프_비즈니스_체크_$code.pdf">$download 한 장 PDF</a>
-     <button type="button" class="dt-btn" data-share hidden>$share 공유</button>
-    </div>
-    <div class="dt-phone"><a class="zoom" href="$folder/summary.png">$zoom SNS 요약 크게 보기</a><a href="$folder/summary.png" download="시니어라이프_비즈니스_체크_$code.png">$download 이미지 저장</a></div>
-   </div>
-   <div class="dt-journal">
-    <div class="dt-globe" aria-hidden="true"><svg viewBox="-312 -312 624 624" fill="none" stroke="#47717b" stroke-width=".72"><circle r="243"/><ellipse rx="0.0" ry="243" /><ellipse rx="42.2" ry="243" /><ellipse rx="83.1" ry="243" /><ellipse rx="121.5" ry="243" /><ellipse rx="156.2" ry="243" /><ellipse rx="186.1" ry="243" /><ellipse rx="210.4" ry="243" /><ellipse rx="228.3" ry="243" /><ellipse rx="239.3" ry="243" /><ellipse cy="-239.3" rx="42.2" ry="5.1"/><ellipse cy="-228.3" rx="83.1" ry="10.0"/><ellipse cy="-210.4" rx="121.5" ry="14.6"/><ellipse cy="-186.1" rx="156.2" ry="18.7"/><ellipse cy="-156.2" rx="186.1" ry="22.3"/><ellipse cy="-121.5" rx="210.4" ry="25.3"/><ellipse cy="-83.1" rx="228.3" ry="27.4"/><ellipse cy="-42.2" rx="239.3" ry="28.7"/><ellipse cy="0.0" rx="243.0" ry="29.2"/><ellipse cy="42.2" rx="239.3" ry="28.7"/><ellipse cy="83.1" rx="228.3" ry="27.4"/><ellipse cy="121.5" rx="210.4" ry="25.3"/><ellipse cy="156.2" rx="186.1" ry="22.3"/><ellipse cy="186.1" rx="156.2" ry="18.7"/><ellipse cy="210.4" rx="121.5" ry="14.6"/><ellipse cy="228.3" rx="83.1" ry="10.0"/><ellipse cy="239.3" rx="42.2" ry="5.1"/><ellipse rx="347" ry="113" stroke="#c8a064" stroke-width="1.2" transform="rotate(-56)"/><circle r="6" cx="347" fill="#f3c17c" stroke="none" transform="rotate(-56)"/></svg></div>
-    <a class="dt-paper zoom" href="$folder/summary.png" aria-label="오늘의 SNS 요약 크게 보기"><img src="$folder/summary.png" width="2160" height="2700" alt="$stamp 시니어라이프 비즈니스 체크. 아래에서 핵심 3건을 글로도 읽을 수 있습니다."><span>$zoom</span></a>
-    <a class="dt-sns" href="$folder/summary.png" download="시니어라이프_비즈니스_체크_$code.png">$download SNS 요약 이미지 저장</a>
-   </div>
-  </div>
- </section>
- <div class="wrap">
-  <section class="dt-quick" aria-labelledby="quick">
-   <div class="dt-subhead"><h2 id="quick">먼저 읽는 세 가지</h2><span>시니어라이프 비즈니스 체크</span></div>
-   <div class="dt-picks">$picks</div>
-  </section>
-  <aside class="dt-note" aria-labelledby="perspective">
-   <div><span>RESEARCH NOTE</span><h2 id="perspective">최학희의 관점</h2></div><p>$comment</p>
-  </aside>
-  <section id="brief" class="dt-brief" aria-labelledby="brief-title">
-   <div class="dt-subhead"><h2 id="brief-title">트렌드 리포트 10</h2><button type="button" class="dt-size" aria-pressed="false" hidden>글자 크게</button></div>
-   <div class="dt-filter" role="group" aria-label="분야 선택" hidden>$filters</div>
-   <p class="visually-hidden" role="status" id="filter-result"></p>
-   <div class="dt-items">$rows</div>
-   <details class="dt-method"><summary>자료를 고르고 읽는 기준</summary><p>국내외 정책 발표, 기업의 서비스 사례, 연구와 설문에서 일과 돈, 집과 돌봄에 영향을 줄 변화를 고릅니다. 출처 옆 날짜는 발표일 또는 갱신일입니다. 조사 시점과 시행일, 전망과 실적을 구분하며, 기업이 밝힌 수치는 해당 기업의 자료에 근거합니다. ‘최학희의 관점’은 여러 자료를 연결한 해석입니다.</p></details>
-  </section>
+  <nav aria-label="데일리 바로가기">$latest<a href="#thoughts" class="th-nav">최학희의 단상</a><a href="#briefing">오늘의 질문</a><a href="#brief">리포트 10</a><a href="#archive">발행호 찾기</a><a href="#shelf">연구 서가</a></nav>
  </div>
 <!--thoughts:start-->
 <section id="thoughts" aria-labelledby="th-heading" data-id="2256">
@@ -119,14 +81,43 @@ $header
 </dialog>
 </section>
 <!--thoughts:end-->
-<section class="op-block" id="thought-research" aria-labelledby="op-feature-title">
- <div class="wrap"><div class="op-feature">
-  <a href="thought-care-20261220.html" aria-label="독거 치매와 저녁 돌봄 한 장 리서치 열기"><img src="thoughts/20261220-care/share.jpg" width="1200" height="630" loading="lazy" alt="2023년 지역사회 거주 치매 환자 중 혼자 사는 사람의 비율은 52.6%"></a>
-  <div><p class="op-kicker">최학희의 단상 · 한 장 리서치　<time datetime="2026-12-20">2026. 12. 20</time></p>
-  <h2 class="op-title" id="op-feature-title"><a href="thought-care-20261220.html">저녁 6시, 엄마가 전화를 받지 않는다면?</a></h2>
-  <p class="op-text">혼자 사는 치매 어르신의 저녁 식사와 생활비, 안부 전화가 닿지 않는 날까지. 가족과 지역사회가 함께 준비할 세 가지를 짚어봅니다.</p><div class="op-links"><a class="op-btn op-view" href="thought-care-20261220.html">한 장 보기</a><a class="op-btn " href="thoughts/20261220-care/summary.png" download="최학희의_시니어트렌드_독거치매와_저녁돌봄_20261220.png">PNG 저장</a><a class="op-btn" href="thoughts/20261220-care/brief.pdf" download="최학희의_시니어트렌드_독거치매와_저녁돌봄_20261220.pdf">PDF 저장</a></div></div>
- </div></div>
-</section>
+ <section class="dt-lead" id="briefing" aria-labelledby="question">
+  <div class="wrap dt-issue">
+   <div class="dt-copy">
+    <div class="dt-date"><span>NO. $no</span><time datetime="$date">$stamp</time></div>
+    <div class="dt-key">오늘의 질문</div>
+    <h1 id="question">$question</h1>
+    <p class="dt-deck">$description</p>
+    <div class="dt-actions">
+     <a class="dt-btn fill" href="#brief">10건 읽기 $down</a>
+     <a class="dt-btn" href="$folder/brief.pdf" download="시니어라이프_비즈니스_체크_$code.pdf">$download 한 장 PDF</a>
+     <button type="button" class="dt-btn" data-share hidden>$share 공유</button>
+    </div>
+    <div class="dt-phone"><a class="zoom" href="$folder/summary.png">$zoom SNS 요약 크게 보기</a><a href="$folder/summary.png" download="시니어라이프_비즈니스_체크_$code.png">$download 이미지 저장</a></div>
+   </div>
+   <div class="dt-journal">
+    <div class="dt-globe" aria-hidden="true"><svg viewBox="-312 -312 624 624" fill="none" stroke="#47717b" stroke-width=".72"><circle r="243"/><ellipse rx="0.0" ry="243" /><ellipse rx="42.2" ry="243" /><ellipse rx="83.1" ry="243" /><ellipse rx="121.5" ry="243" /><ellipse rx="156.2" ry="243" /><ellipse rx="186.1" ry="243" /><ellipse rx="210.4" ry="243" /><ellipse rx="228.3" ry="243" /><ellipse rx="239.3" ry="243" /><ellipse cy="-239.3" rx="42.2" ry="5.1"/><ellipse cy="-228.3" rx="83.1" ry="10.0"/><ellipse cy="-210.4" rx="121.5" ry="14.6"/><ellipse cy="-186.1" rx="156.2" ry="18.7"/><ellipse cy="-156.2" rx="186.1" ry="22.3"/><ellipse cy="-121.5" rx="210.4" ry="25.3"/><ellipse cy="-83.1" rx="228.3" ry="27.4"/><ellipse cy="-42.2" rx="239.3" ry="28.7"/><ellipse cy="0.0" rx="243.0" ry="29.2"/><ellipse cy="42.2" rx="239.3" ry="28.7"/><ellipse cy="83.1" rx="228.3" ry="27.4"/><ellipse cy="121.5" rx="210.4" ry="25.3"/><ellipse cy="156.2" rx="186.1" ry="22.3"/><ellipse cy="186.1" rx="156.2" ry="18.7"/><ellipse cy="210.4" rx="121.5" ry="14.6"/><ellipse cy="228.3" rx="83.1" ry="10.0"/><ellipse cy="239.3" rx="42.2" ry="5.1"/><ellipse rx="347" ry="113" stroke="#c8a064" stroke-width="1.2" transform="rotate(-56)"/><circle r="6" cx="347" fill="#f3c17c" stroke="none" transform="rotate(-56)"/></svg></div>
+    <a class="dt-paper zoom" href="$folder/summary.png" aria-label="오늘의 SNS 요약 크게 보기"><img src="$folder/summary.png" width="2160" height="2700" alt="$stamp 시니어라이프 비즈니스 체크. 아래에서 핵심 3건을 글로도 읽을 수 있습니다."><span>$zoom</span></a>
+    <a class="dt-sns" href="$folder/summary.png" download="시니어라이프_비즈니스_체크_$code.png">$download SNS 요약 이미지 저장</a>
+   </div>
+  </div>
+ </section>
+ <div class="wrap">
+  <section class="dt-quick" aria-labelledby="quick">
+   <div class="dt-subhead"><h2 id="quick">먼저 읽는 세 가지</h2><span>시니어라이프 비즈니스 체크</span></div>
+   <div class="dt-picks">$picks</div>
+  </section>
+  <aside class="dt-note" aria-labelledby="perspective">
+   <div><span>RESEARCH NOTE</span><h2 id="perspective">최학희의 관점</h2></div><p>$comment</p>
+  </aside>
+  <section id="brief" class="dt-brief" aria-labelledby="brief-title">
+   <div class="dt-subhead"><h2 id="brief-title">트렌드 리포트 10</h2><button type="button" class="dt-size" aria-pressed="false" hidden>글자 크게</button></div>
+   <div class="dt-filter" role="group" aria-label="분야 선택" hidden>$filters</div>
+   <p class="visually-hidden" role="status" id="filter-result"></p>
+   <div class="dt-items">$rows</div>
+   <details class="dt-method"><summary>자료를 고르고 읽는 기준</summary><p>국내외 정책 발표, 기업의 서비스 사례, 연구와 설문에서 일과 돈, 집과 돌봄에 영향을 줄 변화를 고릅니다. 출처 옆 날짜는 발표일 또는 갱신일입니다. 조사 시점과 시행일, 전망과 실적을 구분하며, 기업이 밝힌 수치는 해당 기업의 자료에 근거합니다. ‘최학희의 관점’은 여러 자료를 연결한 해석입니다.</p></details>
+  </section>
+ </div>
 
  <section class="dt-return" aria-labelledby="again"><div class="wrap">
   <div><h2 id="again">내일의 질문도 여기에서</h2><p>이 주소를 즐겨찾기에 담아 두면 매일 아침 최신호를 읽을 수 있습니다.</p>
