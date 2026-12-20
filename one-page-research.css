@@ -1,0 +1,20 @@
+/* 최학희의 단상 · 한 장 리서치 */
+.op-block,.op-page{color:#0b2844;word-break:keep-all;overflow-wrap:anywhere;scroll-margin-top:90px}
+.op-block{padding:32px 0 52px}
+.op-block .op-feature{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:4%;padding:clamp(16px,3vw,36px);background:#f2f6f5;border-top:3px solid #0c675e;border-radius:0 0 14px 14px}
+.op-block .op-feature img,.op-page .op-art{display:block;width:100%;height:auto;max-width:100%;border-radius:8px;box-shadow:0 6px 24px #0c254217}
+.op-block .op-kicker,.op-page .op-kicker{font-size:15px;line-height:1.65;color:#05675b;font-weight:750;margin:0 0 9px}
+.op-block .op-title,.op-page .op-title{font-size:clamp(23px,2.15vw,32px);font-weight:800;letter-spacing:-.045em;line-height:1.4;color:#0b2844;margin:0}
+.op-block .op-text,.op-page p,.op-page li{font-size:17px;line-height:1.75;letter-spacing:-.02em;color:#344e60;margin:9px 0}
+.op-links{display:flex;gap:8px;flex-wrap:wrap;margin:19px 0 0}
+.op-links a.op-btn{display:inline-flex;justify-content:center;align-items:center;font-size:15px;line-height:1.4;font-weight:700;padding:10px 15px;min-height:44px;border-radius:7px;background:white;border:1px solid #9ebbb7;color:#075d52;text-decoration:none}
+.op-links a.op-view,.op-links a.op-btn:hover,.op-links a.op-btn:focus-visible{background:#075d52;color:white;border-color:#075d52}
+.op-page{width:min(810px,92%);margin:0 auto;padding:40px 0 66px}
+.op-page .op-title{font-size:clamp(26px,4vw,40px)}
+.op-page .op-art{margin:26px 0 30px}
+.op-page details{border-block:1px solid #cad8de;padding:18px 0;margin-bottom:24px}
+.op-page summary,.op-page h2{font-size:21px;font-weight:750;margin:0}
+.op-page summary{cursor:pointer}
+.op-page ul{padding-left:22px}
+.op-page a:not(.op-btn){color:#086156;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:780px){.op-block .op-feature{grid-template-columns:1fr;gap:18px}.op-block .op-feature img{max-width:490px}.op-links a.op-btn{padding:10px 11px;font-size:14px}.op-page{padding-top:24px}.op-block .op-text{font-size:16px}}
