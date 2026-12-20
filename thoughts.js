@@ -126,7 +126,7 @@
     others.sort((a,b) => b.date.localeCompare(a.date));
     if (!others.length) return;
     const input = $('#th-query'), list = $('#th-list'), more = $('#th-more'), count = $('#th-count');
-    const batch = $('#briefing') ? 2 : 4;
+    const batch = 5;
     let limit = batch;
     const firstReport = others.findIndex(item => item.kind);
     if (location.hash === '#thought-research') limit = Math.max(limit, firstReport + 1);
@@ -168,7 +168,7 @@
       more.hidden = hits.length <= limit;
       count.textContent = '단상 ' + hits.length + '편 중 ' + Math.min(limit, hits.length) + '편 표시';
     }
-    input.addEventListener('input', () => { limit = input.value.trim() ? 8 : batch; draw(); });
+    input.addEventListener('input', () => { limit = batch; draw(); });
     more.addEventListener('click', () => {
       const start = limit;
       limit += batch;
