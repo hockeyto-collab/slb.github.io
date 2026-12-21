@@ -71,8 +71,15 @@ def render(latest):
 <link rel="stylesheet" href="welldying.css?v=20261222">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-dual"></script>
+<style id="wd-ask-style">
+header nav.frame a{{white-space:nowrap}}
+header nav.frame .wd-ask{{display:inline-flex;align-items:center;justify-content:center;background:#0f6766;color:#fff;border-radius:7px;min-height:44px;padding:0 16px}}
+@media(max-width:480px){{header nav.frame{{width:calc(100% - 24px);gap:10px;font-size:.9rem}}header nav.frame .brand{{font-size:.965rem;letter-spacing:-.06em}}header nav.frame .wd-ask{{padding-inline:10px}}}}
+@media(max-width:365px){{header nav.frame{{width:calc(100% - 18px);gap:7px;font-size:.875rem;letter-spacing:-.05em}}header nav.frame .brand{{font-size:.9rem}}header nav.frame .brand small{{display:none}}header nav.frame .wd-ask{{padding-inline:7px}}}}
+@media(max-width:319px){{header nav.frame .brand{{display:flex;align-items:center;font-size:0}}header nav.frame .brand small{{display:block;font-size:.75rem;letter-spacing:0;white-space:normal;max-width:6.4em;margin:0}}}}
+</style>
 </head><body>
-<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="{jump}">지난 호</a></nav></header>
+<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="{jump}">지난 호</a><a class="wd-ask" href="contact.html">문의</a></nav></header>
 <main class="frame">
 <div class="mast"><div><h1><a href="welldying.html">웰다잉 한 장 리서치</a></h1><time datetime="{d}">{d.replace('-','. ')} · {issue_no(d)}</time></div></div>
 <section class="hero" aria-label="오늘의 질문"><div class="copy"><span>오늘의 질문</span><h2>{question}</h2><p>{lead}</p>

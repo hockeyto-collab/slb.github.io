@@ -186,7 +186,8 @@ def permalink(a, index):
 <link rel="stylesheet" href="thoughts.css?v=1">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-thoughts"></script>
-<script defer src="thoughts.js?v=1"></script></head>
+<script defer src="thoughts.js?v=1"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
+</head>
 <body class="institutional page-daily th-page"><a class="skip-link" href="#main-content">본문 바로가기</a>
 {header}
 <main class="dt" id="main-content">
