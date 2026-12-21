@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "question": "장례가 끝난 뒤, 전기요금과 통신비는 누가 정리할까?",
+  "lead": "가족과 함께 전기요금 고지서 한 장을 펴고 계약자 이름과 납부 방법, 문의처를 확인해 보자.",
+  "items": [
+    {
+      "title": "상속인이 없다면 공영장례 다음은 누가 맡을까?",
+      "source": "한국 · 파이낸셜경제 12.18",
+      "url": "https://www.fnewstv.com/news/newsview.php?ncode=1065591026548874",
+      "note": "대전 동구의회 김은지 의원은 상속인 등 계약을 정리할 사람이 없을 때 전기·가스 해지와 주택 관리를 도울 제도를 마련하자고 건의했다."
+    },
+    {
+      "title": "노후와 사후 준비를 미루는 이유는?",
+      "source": "일본 · 일본종합연구소 12.16",
+      "url": "https://www.jri.co.jp/company/release/2026/1216/"
+    },
+    {
+      "title": "잉글랜드 호스피스에 매년 1억 파운드 추가",
+      "source": "영국 · Hospice UK 12.17",
+      "url": "https://www.hospiceuk.org/latest-from-hospice-uk/hospice-uk-responds-10-year-plan-britain"
+    },
+    {
+      "title": "사전연명의료의향서 우수 등록기관 20곳",
+      "source": "한국 · 국립연명의료관리기관 12.15",
+      "url": "https://www.lst.go.kr/comm/cardDetail.do?bno=9182"
+    },
+    {
+      "title": "미리 계약한 장례업체, 가족은 알고 있을까?",
+      "source": "일본 · SouSou 12.16",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000165072.html",
+      "note": "일본 도요카와시는 사망이 확인되면 고인이 미리 지정한 사람에게 장례업체 연락처를 전하는 방안을 소소와 함께 시험할 예정이다."
+    },
+    {
+      "title": "안부 확인 뒤에도 복지 서비스까지 연결",
+      "source": "한국 · 보건복지부 12.17",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794216&pWise=mSub&pWiseSub=C2"
+    },
+    {
+      "title": "장례식장에 1인 상차림, 음식물 쓰레기 52.1% 감소",
+      "source": "한국 · TJB 12.17",
+      "url": "https://www.tjb.co.kr/news06/category/view/id/107393/version/1"
+    },
+    {
+      "title": "고인 계좌 자동납부, 조회와 해지는 따로",
+      "source": "한국 · EBN 12.20",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734841",
+      "note": "12월 21일부터 상속인은 고인의 거래 금융사 한 곳을 방문해 계좌 자동납부 내역을 조회할 수 있다. 카드 납부는 제외되며, 해지는 각 청구기관에 요청한다."
+    },
+    {
+      "title": "디지털 정보, 자녀에게 어디까지 알렸나",
+      "source": "일본 · 산홀딩스 12.16",
+      "url": "https://prtimes.jp/main/html/rd/p/000000033.000146686.html"
+    },
+    {
+      "title": "세 형제가 함께한 어머니의 마지막 순간",
+      "source": "한국 · 한국원자력의학원 12.15",
+      "url": "https://www.kcch.re.kr/kirams/board/pressBoardView3.do?no=13632"
+    }
+  ]
+}
