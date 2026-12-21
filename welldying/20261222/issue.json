@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "question": "부모님이 집에서 지내고 싶다면, 연휴 밤엔 누구에게 전화할까?",
+  "lead": "연휴 전 담당 기관에 야간 상담 번호와 방문 가능 시간을 물어 가족과 공유해 보자.",
+  "items": [
+    {
+      "title": "집에서 돌본 가족에게 무엇이 어려웠나",
+      "source": "미국 학술지 · Li 외 12.17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204875/",
+      "note": "재택 임종과 가정형 호스피스에 관한 연구 7편을 검토했다. 사별 가족들은 돌봄에 보람을 느꼈지만 준비가 부족했고 증상 관리가 어려웠다고 답했다."
+    },
+    {
+      "title": "대구 무연고 사망자 961명 중 406명 지원",
+      "source": "한국 · 세계일보 12.21",
+      "url": "https://m.segye.com/ampView/20261220507935"
+    },
+    {
+      "title": "AI와 나눈 돌봄 대화, 의료진에게 요약 전달",
+      "source": "미국 · JPSM 12.18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211702/"
+    },
+    {
+      "title": "사망 후 사흘째 화장, 2025년 전국 75.5%",
+      "source": "한국 · 국회예산정책처 12.17",
+      "url": "https://www.nabo.go.kr/board/file/bulkDown.do?bid=68&idx=9600#page=4"
+    },
+    {
+      "title": "성탄절에도 가정 방문과 24시간 전화 상담",
+      "source": "영국 · 세인트프랜시스 12.15",
+      "url": "https://www.sfh.org.uk/news/christmas-at-saint-francis-hospice-care-never-stops",
+      "note": "세인트프랜시스 호스피스는 성탄절과 새해에도 가정 방문과 24시간 전문 전화 상담을 이어 간다. 환자 의뢰도 연휴 내내 접수하고 검토한다."
+    },
+    {
+      "title": "하루 한 가족이 쓰는 후쿠오카 장례식장",
+      "source": "일본 · 사이엔 12.21",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196759.html"
+    },
+    {
+      "title": "자녀가 멀리 살면 누가 묘지를 돌볼까?",
+      "source": "일본 · 앵커리지 12.17",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000152261.html"
+    },
+    {
+      "title": "퇴원한 날 밤, 배우자는 어디에 전화할까?",
+      "source": "미국 · Hospice News 12.21",
+      "url": "https://hospicenews.com/2026/12/21/hospice-leaders-predictions-for-2027/",
+      "note": "미국 호스피스 단체 NPHI 대표는 퇴원한 심부전 환자의 증상이 악화돼도 배우자가 연락할 곳이 없는 사례를 들어 재택 완화의료의 필요성을 짚었다."
+    },
+    {
+      "title": "사별 후 첫 연말, 모임에 잠깐만 가도 된다",
+      "source": "미국 · 이레델 호스피스 12.18",
+      "url": "https://www.hoic.org/grief-during-the-holidays-how-to-get-through/"
+    },
+    {
+      "title": "동짓날 대구에서 홈리스 이웃을 기억한다",
+      "source": "한국 · 경향신문 12.21",
+      "url": "https://www.khan.co.kr/article/202612211433001/amp"
+    }
+  ]
+}
