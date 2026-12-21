@@ -55,20 +55,58 @@ old={p['date']:p for p in previous}
 ensure(not old or d>=max(old),'Do not overwrite a newer front page')
 old[d]={'date':d,'question':data['question']}
 rows=[old[v] for v in sorted(old,reverse=True)]
-links=''.join(f'<li><a href="welldying-{stamp(r["date"])}.html"><time datetime="{r["date"]}">{r["date"].replace("-", ". ")} · {issue_no(r["date"])}</time><b>{text(r["question"])}</b></a></li>' for r in rows)
+def archive_section():
+    links = []
+    for row in rows:
+        day = row['date']
+        links.append(
+            f'<li><a href="welldying-{stamp(day)}.html">'
+            f'<time datetime="{day}">{day.replace("-", ". ")} · {issue_no(day)}</time>'
+            f'<b>{text(row["question"])}</b></a></li>'
+        )
+    recent, older = links[:5], links[5:]
+    more = ''
+    if older:
+        more = (
+            '<details><summary><span>전체 보기</span><span>접기</span></summary>'
+            f'<ul>{"".join(older)}</ul></details>'
+        )
+    return (
+        '<section id="archive" aria-labelledby="archive-heading">'
+        f'<h2 id="archive-heading">날짜별 리서치</h2><ul>{"".join(recent)}</ul>{more}</section>'
+    )
+
+# Only the newest page is republished daily. Keep dated pages current as well.
+refresh_archive = """<script>
+(async () => {
+  const archive = document.getElementById('archive');
+  try {
+    const response = await fetch('welldying.html', {cache: 'no-cache'});
+    if (!response.ok) return;
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const next = page.getElementById('archive');
+    if (!next || !next.querySelector('time') ||
+        next.querySelector('time').dateTime <= archive.querySelector('time').dateTime) return;
+    const more = next.querySelector('details');
+    if (more && archive.querySelector('details[open]')) more.open = true;
+    archive.replaceChildren(...next.children);
+  } catch {
+    // Keep the issue's built-in list available offline.
+  }
+})();
+</script>"""
 urlbase='https://seniorlifebusiness.vercel.app/'
 dated='welldying-'+key+'.html'
 def render(latest):
     current='welldying.html' if latest else dated
-    jump='#archive' if latest else 'welldying.html#archive'
-    bottom=f'<section id="archive"><h2>날짜별 리서치</h2><ul>{links}</ul></section>' if latest else '<div class="back"><a href="welldying.html#archive">날짜별 리서치 전체 보기</a></div>'
+    bottom = archive_section() + ('' if latest else refresh_archive)
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{question} | 최학희의 웰다잉 한 장 리서치</title>
 <meta name="description" content="{lead}"><meta name="author" content="최학희">
 <link rel="canonical" href="{urlbase}{current}"><meta property="og:type" content="article"><meta property="og:title" content="{question}">
 <meta property="og:description" content="{lead}"><meta property="og:url" content="{urlbase}{current}"><meta property="og:image" content="{urlbase}{folder}/summary.png">
-<link rel="stylesheet" href="welldying.css?v=20261222">
+<link rel="stylesheet" href="welldying.css?v=20261222-archive">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-dual"></script>
 <style id="wd-ask-style">
@@ -79,7 +117,7 @@ header nav.frame .wd-ask{{display:inline-flex;align-items:center;justify-content
 @media(max-width:319px){{header nav.frame .brand{{display:flex;align-items:center;font-size:0}}header nav.frame .brand small{{display:block;font-size:.75rem;letter-spacing:0;white-space:normal;max-width:6.4em;margin:0}}}}
 </style>
 </head><body>
-<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="{jump}">지난 호</a><a class="wd-ask" href="contact.html">문의</a></nav></header>
+<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="#archive">지난 호</a><a class="wd-ask" href="contact.html">문의</a></nav></header>
 <main class="frame">
 <div class="mast"><div><h1><a href="welldying.html">웰다잉 한 장 리서치</a></h1><time datetime="{d}">{d.replace('-','. ')} · {issue_no(d)}</time></div></div>
 <section class="hero" aria-label="오늘의 질문"><div class="copy"><span>오늘의 질문</span><h2>{question}</h2><p>{lead}</p>
