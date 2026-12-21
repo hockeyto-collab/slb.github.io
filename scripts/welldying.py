@@ -72,7 +72,7 @@ def render(latest):
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-dual"></script>
 </head><body>
-<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">시니어프로젝트</a><a href="{jump}">지난 호</a></nav></header>
+<header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="{jump}">지난 호</a></nav></header>
 <main class="frame">
 <div class="mast"><div><h1><a href="welldying.html">웰다잉 한 장 리서치</a></h1><time datetime="{d}">{d.replace('-','. ')} · {issue_no(d)}</time></div></div>
 <section class="hero" aria-label="오늘의 질문"><div class="copy"><span>오늘의 질문</span><h2>{question}</h2><p>{lead}</p>
