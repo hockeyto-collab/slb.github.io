@@ -4,7 +4,7 @@
 #senior-projects h2{font-size:clamp(1.45rem,2.2vw,2rem);line-height:1.25;letter-spacing:-.055em;font-weight:800;margin:0;color:#103446}
 #senior-projects .sp-admin{gap:6px;font-size:.9rem;font-weight:600;color:#526771;min-height:40px;white-space:nowrap;text-decoration:none}
 #senior-projects a:focus-visible{outline:3px solid #157c75;outline-offset:5px}
-#senior-projects .sp-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.5vw,22px);scroll-margin-top:160px}
+#senior-projects .sp-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(12px,1.5vw,22px);scroll-margin-top:160px}
 #senior-projects .sp-item{min-width:0;display:block;scroll-margin-top:170px;text-decoration:none;color:inherit}
 #senior-projects .sp-image{display:block;position:relative;aspect-ratio:3/2;border-radius:12px;overflow:hidden;background:#ecf1ef}
 #senior-projects img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
@@ -15,7 +15,12 @@
 #senior-projects .sp-label{font-size:.92rem;letter-spacing:-.045em;font-weight:670;color:#126b60;text-underline-offset:4px;text-decoration:underline;text-decoration-color:#85b1ab}
 #senior-projects a:hover img{transform:scale(1.035)}
 #senior-projects a:hover strong,#senior-projects .sp-admin:hover{color:#09665b;text-decoration:underline;text-underline-offset:4px}
-@media(min-width:721px) and (max-width:1110px){#senior-projects .sp-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 14px}}
+@media(min-width:721px) and (max-width:1110px){
+#senior-projects .sp-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:20px 14px}
+#senior-projects .sp-grid>.sp-item{grid-column:span 3}
+#senior-projects .sp-grid>.sp-item:nth-child(-n+3){grid-column:span 4}
+#senior-projects .sp-text{align-items:flex-start;flex-direction:column;gap:4px;margin-top:10px}
+}
 @media(max-width:720px){#senior-projects .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
 @media(max-width:600px){#senior-projects .sp-heading{margin-bottom:11px}#senior-projects .sp-admin{gap:4px;font-size:.875rem}#senior-projects .sp-text{flex-direction:column;align-items:flex-start;gap:3px;margin-top:8px}#senior-projects small{font-size:.84rem}#senior-projects .sp-private{padding:4px 7px;font-size:.81rem;top:7px;right:7px}#senior-projects .sp-private svg{width:13px;height:13px}#senior-projects .sp-grid{gap:18px 12px}#senior-projects .sp-image{border-radius:9px}}
 @media(max-width:720px){
