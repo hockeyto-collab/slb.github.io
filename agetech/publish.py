@@ -274,8 +274,8 @@ def webpage(v, date, slug, issues, latest):
 <script defer src="assets/site-analytics.js?v=20261222at"></script>
 <script defer src="agetech/brief.js?v=1"></script>
 <!-- SLB mobile navigation -->
-<link rel="stylesheet" href="mobile-app.css?v=20261222">
-<script defer src="mobile-app.js?v=20261222"></script>
+<link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
+<script defer src="mobile-app.js?v=20261222-dashboard"></script>
 </head>
 <body data-link="{url}">
 <a class="skip" href="#main">본문 바로가기</a>

@@ -188,8 +188,8 @@ def permalink(a, index):
 <script defer src="assets/site-analytics.js?v=20261218-thoughts"></script>
 <script defer src="thoughts.js?v=1"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
 <!-- SLB mobile navigation -->
-<link rel="stylesheet" href="mobile-app.css?v=20261222">
-<script defer src="mobile-app.js?v=20261222"></script>
+<link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
+<script defer src="mobile-app.js?v=20261222-dashboard"></script>
 </head>
 <body class="institutional page-daily th-page"><a class="skip-link" href="#main-content">본문 바로가기</a>
 {header}

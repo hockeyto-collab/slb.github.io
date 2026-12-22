@@ -117,8 +117,8 @@ header nav.frame .wd-ask{{display:inline-flex;align-items:center;justify-content
 @media(max-width:319px){{header nav.frame .brand{{display:flex;align-items:center;font-size:0}}header nav.frame .brand small{{display:block;font-size:.75rem;letter-spacing:0;white-space:normal;max-width:6.4em;margin:0}}}}
 </style>
 <!-- SLB mobile navigation -->
-<link rel="stylesheet" href="mobile-app.css?v=20261222">
-<script defer src="mobile-app.js?v=20261222"></script>
+<link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
+<script defer src="mobile-app.js?v=20261222-dashboard"></script>
 </head><body>
 <header><nav class="frame" aria-label="주요 메뉴"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><a href="index.html#senior-projects">프로젝트</a><a href="#archive">지난 호</a><a class="wd-ask" href="contact.html">문의</a></nav></header>
 <main class="frame">
