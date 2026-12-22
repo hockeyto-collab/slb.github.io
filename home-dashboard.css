@@ -163,3 +163,63 @@
   .institutional.page-home main{background:white}
   .institutional.page-home .slb-dashboard-hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
+
+/* Compact project board: eight editorial photo tiles, consistent status labels. */
+@media screen{
+  .institutional.page-home #senior-projects{padding:13px 0 22px;scroll-margin-top:82px}
+  .institutional.page-home #senior-projects .sp-heading{margin-bottom:10px;align-items:center}
+  .institutional.page-home #senior-projects .sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+  .institutional.page-home #senior-projects .sp-item{
+    display:flex;flex-direction:column;align-items:stretch;min-width:0;height:100%;
+    padding:6px;border-radius:12px;border:1px solid var(--dash-line);background:#fff;overflow:visible;
+    text-align:center;
+  }
+  .institutional.page-home #senior-projects .sp-item:hover,.institutional.page-home #senior-projects .sp-item:focus-visible{
+    border-color:#8aafa5;background:#f8fbf9
+  }
+  .institutional.page-home #senior-projects .sp-item:focus-visible{outline:2px solid #0b6b60;outline-offset:2px}
+  .institutional.page-home #senior-projects .sp-image{
+    width:100%;aspect-ratio:3/2;border-radius:8px;overflow:hidden;
+  }
+  .institutional.page-home #senior-projects .sp-text{
+    flex:1;align-items:center;justify-content:flex-start;gap:3px;padding:8px 1px 3px;min-width:0;line-height:1.25;
+  }
+  .institutional.page-home #senior-projects strong{
+    font-size:clamp(14px,1.2vw,17px);line-height:1.35;letter-spacing:-.045em;
+    overflow-wrap:anywhere;text-wrap:balance;
+  }
+  .institutional.page-home #senior-projects .sp-label,.institutional.page-home #senior-projects .sp-private{
+    font-size:12px;font-weight:650;line-height:1.28;letter-spacing:-.045em;
+    min-height:16px;overflow-wrap:anywhere;
+  }
+  .institutional.page-home #senior-projects .sp-private{
+    position:static;inset:auto;display:inline-flex;align-items:center;justify-content:center;
+    padding:0;background:transparent;color:#53696f;border-radius:0;gap:3px;
+  }
+  .institutional.page-home #senior-projects .sp-private svg{width:12px;height:12px;flex:none}
+  .institutional.page-home #senior-projects .sp-label{color:#0f665b}
+  .institutional.page-home .slb-dashboard-fold>summary{min-height:60px;padding:10px 15px}
+}
+@media screen and (min-width:1100px){
+  .institutional.page-home #senior-projects .sp-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+}
+@media screen and (max-width:640px){
+  .institutional.page-home #senior-projects{padding:8px 0 18px;scroll-margin-top:73px}
+  .institutional.page-home #senior-projects h2{font-size:20px}
+  .institutional.page-home #senior-projects .sp-heading{gap:5px;margin-bottom:6px}
+  .institutional.page-home #senior-projects .sp-admin{font-size:12px;gap:4px;min-height:44px}
+  .institutional.page-home #senior-projects .sp-admin svg{height:15px;width:15px}
+  .institutional.page-home #senior-projects .sp-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .institutional.page-home #senior-projects .sp-item{padding:4px;border-radius:10px}
+  .institutional.page-home #senior-projects .sp-image{border-radius:6px;aspect-ratio:3/2}
+  .institutional.page-home #senior-projects .sp-text{gap:2px;padding:5px 0 3px}
+  .institutional.page-home #senior-projects strong{font-size:clamp(12px,3.55vw,15px);line-height:1.38;word-break:normal}
+  .institutional.page-home #senior-projects .sp-label,.institutional.page-home #senior-projects .sp-private{
+    font-size:clamp(10.5px,2.9vw,12px);white-space:normal;letter-spacing:-.045em;min-height:14px
+  }
+  .institutional.page-home #senior-projects .sp-private svg{width:11px;height:11px}
+  .institutional.page-home .slb-dashboard-fold>summary{min-height:58px;padding:9px 12px}
+  .institutional.page-home #expertise .offer{padding:12px}
+  .institutional.page-home #expertise .offer p{margin:8px 0 10px}
+  .institutional.page-home #expertise .offer li a{min-height:44px;padding:7px 0}
+}

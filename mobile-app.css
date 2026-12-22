@@ -156,3 +156,62 @@
   .slb-research-contact a{justify-content:space-between}
 }
 @media print{.slb-context-nav,.slb-research-contact{display:none!important}}
+
+/* Smaller-screen density refinements. Keep readable article type and full content. */
+@media screen and (max-width:760px){
+  .slb-app-nav{padding-top:3px;padding-bottom:calc(5px + env(safe-area-inset-bottom,0px))}
+  .slb-app-nav a{min-height:57px;gap:3px;padding-block:4px}
+  html:has(body.slb-mobile-ready){scroll-padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+  body.slb-mobile-ready{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+  .institutional:not(.page-home):not(.page-daily) main > :is(section,div) > .wrap:not(.hero-inner){width:calc(100% - 28px)}
+  .institutional .hero.simple .hero-inner{padding-block:17px 20px}
+  .institutional .slb-context-nav{padding:5px;gap:4px}
+  .institutional .slb-context-nav a{min-height:44px}
+  .institutional:not(.page-home):not(.page-daily) .content{padding-block:24px}
+  .institutional:not(.page-home):not(.page-daily) .section-head{margin-bottom:13px;gap:9px}
+  .institutional.page-education .course-models .section-head{margin-bottom:14px}
+  .institutional.page-education .course-overview{gap:8px;margin-bottom:22px;scroll-margin-top:78px}
+  .institutional.page-education .course-overview-link{padding:10px 8px 9px;border-radius:11px;border-top-width:3px}
+  .institutional.page-education .course-overview-top{gap:4px;margin-bottom:7px}
+  .institutional.page-education .course-overview-number{font-size:1.25rem}
+  .institutional.page-education .course-overview-icon{width:31px;height:31px;padding:6px;border-radius:8px}
+  .institutional.page-education .course-overview-link strong{font-size:14px;line-height:1.38;word-break:normal}
+  .institutional.page-education .course-overview-domain{font-size:12px;line-height:1.4;margin-top:5px}
+  .institutional.page-education .course-overview-action{font-size:12px;line-height:1.4;padding-top:9px;gap:3px}
+  .institutional.page-education .course-model-grid{gap:15px}
+  .institutional.page-education .course-model-card{padding:16px 14px 0;gap:16px;border-radius:12px;scroll-margin-top:79px}
+  .institutional.page-education .course-model-disclosure>summary{min-height:52px;padding:12px 0}
+  .institutional .consulting-example-grid{gap:14px}
+  .institutional .consulting-example-card figcaption{padding:14px 15px 16px}
+  .institutional .consulting-scope-flow{gap:6px;margin:14px 0}
+  .institutional .consulting-scope-flow li{padding:8px 12px}
+  .institutional .consulting-scope-flow li:not(:last-child)::after{bottom:-9px}
+  .institutional.page-research .book-overview-section,.institutional.page-magazine .book-overview-section{padding:20px 0 22px}
+  .institutional .book-overview-heading{margin-bottom:11px}
+  .institutional .book-overview-grid{gap:10px}
+  .institutional .book-overview-cover{height:128px;margin-bottom:7px}
+  .institutional .book-overview-cover img{max-height:118px}
+  .institutional .book-overview-featured .book-overview-cover img{max-height:128px}
+  .institutional .book-overview-caption{line-height:1.4}
+  .institutional .book-overview-caption strong{font-size:14px}
+  .institutional .book-overview-caption>span{font-size:12px}
+  .institutional .press-row{padding-block:14px;gap:7px 12px}
+  .institutional .press-story h3{line-height:1.5;margin-bottom:5px}
+  .institutional .press-year{margin-bottom:28px}
+  .institutional .press-year>h2{padding-top:12px;margin-bottom:13px}
+  .institutional.page-daily .dt-top nav{gap:4px}
+  .institutional.page-daily .dt-top nav a{min-height:41px}
+  .institutional.page-daily .dt[data-edition] #thoughts{padding-top:14px;padding-bottom:16px}
+  .institutional.page-daily .dt[data-edition] .th-body{gap:13px;padding-top:12px}
+  .institutional.page-daily .th-visuals{gap:9px}
+  .institutional.page-daily #th-list .th-thumb{width:56px;border-radius:7px}
+  .institutional.page-daily #th-list a{gap:10px;padding-block:10px}
+  .institutional.page-daily #th-list b{font-size:16px;line-height:1.42}
+  .institutional.page-daily #th-list time,.institutional.page-daily #th-list small{font-size:12px}
+  .institutional.page-daily .dt :is(.dt-quick,.dt-brief,.dt-archive,.dt-shelf){padding-block:25px}
+  .institutional.page-daily .dt .dt-row{padding-block:18px 14px}
+  .slb-research-contact{margin-block:14px 18px}
+}
+@media screen and (min-width:345px) and (max-width:600px){
+  .institutional.page-education .course-overview{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
