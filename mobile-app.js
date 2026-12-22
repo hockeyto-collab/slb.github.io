@@ -67,7 +67,7 @@
   };
   const entry=document.querySelector('.institutional main > .hero.simple');
   const links=contextLinks[route()];
-  if(entry&&links){
+  if(entry&&links&&!document.getElementById("consulting-types")){
     const nav=document.createElement('nav');
     nav.className='slb-context-nav';nav.setAttribute('aria-label','이 페이지의 주요 내용');
     for(const [label,href] of links){

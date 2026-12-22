@@ -82,6 +82,14 @@ def panel(a, alone=False):
     url = HOME + f"thought-{num}.html"
     text = "\n".join("<p>" + h(x) + "</p>" for x in a["paragraphs"])
     signature = h(a.get("signature") or "최학희")
+    essay = f'<div class="th-text">{text}</div>\n   <p class="th-by">{signature}</p>'
+    if not alone and len(a["paragraphs"]) > 1:
+        first = "<p>" + h(a["paragraphs"][0]) + "</p>"
+        rest = "\n".join("<p>" + h(x) + "</p>" for x in a["paragraphs"][1:])
+        essay = (f'<div class="th-text th-preview">{first}</div>\n'
+                 f'   <details class="th-full"><summary>단상 전문 펼쳐보기</summary>'
+                 f'<div class="th-text">{rest}</div><p class="th-by">{signature}</p></details>')
+    full_link = "" if alone else f'<a class="th-permalink" href="thought-{num}.html">단상 전문 페이지</a>'
     tags = " · ".join(h(word) for word in a["tags"][:2])
     section_tag = "p" if alone else "h2"
     title_tag = "h1" if alone else "h3"
@@ -106,14 +114,14 @@ def panel(a, alone=False):
   <div class="th-essay">
    <div class="th-meta">{stamp(a)} <span>{tags}</span></div>
    <{title_tag} class="th-title">{linked}</{title_tag}>
-   <div class="th-text">{text}</div>
-   <p class="th-by">{signature}</p>
+   {essay}
   </div>
   <div class="th-visuals">
    {art('cover','썸네일')}
    {art('summary','한 장 요약')}
   </div>
   <div class="th-actions">
+   {full_link}
    <a class="th-read" href="{BRUNCH}{num}" target="_blank" rel="noopener noreferrer">브런치 원문 {icon('out')}</a>
    <button type="button" data-th-share data-url="{url}" data-title="{title}" hidden>{icon('share')} 이 글 공유</button>
   </div>
