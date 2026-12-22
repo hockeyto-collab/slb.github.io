@@ -225,8 +225,6 @@
   .institutional .site-header .navlinks a:not(:last-child) {color:#344366}
   .institutional .site-header .navlinks a:not(:last-child):is([aria-current],:hover,:focus-visible) {color:#2f3192}
   .institutional .site-header .navlinks a:not(:last-child)::after {background:#02adee}
-  .institutional .site-header :is(.inquiry-shortcut,.navlinks a:last-child) {color:#fff;background:#2f3192;border-color:#2f3192}
-  .institutional .site-header :is(.inquiry-shortcut,.navlinks a:last-child):hover {color:white;background:#20285d}
   .institutional .site-header .mobile-menu nav a:is([aria-current],:hover) {background:#eaf4ff;color:#2f3192}
   .institutional .site-header :is(a,summary):focus-visible {outline:2px solid #0072ab;outline-offset:2px}
   .institutional .site-header .site-nav .brand {
@@ -305,7 +303,6 @@
   }
   .slb-app-nav .slb-app-inner a:active {background:#ebf4ff}
   .slb-app-nav .slb-app-inner a span {position:relative;line-height:1.3}
-  .institutional .site-header .inquiry-shortcut {border-radius:10px;font-weight:650;letter-spacing:-.025em}
 }
 @media (forced-colors:active){
   .slb-app-nav .slb-app-inner a[aria-current] span {text-decoration:underline; text-underline-offset:2px}
@@ -316,14 +313,12 @@
   .institutional .site-header .site-nav .brand {--mark:31px;font-size:17px}
   .institutional .site-header .site-nav .brand small {font-size:8.5px}
   .institutional .site-header .mobile-menu summary {padding-left:1px;font-size:14px}
-  .institutional .site-header .inquiry-shortcut {font-size:14px;padding:6px 11px;min-height:39px}
 }
 @media screen and (max-width:370px) {
   .institutional .site-header .site-nav .brand {--mark:27px;font-size:15px;padding-left:31px}
   .institutional .site-header .site-nav .brand small {font-size:7.5px;letter-spacing:.18em}
   .institutional .site-header .site-nav {gap:6px;width:calc(100% - 22px)}
   .institutional .site-header .mobile-menu summary {gap:4px;font-size:13px}
-  .institutional .site-header .inquiry-shortcut {padding-inline:8px;font-size:13px}
 }
 
 /* Project briefs and the service directory have their own header markup. */
@@ -344,12 +339,7 @@
     background:#fff url('assets/slb-official.webp') 71% 60% / 113% auto no-repeat;
   }
   body:not(.institutional) > header > :is(nav.wrap,nav.frame,div.site-nav) > a.brand small {color:#126590}
-  body:not(.institutional) > header > :is(nav.wrap,nav.frame,div.site-nav) > :is(.nav-inquiry,.contact,.wd-ask,.inquiry-shortcut),
-  body:not(.institutional) > header > .site-nav .navlinks a:last-child {
-    color:#fff;background:#2f3192;border-color:#2f3192;border-radius:8px;text-decoration:none;
-  }
   body:not(.institutional) > header > .site-nav .navlinks a:not(:last-child) {color:#20285d}
-  body:not(.institutional) > header > .site-nav .inquiry-shortcut {padding:7px 10px;white-space:nowrap;font-size:14px}
   body:not(.institutional) > header > .site-nav .mobile-menu nav {background:#192451;border-color:#2f3192}
   body:not(.institutional) > header > .site-nav .mobile-menu summary {border-color:#b8c9e2}
   body:not(.institutional) > header :is(a,summary):focus-visible {outline:3px solid #02adee;outline-offset:2px}
@@ -378,10 +368,40 @@
     --project-mark:23px;width:calc(100% - 16px);gap:6px;font-size:13px;
   }
   body:not(.institutional) > header > :is(nav.wrap,nav.frame,div.site-nav) > a.brand {font-size:14px}
-  body:not(.institutional) > header > .site-nav .inquiry-shortcut {font-size:13px;padding:7px}
   body:not(.institutional) > header > .site-nav .mobile-menu summary {padding:6px}
 }
 @media screen and (max-width:319px) {
   body:not(.institutional) > header > nav.frame > a.brand {display:flex;align-items:center;font-size:0}
   body:not(.institutional) > header > nav.frame > a.brand small {display:block;letter-spacing:.02em;white-space:normal;max-width:6.4em;margin:0;font-size:12px}
+}
+
+/* Secondary inquiry link in the shared header. Only the visible outline is
+   compact. The full height of the link stays available for fingers and keys. */
+@media screen {
+  body > header > :is(.site-nav,nav.wrap,nav.frame) :is(a.inquiry-shortcut,.navlinks a:last-child,a.nav-inquiry,a.contact,a.wd-ask) {
+    --ask-outline:#c2cfea;--ask-wash:#f8faff;--ask-inset:6px;
+    position:relative;isolation:isolate;
+    min-height:44px;min-width:44px;box-sizing:border-box;
+    padding:calc(22px - .7em) 14px;line-height:1.4;
+    font-size:14px;font-weight:650;letter-spacing:-.03em;white-space:nowrap;
+    text-decoration:none;text-align:center;
+    background:transparent;border:0;box-shadow:none;color:#293b86;border-radius:10px;
+  }
+  body > header > :is(.site-nav,nav.wrap,nav.frame) :is(a.inquiry-shortcut,.navlinks a:last-child,a.nav-inquiry,a.contact,a.wd-ask)::before {
+    content:"";position:absolute;inset:var(--ask-inset) 0;z-index:-1;
+    background:var(--ask-wash);border:1px solid var(--ask-outline);border-radius:999px;pointer-events:none;
+  }
+  body > header > :is(.site-nav,nav.wrap,nav.frame) :is(a.inquiry-shortcut,.navlinks a:last-child,a.nav-inquiry,a.contact,a.wd-ask):is(:hover,:focus-visible,:active,[aria-current]) {
+    --ask-outline:#7196cc;--ask-wash:#eaf3ff;color:#202b78;background:transparent;
+  }
+}
+@media screen and (max-width:1000px) {
+  body > header > :is(.site-nav,nav.wrap,nav.frame) :is(a.inquiry-shortcut,.navlinks a:last-child,a.nav-inquiry,a.contact,a.wd-ask) {
+    --ask-inset:7px;font-size:13px;padding-inline:10px;
+  }
+}
+@media screen and (max-width:370px) {
+  body > header > :is(.site-nav,nav.wrap,nav.frame) :is(a.inquiry-shortcut,.navlinks a:last-child,a.nav-inquiry,a.contact,a.wd-ask) {
+    padding-inline:7px;
+  }
 }
