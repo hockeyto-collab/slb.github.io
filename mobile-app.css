@@ -228,12 +228,12 @@
   .institutional .site-header .mobile-menu nav a:is([aria-current],:hover) {background:#eaf4ff;color:#2f3192}
   .institutional .site-header :is(a,summary):focus-visible {outline:2px solid #0072ab;outline-offset:2px}
   /* Add a little weight even on devices with only one bold Hangul face. */
-  body > header > :is(.site-nav,nav.wrap,nav.frame) > a.brand {-webkit-text-stroke-width:.018em}
+  body > header > :is(.site-nav,nav.wrap,nav.frame) > a.brand {-webkit-text-stroke-width:.009em}
   body > header > :is(.site-nav,nav.wrap,nav.frame) > a.brand small {-webkit-text-stroke-width:0}
   .institutional.page-home #senior-projects .sp-heading {min-height:40px}
   .institutional .site-header .site-nav .brand {
     --mark:38px;display:block;position:relative;flex:none;color:#20285d;line-height:1.18;
-    font-size:21px;font-weight:850;letter-spacing:-.062em;padding-left:calc(var(--mark) + 8px);
+    font-size:21px;font-weight:820;letter-spacing:-.062em;padding-left:calc(var(--mark) + 8px);
     white-space:nowrap;text-decoration:none;
   }
   .institutional .site-header .site-nav .brand::before {
