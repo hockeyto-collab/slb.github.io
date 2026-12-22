@@ -17,11 +17,12 @@
     'index.html': 'home', 'education.html': 'education', 'lecture.html': 'lecture',
     'consulting.html': 'consulting', 'publication.html': 'research',
     'magazine.html': 'magazine', 'media.html': 'media', 'contact.html': 'contact',
-    'services.html': 'services', 'daily.html': 'daily'
+    'services.html': 'services', 'daily.html': 'daily', 'agetech.html': 'agetech'
   };
   var path = window.location.pathname;
   var file = path.slice(prefix.length) || 'index.html';
   var page = allowed(pages, file) ? pages[file] : null;
+  if (/^agetech-[0-9]{8}\.html$/.test(file)) page = 'agetech';
   if (/^daily-[0-9]{8}\.html$/.test(file)) page = 'daily_issue';
   if (/^thought-[0-9]+\.html$/.test(file)) page = 'research_note';
   if (config.enabled !== true || typeof id !== 'string' || !/^G-[A-Z0-9]{6,20}$/.test(id)) return;
@@ -124,6 +125,14 @@
       window.gtag('event', name, params);
     } catch (ignore) { /* Analytics must never interrupt links or other page behavior. */ }
   }
+  // Count only known briefing entry points. Never send form content or raw query strings.
+  if (page === 'agetech') {
+    var via = new URLSearchParams(window.location.search).get('via');
+    if (via === 'pdf' || via === 'qr' || via === 'share') {
+      send('agetech_referral', { placement: via });
+    }
+  }
+
   function onClick(event) {
     try {
       var target = event.target;
@@ -148,6 +157,10 @@
         return;
       }
       if (destination.origin === window.location.origin) {
+        if (page === 'agetech' && destination.pathname.indexOf(prefix + 'agetech/') === 0 && /\.pdf$/.test(destination.pathname)) {
+          send('agetech_pdf_click', { placement: link.hasAttribute('download') ? 'download' : 'open' });
+          return;
+        }
         if (destination.pathname === prefix + 'contact.html') {
           send('contact_click', { placement: place });
           return;
