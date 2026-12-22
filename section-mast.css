@@ -1,0 +1,154 @@
+/* Compact section introductions, using the two existing study portraits. */
+.slb-offscreen {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media screen {
+  .institutional .hero.simple.slb-mast, .institutional .dt-title.slb-daily-mast {
+    --study:url("assets/choi-study-webtoon-20261222.webp");
+    position:relative;isolation:isolate;overflow:hidden;border:0;
+    border-radius:16px;background:#092a3b;color:#fff;
+  }
+  .institutional .hero.simple.slb-mast::before {display:none}
+  .institutional .hero.simple.slb-mast::after, .institutional .dt-title.slb-daily-mast::after {
+    content:"";position:absolute;inset:0 0 0 auto;z-index:-1;pointer-events:none;
+    width:min(100%,820px);background:linear-gradient(90deg,#092a3b 0%,rgba(9,42,59,.87) 20%,rgba(9,42,59,.02) 70%),var(--study) right top/auto 112% no-repeat;
+  }
+  .institutional .hero.simple.slb-mast .hero-inner {
+    display:flex;align-items:center;margin:auto;width:100%;max-width:none;min-height:204px;padding:21px 32px;
+  }
+  .institutional .slb-mast .hero-copy {max-width:62%;text-align:left}
+  .institutional .slb-mast .slb-mast-top, .institutional.page-daily .dt[data-edition] .slb-daily-mast>span {
+    display:block;color:#edd09b;font-size:14px;font-weight:650;letter-spacing:-.02em;
+    margin:0 0 7px;line-height:1.4;padding:0;border:0;
+  }
+  .institutional .hero.simple.slb-mast h1 {font-size:clamp(30px,3vw,38px);line-height:1.18;letter-spacing:-.05em;margin:0;font-weight:760;text-wrap:initial}
+  .institutional .hero.simple.slb-mast h1 span {color:#b1e5d8}
+  .institutional .slb-mast .slb-mast-caption {color:#d9e9ea;font-size:16px;line-height:1.5;margin:10px 0 0}
+  .institutional .hero.simple.slb-mast .hero-copy a {
+    display:inline-flex;align-items:center;gap:12px;justify-content:space-between;font-size:15px;
+    font-weight:720;color:#113e48;letter-spacing:-.035em;line-height:1.3;background:#fff;
+    margin:14px 0 0;padding:9px 15px;border:0;border-radius:9px;min-height:44px;text-decoration:none;white-space:normal;
+  }
+  .institutional .hero.simple.slb-mast .hero-copy a:hover {filter:none;background:#dbf2e9}
+  .institutional .slb-mast .hero-copy a span {font:600 17px/1 Arial,sans-serif}
+  .institutional.page-consulting #consulting-types, .institutional.page-education .slb-course-picker {
+    width:min(1160px,calc(100% - 40px));margin:0 auto;padding:12px 0 0;
+  }
+  .institutional.page-education #course-overview {
+    display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;
+    scroll-margin-top:84px;margin:0;
+  }
+  .institutional.page-education #course-overview .course-overview-link {
+    display:flex;align-items:center;justify-content:center;text-align:center;gap:7px;
+    border:1px solid #dce6e2;border-radius:12px;padding:10px 4px;min-height:98px;
+    color:#163544;min-width:0;transform:none;box-shadow:none;
+  }
+  .institutional.page-education #course-overview .course-overview-link:is(:hover,:focus-visible,.is-current) {
+    border-color:#78a89b;background:#f4faf6;color:#085b51;
+  }
+  .institutional.page-education #course-overview strong {font-size:15px;line-height:1.35;letter-spacing:-.035em;font-weight:700;word-break:keep-all}
+  .institutional.page-education #course-overview .course-overview-icon {
+    display:grid;place-items:center;padding:0;border-radius:11px;
+    width:42px;height:42px;background:#e9f3ef;color:#145f58;
+  }
+  .institutional.page-education #course-overview :is(a:nth-child(2),a:nth-child(6)) .course-overview-icon {background:#eaf0f4;color:#395d79}
+  .institutional.page-education #course-overview :is(a:nth-child(3),a:nth-child(5)) .course-overview-icon {background:#f5efe3;color:#83652e}
+  .institutional.page-education #course-overview svg {width:28px;height:28px;stroke-width:1.95}
+  .slb-course-tools {display:flex;justify-content:center;gap:8px;padding-top:10px}
+  .institutional .slb-course-tools a,.institutional .slb-service-links a {
+    display:flex;align-items:center;justify-content:center;min-height:44px;gap:8px;font-size:14px;
+    font-weight:650;color:#19574f;padding:6px 15px;border-radius:9px;background:#fff;border:1px solid #d9e7e2;text-decoration:none;
+  }
+  .institutional .slb-course-tools a:hover {border-color:#8aafa5}
+  .institutional.page-education .slb-learning-hub + #course-models {padding-top:22px}
+  .institutional.page-education #course-models>.wrap {max-width:1160px}
+  .institutional.page-education #course-models .course-model-number {display:none}
+  .institutional.page-education #course-models .course-model-header h3 {text-wrap:balance}
+  .institutional.page-education #course-overview .course-overview-icon {border:none}
+  .institutional.page-education #course-models .course-model-meta {gap:9px;flex-wrap:nowrap;margin-bottom:11px}
+  .institutional.page-education #course-models .course-model-status {background:none;border:none;font-size:14px;line-height:1.5;padding:0}
+  .institutional.page-education #course-models .course-model-card {box-shadow:none}
+  .institutional.page-education #course-models .course-model-card:target {outline:2px solid #2e7e72;outline-offset:2px}
+  .institutional.page-education #course-models .course-model-card > .course-model-header {align-self:start}
+  .institutional.page-education #course-models-title {font-size:clamp(21px,2vw,26px);line-height:1.35;margin:0 0 13px}
+  .institutional.page-daily .dt[data-edition] .dt-top {width:min(1160px,calc(100% - 40px));padding:18px 0 14px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {display:flex;align-items:flex-start;flex-direction:column;justify-content:center;gap:0;padding:18px 30px;min-height:121px;grid-column:1/-1}
+  .institutional.page-daily .dt-title.slb-daily-mast::after {background-size:100% 100%,auto 128%;width:min(100%,510px)}
+  .institutional.page-daily .dt-title.slb-daily-mast a {font:italic 600 clamp(29px,3vw,37px)/1.12 Georgia,serif;letter-spacing:-.04em;color:#fff;max-width:70%;text-wrap:balance}
+  .institutional.page-daily .slb-daily-latest:not(:empty) {grid-column:1/-1;justify-self:end}
+  .institutional.page-daily .slb-daily-latest a {display:flex;align-items:center;gap:5px;min-height:42px}
+  /* A small portrait plus the original document or pen glyph, only on the two author links. */
+  .institutional .slb-dashboard-grid .slb-author-icon, .institutional .slb-type-grid .slb-author-icon {
+    position:relative;isolation:isolate;background:#eaf2ed;overflow:visible;
+  }
+  .institutional .slb-author-icon::before {
+    content:"";position:absolute;inset:0;border-radius:inherit;
+    background:url("assets/choi-study-webtoon-20261222.webp") 91% 0%/406% auto no-repeat;
+    box-shadow:inset 0 0 0 1px #10344414;
+  }
+  .institutional .slb-dashboard-grid .slb-author-icon svg, .institutional.page-daily .dt-top .slb-type-tile .slb-author-icon svg {
+    position:absolute;bottom:-3px;right:-3px;width:16px;height:16px;box-sizing:border-box;
+    background:#10685d;stroke:#fff;color:#fff;border:1.5px solid white;border-radius:6px;padding:1px;
+  }
+}
+@media screen and (max-width:760px) {
+  .institutional .hero.simple.slb-mast {width:calc(100% - 28px);margin-top:11px}
+  .institutional .hero.simple.slb-mast .hero-inner {min-height:159px;padding:14px 16px}
+  .institutional .hero.simple.slb-mast h1 {font-size:clamp(23px,6.45vw,29px);line-height:1.2}
+  .institutional .slb-mast .slb-mast-top,.institutional.page-daily .dt[data-edition] .slb-daily-mast>span {font-size:12px;margin-bottom:6px}
+  .institutional .hero.simple.slb-mast .hero-copy a {font-size:13px;min-height:42px;padding:8px 12px;gap:10px;margin-top:10px}
+  .institutional .slb-mast .slb-mast-caption {font-size:13px}
+  .institutional .hero.simple.slb-mast::after {background-size:100% 100%,auto 100%}
+  .institutional.page-consulting #consulting-types, .institutional.page-education .slb-course-picker {width:calc(100% - 28px);padding-top:10px}
+  .institutional.page-education #course-overview {grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .institutional.page-education #course-overview .course-overview-link {min-height:80px;padding:7px 3px;gap:5px}
+  .institutional.page-education #course-overview .course-overview-icon {width:35px;height:35px;border-radius:9px}
+  .institutional.page-education #course-overview svg {width:25px;height:25px}
+  .institutional.page-education #course-overview strong,.institutional.page-consulting .slb-type-grid .slb-type-tile {font-size:14px}
+  .institutional .slb-course-tools,.institutional .slb-service-links {gap:6px;padding:0;margin-top:8px}
+  .institutional .slb-course-tools a,.institutional .slb-service-links a {flex:1;padding:7px 3px;gap:5px;font-size:13px}
+  .institutional.page-education .slb-learning-hub + #course-models {padding-top:19px}
+  .institutional.page-education #course-models .course-model-header h3 {font-size:20px;line-height:1.4;margin-bottom:7px}
+  .institutional.page-education #course-models .course-model-symbol {flex-basis:32px;width:32px;height:32px;padding:5px}
+  .institutional.page-education #course-models .course-model-status {font-size:13px}
+  .institutional.page-education #course-models .course-model-header>p {font-size:15px;line-height:1.65}
+  .institutional.page-education #course-models-title {font-size:20px;letter-spacing:-.045em;margin-bottom:10px}
+  .institutional.page-daily .dt[data-edition] .dt-top {width:calc(100% - 28px);padding:11px 0;gap:10px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {padding:12px 15px;min-height:90px}
+  .institutional.page-daily .dt-title.slb-daily-mast a {font-size:clamp(20px,5.8vw,28px)}
+  .institutional.page-daily .dt-title.slb-daily-mast::after {background-size:100% 100%,auto 114%;width:min(100%,315px)}
+}
+@media screen and (max-width:485px) {
+  .institutional .hero.simple.slb-mast::after {
+    --study:url("assets/choi-study-mobile-20261222.webp");
+    background:linear-gradient(90deg,#092a3b 23%,#092a3bee 38%,#092a3b66 55%,transparent 72%),var(--study) right -8px bottom / min(73%,230px) auto no-repeat;
+  }
+  .institutional .slb-author-icon::before {background-image:url("assets/choi-study-mobile-20261222.webp");background-position:94% 71%;background-size:247% auto}
+}
+@media screen and (max-width:355px) {
+  .institutional .hero.simple.slb-mast .hero-inner {padding:12px 13px;min-height:143px}
+  .institutional .hero.simple.slb-mast h1 {font-size:21px}
+  .institutional.page-education #course-overview strong,.institutional.page-consulting .slb-type-grid .slb-type-tile {font-size:13px}
+  .institutional.page-daily .dt-title.slb-daily-mast a {font-size:19px;max-width:73%}
+}
+@media print { .institutional .slb-course-tools {display:none} }
+/* Match the press archive controls to the compact section links. */
+@media screen {
+  .institutional.page-media .press-archive .section-head .label {display:none}
+  .institutional.page-media .press-archive .section-head h2 {margin:0}
+  .institutional.page-media .press-archive .section-head {align-items:baseline;gap:5px 16px}
+  .institutional.page-media .press-archive .press-period {font-size:14px;margin:0}
+  .institutional.page-media #press-filters {border-radius:12px;background:#fff;gap:8px;padding:10px;margin-bottom:10px}
+  .institutional.page-media #press-filters :is(button,select) {border-radius:8px;min-height:44px}
+  .institutional.page-media #press-filters button[aria-pressed="true"] {background:#095f56;border-color:#095f56;color:white}
+  .institutional.page-media .press-archive .press-result {margin:0 0 12px}
+}
+@media screen and (max-width:760px) {
+  .institutional.page-media #press-filters {padding:7px;flex-direction:column;align-items:stretch}
+  .institutional.page-media .press-filter-buttons {display:grid;grid-template-columns:.7fr 1.22fr 1.04fr 1.04fr;gap:5px}
+  .institutional.page-media #press-filters button {font-size:13px;padding:6px 1px;line-height:1.35;letter-spacing:-.045em}
+  .institutional.page-media #press-filters .press-year-select {justify-content:flex-end}
+  .institutional.page-media #press-filters .press-year-select select {padding:6px 10px}
+}
+@media screen and (max-width:355px) {
+  .institutional.page-media .press-filter-buttons {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .institutional.page-daily .slb-daily-mast.dt-title::after {background-size:100% 100%,auto 100%;width:80%}
+}

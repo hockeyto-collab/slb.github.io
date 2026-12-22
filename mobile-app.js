@@ -4,18 +4,18 @@
   if (document.querySelector('.slb-app-nav') || !document.body) return;
   // Functional line icons use a consistent 24px viewBox.
   const icons = {
-    home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
-    education:'<path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/>',
-    consulting:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13c6 2 12 2 18 0M10 13h4"/>',
-    research:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M8.5 11h7M8.5 15h4M8.5 18h4"/>',
-    projects:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+    home:'<path class="slb-plane" d="m3.2 10.2 8.8-7 8.8 7V20a1 1 0 0 1-1 1H15v-6a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v6H4.2a1 1 0 0 1-1-1Z"/><path d="m2 11.1 10-8 10 8"/>',
+    education:'<path d="M5.5 10.5v6.2q6.5 5.3 13 0v-6.2M22 9v6"/><path class="slb-plane" d="m1.8 8.4 10.2-5 10.2 5-10.2 5Z"/>',
+    consulting:'<path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><rect class="slb-plane" x="2.4" y="7" width="19.2" height="13.9" rx="2.7"/><path d="M2.5 11.5a23 23 0 0 0 19 0M11 13.7h2"/>',
+    research:'<path class="slb-plane" d="M4.3 5A2.5 2.5 0 0 1 6.8 2.5h10.4A2.5 2.5 0 0 1 19.7 5v13.3a2.6 2.6 0 0 1-2.5 2.7H6.8a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h8M8 11h5.2M8 15h3.4"/><circle cx="16.7" cy="15.6" r="3" fill="white"/><path d="m19 18 3 3"/>',
+    projects:'<rect class="slb-plane" x="3" y="3" width="7.3" height="7.3" rx="2.1"/><rect x="13.7" y="3" width="7.3" height="7.3" rx="2.1"/><rect x="3" y="13.7" width="7.3" height="7.3" rx="2.1"/><rect class="slb-plane" x="13.7" y="13.7" width="7.3" height="7.3" rx="2.1"/>',
     lecture:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v5M8 21h8m-9-12 3 3 5-5"/>',
     essay:'<path d="M12 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M7 8h10M7 12h6M7 16h3"/><path d="m14 20 1-4 5-5 3 3-5 5z"/>',
     books:'<path d="M3 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-3H3zM21 4h-6a3 3 0 0 0-3 3v14a4 4 0 0 1 4-3h5z"/>',
     magazine:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h4v4H7zM14 12h3m-3 4h3"/>'
   };
   function icon(name){
-    return '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>';
+    return '<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>';
   }
   const mainItems = [
     ['home','홈','index.html','홈'],
