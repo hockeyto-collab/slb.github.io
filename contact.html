@@ -25,18 +25,48 @@
 </style>
 <link rel="stylesheet" href="daily-entry.css?v=20261218"/>
 <style id="slb-inquiry-style">
-.page-contact #slb-inquiry{padding:clamp(28px,5vw,68px) 0 clamp(45px,6vw,84px);word-break:keep-all}
-#slb-inquiry .contact-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;align-items:center;max-width:710px}
-#slb-inquiry .slb-contact-intro{font-size:1rem;font-weight:700;letter-spacing:-.015em;color:var(--blue);margin:0 0 7px}
-#slb-inquiry h1{font-size:clamp(1.85rem,3.3vw,2.8rem);line-height:1.24;margin:0 0 14px;letter-spacing:-.055em}
-#slb-inquiry .slb-guidance{font-size:1.0625rem;line-height:1.7;color:var(--muted);margin:0 0 23px;max-width:32em}
+@media screen {
+  .page-contact #slb-inquiry{
+    --blue:#2f3192;--navy:#192953;--ink:#192953;--muted:#435575;--line:#dce4f0;
+    padding:clamp(12px,2vw,26px) 0 clamp(32px,5vw,72px);word-break:keep-all;background:#f4f7fc;
+  }
+  #slb-inquiry .wrap{max-width:710px}
+  #slb-inquiry .slb-contact-mast{
+    position:relative;isolation:isolate;overflow:hidden;border-radius:16px;
+    display:flex;align-items:flex-start;justify-content:center;flex-direction:column;
+    padding:18px 30px;min-height:121px;gap:6px;color:white;
+    background:linear-gradient(115deg,#161f4e 0%,#252e7c 51%,#136ca2 100%);
+  }
+  #slb-inquiry .slb-contact-mast img{
+    position:absolute;z-index:-1;inset:0 0 auto auto;height:126%;width:auto;max-width:48%;object-fit:cover;object-position:63% top;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 43%);
+    mask-image:linear-gradient(90deg,transparent,#000 43%);
+  }
+  #slb-inquiry .slb-contact-intro{font-size:14px;font-weight:650;color:#ade8ff;letter-spacing:-.02em;line-height:1.4;margin:0}
+  #slb-inquiry h1{font-size:clamp(28px,2.6vw,35px);font-weight:760;color:#fff;line-height:1.2;margin:0;letter-spacing:-.05em}
+  #slb-inquiry .contact-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:center;margin-top:clamp(12px,1.8vw,22px)}
+  #slb-inquiry .slb-contact-panel{border:1px solid var(--line);background:white;border-radius:16px;padding:clamp(14px,2.2vw,28px)}
+  #slb-inquiry .slb-guidance{font-size:1rem;line-height:1.6;color:var(--muted);margin:0 0 16px;max-width:32em;letter-spacing:-.025em;text-wrap:pretty}
+  #slb-inquiry #slb-compose:hover{background:#202569;border-color:#202569}
+  #slb-inquiry .slb-phone:hover{background:#f1f4ff}
+  @media(max-width:640px){
+    #slb-inquiry .slb-contact-mast{min-height:90px;padding:12px 15px;gap:5px}
+    #slb-inquiry .slb-contact-mast img{height:110%;right:-4px}
+    #slb-inquiry .slb-contact-intro{font-size:12px}
+    #slb-inquiry h1{font-size:clamp(21px,5.9vw,27px)}
+  }
+  @media(max-width:360px){
+    #slb-inquiry .slb-contact-mast img{right:-12px}
+    #slb-inquiry .slb-contact-panel{padding:12px}
+  }
+}
 #slb-inquiry fieldset{border:none;min-width:0;padding:0;margin:0 0 14px}
 #slb-inquiry legend{padding:0;margin-bottom:8px;font-size:1rem;color:var(--navy);font-weight:700}
 #slb-inquiry .slb-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 #slb-inquiry .slb-choices label{position:relative;cursor:pointer}
 #slb-inquiry .slb-choices input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-#slb-inquiry .slb-choices span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:6px 0;border:1px solid #b6c7cd;border-radius:7px;font-size:1rem;line-height:1.45;letter-spacing:-.035em;color:#264854}
-#slb-inquiry .slb-choices input:checked+span{background:#e2f2ee;box-shadow:inset 0 0 0 1px var(--blue);border-color:var(--blue);color:#085950;font-weight:750}
+#slb-inquiry .slb-choices span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:6px 0;border:1px solid #c9d4e8;border-radius:10px;font-size:1rem;line-height:1.45;letter-spacing:-.035em;color:var(--navy)}
+#slb-inquiry .slb-choices input:checked+span{background:#eef0ff;box-shadow:inset 0 0 0 1px var(--blue);border-color:var(--blue);color:var(--blue);font-weight:750}
 #slb-inquiry :is(a,button,#contact-email):focus-visible,#slb-inquiry .slb-choices input:focus-visible+span{outline:3px solid #a0702d;outline-offset:3px}
 #slb-inquiry .slb-actions-mail{display:grid;gap:10px;grid-template-columns:1fr}
 #slb-inquiry .button{font-size:1rem;padding:11px 12px;gap:8px;line-height:1.55;min-height:49px;text-decoration:none;letter-spacing:-.02em}
@@ -52,20 +82,33 @@
 #slb-inquiry .contact-business-card{align-self:center;margin:0;width:100%}
 #slb-inquiry .contact-business-card figcaption{margin-top:14px;gap:7px 12px}
 #slb-inquiry .contact-business-card .media-image{border-radius:9px}
-@media(min-width:430px){#slb-inquiry .slb-actions-mail{grid-template-columns:minmax(0,1fr) auto}#slb-inquiry .slb-phone{padding-inline:15px}}
-@media(min-width:920px){#slb-inquiry .contact-layout{max-width:1170px;grid-template-columns:minmax(0,1fr) minmax(0,.98fr);gap:clamp(40px,6vw,80px)}}
-@media(max-width:338px){#slb-inquiry .slb-choices{grid-template-columns:1fr 1fr}}
+@media(min-width:500px){#slb-inquiry .slb-actions-mail{grid-template-columns:minmax(0,1fr) auto}#slb-inquiry .slb-phone{padding-inline:15px}}
+@media screen and (min-width:920px){#slb-inquiry .wrap{max-width:1170px}#slb-inquiry .contact-layout{grid-template-columns:minmax(0,1fr) minmax(0,.98fr);gap:clamp(24px,3.6vw,50px)}}
+@media screen and (max-width:640px) and (min-height:556px){
+  #slb-inquiry .slb-choices{grid-template-columns:1fr 1fr}
+}
+@media screen and (max-width:640px) and (max-height:555px){
+  #slb-inquiry .slb-contact-mast{min-height:76px;padding-block:9px}
+  #slb-inquiry .slb-guidance{margin-bottom:10px}
+  #slb-inquiry .slb-choices{gap:4px}
+}
+@media print{#slb-inquiry .slb-contact-mast img{display:none}}
 @media(forced-colors:active){#slb-inquiry .slb-choices input:checked+span{outline:3px solid Highlight;outline-offset:-4px}}
 </style>
 <link rel="stylesheet" href="inquiry.css?v=20261222"/>
 <!-- SLB mobile navigation -->
-<link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
+<link rel="icon" type="image/webp" href="assets/slb-official.webp">
+<link rel="stylesheet" href="mobile-app.css?v=20261222-slb">
 <script defer src="mobile-app.js?v=20261222-dashboard"></script>
 </head><body class="institutional page-contact"><a class="skip-link" href="#main-content">본문 바로가기</a><header class="site-header"><div class="wrap site-nav"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><nav aria-label="주 메뉴" class="navlinks"><a href="index.html">홈</a><a href="education.html">교육</a><a href="consulting.html">컨설팅</a><a href="lecture.html">강연</a><a class="daily-nav" href="daily.html">데일리 리서치</a><a href="index.html#senior-projects">프로젝트</a><a href="publication.html">연구</a><a href="magazine.html">리서치 매거진</a><a href="media.html">언론·기고</a><a aria-current="page" href="contact.html">문의하기</a></nav><a class="inquiry-shortcut" href="contact.html">문의하기</a><details class="mobile-menu"><summary>메뉴<svg width="19" height="18" viewBox="0 0 20 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 5h18M1 13h18"/></svg></summary><nav aria-label="모바일 메뉴"><a href="index.html">홈</a><a href="education.html">교육</a><a href="consulting.html">컨설팅</a><a href="lecture.html">강연</a><a class="daily-nav" href="daily.html">데일리 리서치</a><a href="index.html#senior-projects" onclick="this.closest('details').open=false">프로젝트</a><a href="publication.html">연구</a><a href="magazine.html">리서치 매거진</a><a href="media.html">언론·기고</a><a aria-current="page" href="contact.html">문의하기</a></nav></details></div></header><main id="main-content">
-<section id="slb-inquiry" aria-labelledby="slb-contact-title"><div class="wrap contact-layout">
-<div>
+<section id="slb-inquiry" aria-labelledby="slb-contact-title">
+<div class="wrap slb-contact-mast">
+<img src="assets/choi-inquiry.webp" alt="" width="672" height="448" fetchpriority="high">
 <p class="slb-contact-intro">시니어라이프비즈니스 · 최학희</p>
 <h1 id="slb-contact-title">교육·컨설팅 문의</h1>
+</div>
+<div class="wrap contact-layout">
+<div class="slb-contact-panel">
 <p class="slb-guidance">기관명과 희망 일정, 교육이나 강연을 들을 분들을 알려주세요. 컨설팅은 해결하고 싶은 과제를 간단히 적어 주세요.</p>
 <fieldset id="slb-subjects" hidden><legend>문의 분야</legend><div class="slb-choices"><label><input type="radio" name="inquiry-type" value="education" data-draft="mailto:hockeyto@gmail.com?subject=%EA%B8%B0%EC%97%85%C2%B7%EA%B8%B0%EA%B4%80%20%EA%B5%90%EC%9C%A1%20%EB%AC%B8%EC%9D%98&amp;body=%EC%B5%9C%ED%95%99%ED%9D%AC%20%EC%84%A0%EC%83%9D%EB%8B%98%2C%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%0D%0A%EC%95%84%EB%9E%98%20%EB%82%B4%EC%9A%A9%EC%9C%BC%EB%A1%9C%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EA%B8%B0%EA%B4%80%EB%AA%85%20%EB%B0%8F%20%EB%8B%B4%EB%8B%B9%EC%9E%90%20%20%0D%0A%EA%B5%90%EC%9C%A1%20%EC%A3%BC%EC%A0%9C%20%20%0D%0A%EA%B5%90%EC%9C%A1%20%EB%8C%80%EC%83%81%C2%B7%EC%9D%B8%EC%9B%90%20%20%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%A0%95%20%20%0D%0A%ED%9A%8C%EC%8B%A0%EB%B0%9B%EC%9D%84%20%EC%97%B0%EB%9D%BD%EC%B2%98%20%20" checked><span>교육</span></label><label><input type="radio" name="inquiry-type" value="consulting" data-draft="mailto:hockeyto@gmail.com?subject=%EC%8B%9C%EB%8B%88%EC%96%B4%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%20%EC%BB%A8%EC%84%A4%ED%8C%85%20%EB%AC%B8%EC%9D%98&amp;body=%EC%B5%9C%ED%95%99%ED%9D%AC%20%EC%84%A0%EC%83%9D%EB%8B%98%2C%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%0D%0A%EC%95%84%EB%9E%98%20%EB%82%B4%EC%9A%A9%EC%9C%BC%EB%A1%9C%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EA%B8%B0%EA%B4%80%EB%AA%85%20%EB%B0%8F%20%EB%8B%B4%EB%8B%B9%EC%9E%90%20%20%0D%0A%EC%82%AC%EC%97%85%20%EB%B6%84%EC%95%BC%20%20%0D%0A%ED%95%B4%EA%B2%B0%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%9D%80%20%EA%B3%BC%EC%A0%9C%20%20%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%A0%95%20%20%0D%0A%ED%9A%8C%EC%8B%A0%EB%B0%9B%EC%9D%84%20%EC%97%B0%EB%9D%BD%EC%B2%98%20%20"><span>컨설팅</span></label><label><input type="radio" name="inquiry-type" value="lecture" data-draft="mailto:hockeyto@gmail.com?subject=%EA%B0%95%EC%97%B0%20%EB%AC%B8%EC%9D%98&amp;body=%EC%B5%9C%ED%95%99%ED%9D%AC%20%EC%84%A0%EC%83%9D%EB%8B%98%2C%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%0D%0A%EC%95%84%EB%9E%98%20%EB%82%B4%EC%9A%A9%EC%9C%BC%EB%A1%9C%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EA%B8%B0%EA%B4%80%EB%AA%85%20%EB%B0%8F%20%EB%8B%B4%EB%8B%B9%EC%9E%90%20%20%0D%0A%ED%96%89%EC%82%AC%EB%AA%85%C2%B7%EA%B0%95%EC%97%B0%20%EC%A3%BC%EC%A0%9C%20%20%0D%0A%EC%B0%B8%EC%84%9D%20%EB%8C%80%EC%83%81%C2%B7%EC%9D%B8%EC%9B%90%20%20%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%A0%95%20%20%0D%0A%ED%9A%8C%EC%8B%A0%EB%B0%9B%EC%9D%84%20%EC%97%B0%EB%9D%BD%EC%B2%98%20%20"><span>강연</span></label><label><input type="radio" name="inquiry-type" value="general" data-draft="mailto:hockeyto@gmail.com?subject=%EC%8B%9C%EB%8B%88%EC%96%B4%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%20%EB%AC%B8%EC%9D%98&amp;body=%EC%B5%9C%ED%95%99%ED%9D%AC%20%EC%84%A0%EC%83%9D%EB%8B%98%2C%20%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%0D%0A%EC%95%84%EB%9E%98%20%EB%82%B4%EC%9A%A9%EC%9C%BC%EB%A1%9C%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0D%0A%0D%0A%EA%B8%B0%EA%B4%80%EB%AA%85%20%EB%B0%8F%20%EB%8B%B4%EB%8B%B9%EC%9E%90%20%20%0D%0A%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%B4%20%EB%82%B4%EC%9A%A9%20%20%0D%0A%EB%8C%80%EC%83%81%C2%B7%EC%9D%B8%EC%9B%90%20%EB%98%90%EB%8A%94%20%EA%B3%BC%EC%A0%9C%20%20%0D%0A%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%A0%95%20%20%0D%0A%ED%9A%8C%EC%8B%A0%EB%B0%9B%EC%9D%84%20%EC%97%B0%EB%9D%BD%EC%B2%98%20%20"><span>일반</span></label></div></fieldset>
 <div class="slb-actions-mail">
