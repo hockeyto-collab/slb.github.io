@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시니어케어 경영브리핑 | 최학희의 시니어라이프비즈니스</title>
+<meta name="description" content="실버타운·요양원·요양병원·데이케어센터 시설장을 위한 매일의 경영브리핑. 주요 뉴스 3건, 시설별 운영 제안과 국내외 기사 원문, 한 장 PDF를 제공합니다.">
+<meta name="author" content="최학희">
+<link rel="canonical" href="https://seniorlifebusiness.vercel.app/seniorcare.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="시니어케어 경영브리핑 | 시니어라이프비즈니스">
+<meta property="og:description" content="시설장 아침 회의에 쓰는 국내외 뉴스와 현장 제안. 핵심 3건과 한 장 PDF를 매일 만나보세요.">
+<meta property="og:image" content="https://seniorlifebusiness.vercel.app/seniorcare/photo.webp">
+<link rel="stylesheet" href="seniorcare/style.css?v=1">
+<script defer src="seniorcare/news.js?v=1"></script>
+<script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
+<script defer src="assets/site-analytics.js?v=20261218-dual"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header><nav class="wrap" aria-label="주요 메뉴">
+<a href="index.html" class="brand">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a>
+<a href="index.html#senior-projects">프로젝트</a>
+<a href="#articles">기사 목록</a><a href="#archive">날짜별 보기</a>
+<a class="contact" href="contact.html">교육·컨설팅 문의</a>
+</nav></header>
+<main class="wrap" id="main">
+<div class="mast">
+<h1><a href="seniorcare.html">시니어케어 경영브리핑</a></h1>
+<div class="edition"><time id="day"></time><a id="latest" href="seniorcare.html" hidden>최신 호 보기</a></div>
+</div>
+<div id="loading" role="status">브리핑을 불러오고 있습니다.</div>
+<noscript><p>날짜별 브리핑을 보려면 자바스크립트를 켜 주세요. <a href="seniorcare/20261222.pdf">12월 22일 창간호 PDF</a></p></noscript>
+<div id="issue" hidden>
+<section class="hero" aria-labelledby="question">
+<div class="intro">
+<div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4zM8 8h8m-8 4h5"/></svg>시설장 아침 회의</div>
+<h2 id="question"></h2>
+<p id="lead"></p>
+<div class="actions">
+<a class="primary" id="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>한 장 PDF 다운로드</a>
+<button type="button" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4m-6.8 7 6.8 4"/></svg>공유하기</button>
+</div>
+<div id="message" role="status"></div>
+</div>
+<div class="picture"><img src="seniorcare/photo.webp" alt="마주 앉아 웃으며 이야기하는 어르신과 돌봄 직원" width="1200" height="800" fetchpriority="high"></div>
+</section>
+<section class="picks" aria-labelledby="picks-h">
+<div class="sectionbar"><h2 id="picks-h">경영 핵심 <em>TOP 3</em></h2><a href="#articles" id="jump">전체 기사 보기</a></div>
+<div id="top"></div>
+</section>
+<section class="stories" id="articles" aria-labelledby="articles-h">
+<div class="sectionbar"><h2 id="articles-h">시설별 기사 <em id="count" aria-live="polite"></em></h2>
+<a id="readpdf" target="_blank" rel="noopener">PDF로 보기</a></div>
+<div id="filters" role="group" aria-label="적용 시설 선택"></div>
+<div id="news"></div>
+</section>
+</div>
+<section class="archive" id="archive" aria-labelledby="archive-h" hidden>
+<div class="sectionbar"><h2 id="archive-h">날짜별 브리핑</h2><a href="seniorcare.html">최신 호</a></div>
+<ul id="dates"></ul><button type="button" id="more" hidden>이전 발행분 더 보기</button>
+</section>
+</main>
+<footer><div class="wrap"><div><strong>최학희 · 시니어라이프비즈니스</strong><p>발행일 기준으로 확인한 국내외 자료입니다. 현장 제안은 각 시설의 여건과 적용 기준에 맞춰 검토해 주세요.</p></div><a href="contact.html">교육·컨설팅 문의</a></div></footer>
+</body></html>
