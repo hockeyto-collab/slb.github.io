@@ -28,3 +28,8 @@
 @media(prefers-reduced-motion:reduce){#senior-projects img{transition:none}}
 
 @media(min-width:1111px){#senior-projects .sp-text{align-items:flex-start;flex-direction:column;gap:4px;margin-top:10px}}
+/* Keep the privacy label clear of faces on narrow project covers. */
+@media(max-width:500px),(min-width:721px) and (max-width:1024px){
+ #senior-projects .sp-private{top:auto;bottom:7px;right:7px;padding:4px 7px;gap:4px;font-size:.8125rem}
+ #senior-projects .sp-private svg{width:13px;height:13px}
+}
