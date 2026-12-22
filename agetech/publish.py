@@ -228,10 +228,13 @@ def webpage(v, date, slug, issues, latest):
     def source(r):
         return f"""<a class="source" target="_blank" rel="noopener noreferrer" href="{esc(r['url'])}">{esc(r['source'])} · {r['date'].replace('-','.')} <span>원문 ↗</span></a>"""
     def maincase(i,r):
+        tag = r['metric']
+        if r['stage'] not in tag and not (r['stage'].endswith('사례') and tag.endswith('사례')):
+            tag += ' · ' + r['stage']
         return f"""
 <article class="case" id="item{i}">
   <div class="num">{esc(r['key'])}</div>
-  <div class="meta">{esc(r['metric'])} · {esc(r['stage'])}</div>
+  <div class="meta">{esc(tag)}</div>
   <h3>{esc(r['title'])}</h3>
   <p>{esc(r['detail'])}</p>
   <div class="tip"><b>실무 제안</b><p>{esc(r['tip'])}</p></div>
@@ -255,7 +258,7 @@ def webpage(v, date, slug, issues, latest):
     return f"""<!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(short)} | 최학희의 에이지테크{'' if latest else ' 데일리 브리핑'}</title>
+<title>{esc(short)} | {'최학희의 시니어라이프비즈니스' if latest else '최학희의 에이지테크 데일리 브리핑'}</title>
 <meta name="description" content="{esc(title+' '+v['lead'])}">
 <meta name="author" content="최학희">
 <meta name="robots" content="index,follow,max-image-preview:large">
