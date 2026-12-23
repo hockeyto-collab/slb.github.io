@@ -132,3 +132,46 @@ footer{padding:34px 0 55px;justify-content:space-between;color:var(--muted);font
  footer{font-size:14px}
 }
 @media print{.sitebar,.tools,.slb-app-nav,footer,#books,#turn,#archive,.mast nav,.lead figure{display:none!important}.lead,.book .lead,.bodyGrid{display:block}section{break-inside:avoid}}
+
+.volume{border-bottom:1px solid var(--line);padding:18px 0 10px}
+.volume .reading{border:0;padding:0}
+.buy{display:flex;align-items:center;flex-wrap:wrap;gap:0 14px;color:var(--muted);font-size:14px;line-height:1.4;margin-top:6px}
+.buy a,.programLink{display:inline-flex;align-items:center;gap:4px;min-height:40px;color:var(--teal);font-weight:600;text-decoration:underline;text-decoration-color:#92b9b0;text-underline-offset:4px}
+.buy a:hover,.programLink:hover{color:var(--ink);text-decoration-color:currentColor}
+.buy a span{font:14px Arial,sans-serif}
+.opening .buy{margin:9px 0 -6px}
+#books,#archive,#curriculum{scroll-margin-top:20px}
+#curriculum{margin:14px 0 28px;display:grid;grid-template-columns:minmax(225px,30%) 1fr;gap:6%;align-items:start;border-top:2px solid var(--ink);padding-top:25px}
+.outline{font-size:16px;line-height:1.7;color:var(--text)}
+.outline .stage{color:var(--tan);font-weight:700;font-size:14px}
+#program{font:700 clamp(25px,2.3vw,31px)/1.4 var(--serif);letter-spacing:-.055em;margin:4px 0 10px;color:var(--ink)}
+.outline .pace{font-weight:700;color:var(--teal);font-size:15px;margin:10px 0 18px}
+.outline .terms{margin:15px 0 5px;font-size:14px;color:var(--muted)}
+.programLink{font-size:15px}
+.weeks{border-top:1px solid var(--line)}
+.weeks details{border-bottom:1px solid var(--line)}
+.weeks summary{display:grid;grid-template-columns:62px minmax(0,1fr) auto;align-items:center;gap:10px;padding:16px 12px 16px 4px;cursor:pointer;list-style:none;font-size:18px}
+.weeks summary::-webkit-details-marker{display:none}
+.weeks summary span{font-weight:700;color:var(--teal);font-size:15px}
+.weeks summary:after{content:'';width:8px;height:8px;border-right:1.6px solid var(--teal);border-bottom:1.6px solid var(--teal);transform:translateY(-2px) rotate(45deg)}
+.weeks details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.weeks summary:hover,.weeks summary:focus-visible{background:#f2f7f6}
+.weeks summary:focus-visible{outline:2px solid var(--teal)}
+.lessons{padding:2px 12px 20px 76px}
+.lessons h3{font-size:16px;letter-spacing:-.025em}
+.lessons p{margin-top:4px;color:var(--text);font-size:16px}
+.lessons h3~h3{margin-top:14px}
+.lessons .try{padding:10px 14px;background:var(--ivory);margin-top:14px;font-size:15px}
+.try b{color:var(--tan);margin-right:6px}
+.tail{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:9px 0}
+@media(max-width:780px){
+ #curriculum{display:block;margin:26px 0 12px;padding-top:18px}
+ .outline{margin-bottom:14px}
+ .outline .pace{margin:6px 0 12px}
+ .weeks summary{font-size:17px;grid-template-columns:51px minmax(0,1fr) auto;gap:6px;padding:15px 8px 15px 0}
+ .lessons{padding:2px 0 18px}
+ .buy a{min-height:44px}
+ .mast nav{gap:12px}
+}
+@media(max-width:379px){.mast{flex-wrap:wrap;gap:3px 12px}.mast nav{font-size:13px;gap:11px}.mast h1{font-size:21px}.buy{gap:0 10px;font-size:13px}}
+@media print{#curriculum,.buy{display:none}}

@@ -71,7 +71,11 @@
     }
     if (pos===0) $('latest').setAttribute('aria-current','page');
     const matching=document.querySelector('.reading[data-no="'+no+'"]');
-    if (matching) matching.setAttribute('aria-current','page');
+    if (matching) {
+      matching.setAttribute('aria-current','page');
+      const purchase=matching.parentElement.querySelector('.buy');
+      if (book && purchase) $('response').after(purchase.cloneNode(true));
+    }
     for (const [i,item] of data.sections.entries()) {
       const block=el('section'), side=el('div',null,'category');
       side.append(el('span',String(i+1).padStart(2,'0')));
@@ -134,7 +138,7 @@
     const item=rows[ix], data=await get(file(item.no)+'.json');
     if(item.no!==data.no || item.date!==data.date || item.title!==data.title) throw Error('Issue mismatch');
     show(data,rows,ix);
-    if(['#archive','#books','#report'].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+    if(['#archive','#books','#report','#curriculum'].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
   }
   start().catch(()=>{ $('loading').textContent='본문을 불러오지 못했습니다. 아래 목록의 PDF로 읽어 주세요.'; });
 })();

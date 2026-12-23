@@ -17,6 +17,20 @@ import qrcode
 from playwright.sync_api import sync_playwright
 
 
+def purchase_urls(data):
+    """Kyobo print and eBook editions listed on the site's publication page."""
+    if data["type"] != "book":
+        return ()
+    editions = {
+        1: ("S000202631130", "E000005265034"),
+        2: ("S000219144223", "E000012575329"),
+    }.get(int(data["no"]))
+    if not editions:
+        return ()
+    return (f"https://product.kyobobook.co.kr/detail/{editions[0]}",
+            f"https://ebook-product.kyobobook.co.kr/dig/epd/ebook/{editions[1]}")
+
+
 CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -59,6 +73,9 @@ footer{border-top:1px solid var(--ink);padding:.65rem 0 0;margin-top:1.1rem;gap:
 .refs b{font-size:.8rem}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.2rem .65rem;margin-top:.3rem}
 .book .links{grid-template-columns:1fr}
+.book .with-store{grid-template-columns:1fr auto;align-items:center;gap:1rem}
+.store{display:flex;gap:.85rem;align-items:center;white-space:nowrap;font-size:.77rem;
+ color:#48606c;border-left:1px solid var(--rule);padding-left:1.15rem}
 .links a{font-size:.77rem;text-decoration:underline;text-underline-offset:3px;
  text-decoration-color:#7aafa6;color:var(--green)}
 .note{font-size:.73rem;margin-top:.55rem;color:#48606c}
@@ -94,7 +111,12 @@ def html(data):
             raise ValueError("Invalid source URL")
         prefix = "" if book else f"[{index}] "
         links.append(f'<a href="{esc(src["url"])}">{prefix}{esc(src["label"])} ↗</a>')
-    credits = ""
+    credits = store = ""
+    purchase = purchase_urls(data)
+    if purchase:
+        store = f"""<span class="store">교보문고
+          <a href="{purchase[0]}">종이책 구매 ↗</a>
+          <a href="{purchase[1]}">eBook 구매 ↗</a></span>"""
     if book:
         credits = f"""<div lang="en" class="enTitle">{esc(data['enTitle'])}</div>
         <div class="credit">{esc(data['credit'])}</div>"""
@@ -107,7 +129,7 @@ def html(data):
     <p class="lead">{esc(data['lead'])}</p></div>{''.join(items)}
     <div class="exercise"><b>함께 해보기</b><p>{esc(data['exercise'])}</p></div></article>
     <footer><div class="refs"><b>{'도서 정보' if book else '자료와 원문'}</b>
-    <div class="links">{''.join(links)}</div>
+    <div class="links{' with-store' if store else ''}">{''.join(links)}{store}</div>
     <p class="note">교육용 자료입니다. 신탁의 조건과 효력은 국가와 계약에 따라 달라집니다.</p></div>
     <a class="qr" href="{url}"><img alt="이 호의 QR 코드" src="data:image/png;base64,{encoded}">웹에서 읽기</a></footer>
     </main></body></html>"""
@@ -136,7 +158,8 @@ def render(data, path):
         if len(doc) != 1:
             raise ValueError("Expected one page")
         seen = {link.get("uri") for link in doc[0].get_links()}
-        if issue_link(data) not in seen or len(seen) < 1 + len(set(s["url"] for s in data["sources"])):
+        expected = {issue_link(data), *purchase_urls(data), *(s["url"] for s in data["sources"])}
+        if not expected.issubset(seen):
             raise ValueError("Missing PDF link annotations")
         path.write_bytes(doc.tobytes(garbage=4, deflate=True))
     print(f"{path} | A4 | {size:g}px | {path.stat().st_size} bytes")
