@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "question": "이번 성탄절, 사별한 가족에게 “잠깐 같이 걸을까요?”라고 물어볼까?",
+  "lead": "짧은 산책을 제안하되, 혼자 쉬고 싶다는 답도 존중하자. 함께 걷는다면 상대의 말에 귀를 기울이자.",
+  "items": [
+    {
+      "title": "사별 뒤 무엇이 힘든가? 홍콩 성인 890명 조사",
+      "source": "홍콩 · BJPsych Open 12.18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207403/",
+      "note": "사별한 지 3개월~3년 된 성인 890명의 온라인 응답을 분석했다. 슬픔에 대처하기 어렵다는 응답은 신체 증상과 일상 적응 문제 등 6개 영역 모두에서 연관성이 가장 컸다."
+    },
+    {
+      "title": "용인시의회, 웰다잉 교육과 등록기관 연계 조례안 가결",
+      "source": "한국 · 파이낸셜뉴스 12.23",
+      "url": "https://www.fnnews.com/news/202612231123453322"
+    },
+    {
+      "title": "화재 예방 장치 설치하며 혼자 사는 이웃의 안부 확인",
+      "source": "한국 · 복지투데이 12.23",
+      "url": "https://www.bokjitoday.com/news/articleView.html?idxno=20989"
+    },
+    {
+      "title": "남은 가족을 위한 기록, 직접 써 보는 엔딩노트",
+      "source": "일본 · 다치카와시 12.22 갱신",
+      "url": "https://www.city.tachikawa.lg.jp/event/e-kouza/1028959.html"
+    },
+    {
+      "title": "호스피스 상담사와 걸으며 아버지를 떠올린 순간",
+      "source": "영국 · 마리 퀴리 12.22",
+      "url": "https://www.mariecurie.org.uk/media/press-releases/what-happens-at-a-marie-curie-hospice-at-christmas",
+      "note": "웨일스의 마리 퀴리 호스피스가 12월에 사별 가족을 위한 산책 상담을 열었다. 한 참여자는 부두를 바라보다가 생전에 아버지와 나란히 그곳에 앉았던 기억이 났다고 말했다."
+    },
+    {
+      "title": "복지관과 의료재단이 맺은 간병비·장례비 할인 협약",
+      "source": "한국 · 복지투데이 12.23",
+      "url": "https://www.bokjitoday.com/news/articleView.html?idxno=20988"
+    },
+    {
+      "title": "반려동물이 그리운 병실에 찾아온 치료견 에디",
+      "source": "미국 · 어드벤트헬스 12.22",
+      "url": "https://www.adventhealth.com/news/meet-eddie-four-legged-dog-bringing-comfort-adventhealth-hospice-patients-families"
+    },
+    {
+      "title": "사별한 가족에게 어떤 말을 건네야 할까?",
+      "source": "자메이카 · 글리너 12.23",
+      "url": "https://web5.jamaica-gleaner.com/article/news/20261223/persons-experiencing-grief-during-festive-season-encouraged-seek-support",
+      "note": "자메이카 북동부 보건당국의 정신건강의학과 전문의는 슬픔을 언제까지 이겨 내야 한다고 재촉하지 말라고 했다. 곁에서 판단하지 않고 이야기를 듣는 일도 도움이 된다고 했다."
+    },
+    {
+      "title": "빈소 없는 장례를 택하면 어떤 비용이 따로 들까?",
+      "source": "한국 · 비즈니스플러스 12.23",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121896"
+    },
+    {
+      "title": "성탄절 자몽나무에 걸었던 세 딸의 사진",
+      "source": "미국 · 스타트리뷴 12.23 기고",
+      "url": "https://www.startribune.com/christmas-holidays-loss-death-grief/601950721"
+    }
+  ]
+}
