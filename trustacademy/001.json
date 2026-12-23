@@ -1,0 +1,36 @@
+{
+  "no": 1,
+  "date": "2026-12-23",
+  "type": "book",
+  "title": "시니어 레거시",
+  "enTitle": "Senior Legacy",
+  "credit": "조한종·김신혜·최학희 지음  ·  시대인  ·  2023.07.10",
+  "lead": "나중에 가족이 나를 어떻게 기억했으면 하는가. 이 책은 그 답을 오늘 만나는 사람, 시간을 쓰는 방식, 돈을 쓰는 순서에서 찾는다.",
+  "sections": [
+    {
+      "label": "01",
+      "title": "나는 어떤 하루를 남길까",
+      "body": "노년의 품격을 돌아보는 24가지 점검 항목을 소개한다. 친구와의 관계, 내게 의미 있는 일, 배움과 건강처럼 매일 쌓이는 선택이 유산의 한 부분이다.",
+      "en": "The book offers 24 ways to reflect on life as we age. Friendships, meaningful work, learning and health all shape the legacy we leave."
+    },
+    {
+      "label": "02",
+      "title": "돈에 내 뜻을 담는 법",
+      "body": "노후 자금에 어떤 목적을 부여할까. 2부는 생활비가 꾸준히 들어오는 구조를 살피고, 신탁과 보험을 자기결정권의 관점에서 다룬다.",
+      "en": "What should our money make possible? Part Two looks at steady income, trusts and insurance through the lens of our right to make our own choices."
+    },
+    {
+      "label": "03",
+      "title": "도움을 주기 전에 물어볼 일",
+      "body": "3부는 서비스를 만드는 사람에게 시선을 돌린다. 당사자가 자기 생활을 돌아보고 필요한 도움을 찾는 과정에서 여러 분야의 전문가가 어떻게 협력할지 살핀다.",
+      "en": "For people who design services, the authors start with older adults’ own assessments of their lives and ask how a team can respond to what they need."
+    }
+  ],
+  "exercise": "나이가 들어서도 지키고 싶은 일상 한 가지를 골라 보자. 그 일을 계속하려면 한 달에 얼마가 들고, 누구의 도움이 필요할까?",
+  "sources": [
+    {
+      "label": "시대인 · 시니어 레거시 소개와 목차",
+      "url": "https://m.sdedu.co.kr/book/item.php?cat_id=006002006&it_id=1684306771"
+    }
+  ]
+}

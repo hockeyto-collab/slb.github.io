@@ -1,0 +1,36 @@
+{
+  "no": 2,
+  "date": "2026-12-23",
+  "type": "book",
+  "title": "현명한 사람은 왜 신탁을 선택할까?",
+  "enTitle": "Why Do Wise People Choose a Trust?",
+  "credit": "최학희·김수연 지음  ·  시대인  ·  2026.04.15",
+  "lead": "내가 돈을 관리하기 어려워진 날에도 내 뜻대로 돌봄비가 나갈까. 『시니어 레거시』에서 다룬 자기결정권을 신탁 계약과 생활 사례로 풀어낸 아카데미 기본서다.",
+  "sections": [
+    {
+      "label": "01",
+      "title": "맡기는 사람, 관리하는 사람",
+      "body": "유언장과 신탁의 차이를 짚으며 재산을 맡기는 위탁자, 맡아 관리하는 수탁자, 그 이익을 받는 수익자의 역할을 설명한다.",
+      "en": "How does a trust differ from a will? The book explains who puts assets into a trust (the settlor), who manages them (the trustee) and who benefits (the beneficiary)."
+    },
+    {
+      "label": "02",
+      "title": "누구의 어떤 생활을 지킬까",
+      "body": "인지 기능이 떨어진 부모의 생활비와 장애가 있는 가족의 장기 돌봄부터 반려동물 양육, 가업 승계, 기부까지 목적에 따라 달라지는 신탁의 쓰임을 살핀다.",
+      "en": "The cases range from supporting a parent with dementia or a relative with a disability to caring for a pet, passing on a business and giving to charity."
+    },
+    {
+      "label": "03",
+      "title": "상담 전에 꺼내 볼 질문들",
+      "body": "계약서와 재산 관리 방법을 살핀 뒤 현장 전문가 7인의 이야기를 듣는다. 마지막 장은 신탁 아카데미에서 무엇을 함께 배울지 예시 과정으로 보여 준다.",
+      "en": "A practical guide to contracts and asset management leads into seven interviews with practitioners. The final chapter outlines a sample Trust Academy course."
+    }
+  ],
+  "exercise": "가족의 돌봄비를 예로 들어 보자. 누가 지급을 요청하고, 어떤 서류가 필요하며, 처음 정한 사람이 일을 맡기 어려워지면 어떻게 바꿀까?",
+  "sources": [
+    {
+      "label": "시대인 · 신탁 아카데미 기본서 소개와 목차",
+      "url": "https://m.sdedu.co.kr/book/item.php?it_id=1763082264"
+    }
+  ]
+}
