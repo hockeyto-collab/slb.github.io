@@ -1,0 +1,197 @@
+/* Main site. Keep navigation and the dated publications independent. */
+@media screen {
+  body.institutional {
+    --editor-ink:#172c48;
+    --editor-blue:#204d76;
+    --paper:#eef2f5;
+    --rule:#d6dfe7;
+    --dash-bg:#fff;
+    --dash-ink:var(--editor-ink);
+    --dash-teal:var(--editor-blue);
+  }
+  .institutional.page-home main { background:#fff }
+  .slb-front { display:grid; grid-template-columns:minmax(0,1fr) }
+  .institutional.page-home .slb-dashboard-hero {
+    border-radius:7px; background:var(--paper); color:var(--editor-ink)
+  }
+  .institutional.page-home .slb-dashboard-hero::before { content:none }
+  .institutional.page-home .slb-dashboard-hero picture { left:auto; width:46% }
+  .institutional.page-home .slb-dashboard-hero picture img {
+    inset:-10% auto auto 50%; transform:translateX(-50%);
+    width:auto; max-width:none; height:126%; object-fit:contain; object-position:center;
+  }
+  .institutional.page-home .slb-dashboard-byline { color:var(--editor-blue); font-weight:550 }
+  .institutional.page-home .slb-dashboard-byline strong { font-weight:750 }
+  .institutional.page-home .slb-dashboard-hero h1 { color:var(--editor-ink); font-weight:720 }
+  .institutional.page-home .slb-dashboard-hero h1 span { color:#204f83 }
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-lede {
+    color:#344961; text-wrap:initial; letter-spacing:-.035em
+  }
+  .institutional.page-home .slb-dashboard-cta, .institutional .hero.simple.slb-mast .hero-copy a {
+    background:#183b66; color:white; border-radius:6px; font-weight:650
+  }
+  .institutional.page-home .slb-dashboard-cta:is(:focus-visible,:hover),
+  .institutional .hero.simple.slb-mast .hero-copy a:is(:focus-visible,:hover) { background:#125887 }
+  .institutional.page-home .slb-dashboard-cta:focus-visible { outline-color:#163765 }
+  .slb-field { display:none }
+  .institutional.page-home .slb-dashboard-grid { border:0; border-radius:0; padding-inline:0; box-shadow:none }
+  .institutional .slb-dashboard-grid .slb-dashboard-symbol,
+  .institutional .slb-type-grid .slb-type-tile .slb-type-icon,
+  .institutional.page-education #course-overview a.course-overview-link .course-overview-icon {
+    border:0; background:transparent; box-shadow:none
+  }
+  .institutional .slb-dashboard-grid .slb-dashboard-symbol svg.slb-mark { width:29px; height:29px }
+  .institutional.page-home .slb-dashboard-news { gap:0; border-top:2px solid var(--editor-ink); border-bottom:1px solid var(--rule) }
+  .institutional.page-home .slb-dashboard-news :is(.th-home,.daily-entry,.slb-project-entry) {
+    border:0; border-bottom:1px solid var(--rule); border-radius:0; background:#fff; box-shadow:none
+  }
+  .institutional.page-home .slb-dashboard-news .slb-project-entry { border:0 }
+  .institutional.page-home .slb-dashboard-news :is(.th-home,.daily-entry,.slb-project-entry):hover { background:#f6f9fa }
+  .institutional.page-home #expertise .offer {
+    border-radius:6px; box-shadow:none; --accent:#183b66
+  }
+  .institutional.page-home .slb-dashboard-fold {
+    border:0; border-top:1px solid var(--rule); border-radius:0; margin-bottom:0; box-shadow:none
+  }
+  .institutional.page-home .slb-dashboard-fold>summary { padding-inline:2px }
+  .institutional.page-home .slb-dashboard-fold>summary:hover { background:#f7f9fb }
+  .institutional.page-home .slb-dashboard-fold .slb-fold-plus { background:none }
+  .institutional.page-home .slb-dashboard-fold .slb-fold-plus::before,
+  .institutional.page-home .slb-dashboard-fold .slb-fold-plus::after { background:var(--editor-blue) }
+  .institutional.page-home .home-inquiry-panel { border-radius:6px }
+  /* A compact project index; all links and their visibility labels remain. */
+  .institutional.page-home #senior-projects .sp-mast { min-height:0; background:none; padding:0; border-radius:0 }
+  .institutional.page-home #senior-projects .sp-mast::after { content:none }
+  .institutional.page-home #senior-projects .sp-mast h2 { color:var(--editor-ink); font-size:clamp(20px,3vw,25px) }
+  .institutional.page-home #senior-projects .sp-heading { margin:4px 0 14px; min-height:0 }
+  .institutional.page-home #senior-projects .sp-caption { font-size:14px; font-weight:500; color:#52657b }
+  .institutional.page-home #senior-projects .sp-grid { gap:0 clamp(14px,3vw,36px); border-top:2px solid #1f3651 }
+  .institutional.page-home #senior-projects .sp-item {
+    position:relative; padding:14px 0; border:0; border-bottom:1px solid var(--rule);
+    box-shadow:none; border-radius:0; background:transparent
+  }
+  .institutional.page-home #senior-projects .sp-item::after {
+    content:""; position:absolute; top:calc(50% - 4px); right:8px; width:7px; height:7px;
+    border-top:1.5px solid #476489; border-right:1.5px solid #476489; transform:rotate(45deg)
+  }
+  .institutional.page-home #senior-projects .sp-text { margin:0; padding:0 18px 0 2px; gap:5px; align-items:flex-start }
+  .institutional.page-home #senior-projects .sp-text strong { font-size:clamp(16px,1.5vw,19px); font-weight:700 }
+  .institutional.page-home #senior-projects .sp-text :is(.sp-label,.sp-private) {
+    position:static; font-size:13px; color:#475d78; font-weight:500; background:none; padding:0; border:0; line-height:1.4
+  }
+}
+@media screen and (min-width:940px) {
+  .slb-front { grid-template-columns:1.65fr 1fr; gap:16px }
+  .slb-front .slb-field {
+    display:flex; flex-direction:row; align-items:end; justify-content:space-between;
+    isolation:isolate; position:relative; border-radius:7px; overflow:hidden;
+    color:#294158; background:#f5f4f0; text-decoration:none; font-size:14px;
+    letter-spacing:-.035em; padding:0 16px; line-height:46px
+  }
+  .slb-front .slb-field::before {
+    content:""; position:absolute; inset:0 0 46px; z-index:-1;
+    background:url(assets/lecture-global-strategy-workshop.webp) center 42% / cover
+  }
+  .slb-front .slb-field strong { font-weight:700; color:#183b66 }
+  .slb-front .slb-field:hover strong { text-decoration:underline; text-underline-offset:4px }
+}
+@media screen and (min-width:941px) {
+  .institutional.page-home .slb-dashboard-news :is(.th-home,.daily-entry) { border:0; border-right:1px solid var(--rule) }
+  .institutional.page-home .slb-dashboard-news .th-home-row { padding-left:0 }
+}
+@media screen and (min-width:641px) and (max-width:940px) {
+  .institutional.page-home .slb-dashboard-news .th-home { border-right:1px solid var(--rule) }
+}
+@media screen and (max-width:640px) {
+  .institutional.page-home .slb-dashboard-hero picture img { height:112%; top:-6% }
+  .institutional.page-home .slb-dashboard-grid { padding-block:1px; gap:2px 1px }
+  .institutional .slb-dashboard-grid .slb-dashboard-symbol svg.slb-mark { width:26px; height:26px }
+  .institutional.page-home .slb-dashboard-news :is(.th-home-row,.daily-entry-inner,.slb-project-entry) { padding:11px 2px }
+  .institutional.page-home .slb-dashboard-news :is(.daily-entry-question,.th-home strong,.slb-project-entry strong) { font-size:15px }
+  .institutional.page-home .slb-dashboard-news :is(.daily-entry-label,.th-home-kicker) { font-size:12px }
+}
+@media screen and (max-width:360px) {
+  .institutional.page-home .slb-dashboard-hero picture img { height:103%; top:-3% }
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-lede { font-size:11.8px }
+}
+
+@media screen and (max-width:740px) {
+  .institutional.page-home #senior-projects .sp-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .institutional.page-home #senior-projects .sp-text { text-align:left; padding-left:0; gap:3px }
+  .institutional.page-home #senior-projects .sp-item { padding-block:12px }
+}
+@media screen and (max-width:360px) {
+  .institutional.page-home .slb-dashboard-hero picture { width:43% }
+}
+/* Section openers. Field photographs belong with the corresponding programme. */
+@media screen {
+  .institutional .hero.simple.slb-mast, .institutional.page-contact #slb-inquiry .slb-contact-mast {
+    background:var(--paper); border-radius:7px; color:var(--editor-ink)
+  }
+  .institutional .hero.simple.slb-mast::after, .institutional .dt-title.slb-daily-mast::after { content:none }
+  .institutional .slb-mast .slb-mast-top,
+  .institutional.page-contact #slb-inquiry .slb-contact-intro,
+  .institutional.page-daily .dt[data-edition] .slb-daily-mast>span {
+    color:#355c7c; font-weight:600
+  }
+  .institutional .hero.simple.slb-mast h1, .institutional.page-contact #slb-inquiry h1 {
+    color:var(--editor-ink); font-weight:720
+  }
+  .institutional .hero.simple.slb-mast h1 span { color:#204f83 }
+  .institutional.page-education { --field-photo:url(assets/lecture-global-strategy-workshop.webp); --field-crop:53% 42% }
+  .institutional.page-lecture { --field-photo:url(assets/lecture-press-seminar.webp); --field-crop:52% 55% }
+  .institutional.page-research { --field-photo:url(assets/research-writing-record.webp); --field-crop:50% 93% }
+  .institutional.page-research .hero.simple.slb-mast { background:#f5efe6 }
+  .institutional:is(.page-education,.page-lecture,.page-research) .hero.simple.slb-mast::after {
+    content:""; inset:0 0 0 auto; width:48%; height:100%; aspect-ratio:auto;
+    -webkit-mask-image:none; mask-image:none;
+    background:var(--field-photo) var(--field-crop) / cover no-repeat
+  }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .hero.simple.slb-mast {
+    background:transparent; border-radius:0; border-bottom:2px solid var(--editor-ink)
+  }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner {
+    min-height:0; padding:16px 0 20px
+  }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .hero.simple.slb-mast .hero-copy {
+    display:grid; width:100%; max-width:none; grid-template-columns:minmax(0,1fr) auto; align-items:center
+  }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .slb-mast-top { grid-column:1/-1 }
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast .hero-copy a { margin:0 }
+  .institutional.page-contact #slb-inquiry .slb-contact-mast img {
+    max-width:none; width:auto; height:152%; inset:-14% auto auto 81%; transform:translateX(-50%);
+    -webkit-mask-image:none; mask-image:none; object-fit:contain
+  }
+  .institutional.page-contact #slb-inquiry .slb-contact-panel { border-radius:7px }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {
+    min-height:0; border-radius:0; background:none; border-bottom:2px solid var(--editor-ink); padding:8px 0 16px
+  }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a {
+    max-width:100%; color:var(--editor-ink); font-weight:600; letter-spacing:-.04em; font-style:normal
+  }
+  .institutional.page-daily .dt[data-edition] #thoughts { background:#f7f8f9 }
+  .institutional.page-education #course-overview .course-overview-link,
+  .institutional.page-consulting #consulting-types .slb-type-grid .slb-type-tile,
+  .institutional.page-daily .dt[data-edition] .dt-top .slb-type-grid .slb-type-tile {
+    border-radius:5px; box-shadow:none; border-color:var(--rule); gap:4px
+  }
+  .institutional :is(.slb-course-tools,.slb-service-links) a { border-radius:5px }
+  .institutional.page-consulting #advisory { scroll-margin-top:90px }
+  .institutional.page-education #course-models .course-model-card { border-radius:6px }
+}
+@media screen and (min-width:761px) {
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast h1 br { display:none }
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast h1 span { margin-left:.22em }
+}
+@media screen and (max-width:760px) {
+  .institutional:is(.page-education,.page-lecture,.page-research) .hero.simple.slb-mast::after { width:43% }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner { padding:8px 0 14px }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast { padding:6px 0 12px }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a { font-size:clamp(25px,7.25vw,30px) }
+  .institutional .hero.simple.slb-mast h1 { word-break:keep-all }
+}
+@media screen and (max-width:360px) {
+  .institutional:is(.page-education,.page-lecture,.page-research) .hero.simple.slb-mast::after { width:40% }
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast .hero-copy a { padding-inline:9px; gap:5px }
+}
+@media print { .slb-field { display:none } }
