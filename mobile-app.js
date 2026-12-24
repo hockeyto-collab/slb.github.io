@@ -95,6 +95,7 @@
     ['home','홈','index.html','홈'],
     ['education','교육','education.html','교육 과정'],
     ['consulting','컨설팅','consulting.html','사업 컨설팅'],
+    ['media','강연·언론','lecture.html','강연 현장·출연 동영상·언론 기고'],
     ['research','리서치','daily.html','데일리 리서치'],
     ['projects','프로젝트','index.html#senior-projects','시니어프로젝트']
   ];
@@ -103,19 +104,22 @@
   function active(){
     const name=route();
     if(isHome())return location.hash==='#senior-projects'?'projects':'home';
-    if(/^(education|lecture)\.html$/.test(name))return 'education';
+    if(name==='education.html')return 'education';
+    if(/^(lecture|media)\.html$/.test(name))return 'media';
     if(/^(consulting|services)\.html$/.test(name))return 'consulting';
-    if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media)\.html$/.test(name))return 'research';
-    if(/^(agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(name))return 'projects';
+    if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine)\.html$/.test(name))return 'research';
+    if(/^(agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
     return '';
   }
   const menu=document.createElement('nav');
   menu.className='slb-app-nav';menu.setAttribute('aria-label','하단 바로가기');
   const inner=document.createElement('div');inner.className='slb-app-inner';
+  inner.style.gridTemplateColumns='repeat('+mainItems.length+',minmax(0,1fr))';
   for(const [name,label,href,full] of mainItems){
     const a=document.createElement('a');a.href=href;a.dataset.tab=name;
     a.setAttribute('aria-label',full);
     a.innerHTML=icon(name)+'<span>'+label+'</span>';
+    if(name==='media')a.querySelector('span').style.fontSize='clamp(11px,2.85vw,13px)';
     inner.append(a);
   }
   menu.append(inner);document.body.append(menu);
@@ -192,10 +196,10 @@
   const contextLinks={
     'education.html':[['교육 과정','#course-overview'],['워크숍 방식','#workshop-education'],['생활 리서치','#senior-lifestyle']],
     'consulting.html':[['현장 실증','#field-pilot'],['컨설팅 방식','#advisory'],['결과물 사례','#consulting-examples']],
-    'lecture.html':[['강연 현장','#lecture-field-records'],['출연 영상','#youtube']],
-    'publication.html':[['시니어트렌드 2027','#research-trend-2027'],['한 장 리서치','#thought-research'],['생활리서치','#everyday-senior-life'],['교육·컨설팅 문의','contact.html']],
-    'magazine.html':[['마케팅','#magazine-marketing'],['비즈니스','#magazine-business'],['시장의 빈틈','#magazine-gap-01'],['교육·컨설팅 문의','contact.html']],
-    'media.html':[['연재 칼럼','#insnews-finance'],['2026년 기록','#year-2026'],['이전 기록','#year-2025']]
+    'lecture.html':[['강연 현장','#lecture-field-records'],['출연 동영상','#youtube'],['언론·기고','media.html']],
+    'publication.html':[['시니어트렌드 2027','#research-trend-2027'],['한 장 리서치','#thought-research'],['생활리서치','#everyday-senior-life'],['리서치 매거진','magazine.html'],['교육·컨설팅 문의','contact.html']],
+    'magazine.html':[['마케팅','#magazine-marketing'],['비즈니스','#magazine-business'],['시장의 빈틈','#magazine-gap-01'],['연구·저서','publication.html'],['교육·컨설팅 문의','contact.html']],
+    'media.html':[['강연 현장','lecture.html#lecture-field-records'],['출연 동영상','lecture.html#youtube'],['연재 칼럼','#insnews-finance'],['2026년 기록','#year-2026'],['이전 기록','#year-2025']]
   };
   const entry=document.querySelector('.institutional main > .hero.simple');
   const links=contextLinks[route()];
@@ -209,6 +213,16 @@
       nav.append(link);
     }
     entry.after(nav);
+  }
+  // Research tab leads to the daily hub; keep research books and magazine one tap away.
+  const dailyGrid=document.querySelector('.dt .slb-research-grid');
+  if(dailyGrid&&/^daily(?:-\d+)?\.html$/.test(route())){
+    const nav=document.createElement('nav');nav.className='slb-context-nav slb-research-shortcuts';nav.setAttribute('aria-label','연구·저서 및 매거진');
+    nav.style.gridColumn='1/-1';nav.style.width='100%';nav.style.margin='0';
+    for(const [label,href] of [['연구·저서','publication.html'],['리서치 매거진','magazine.html']]){
+      const a=document.createElement('a');a.href=href;a.textContent=label;nav.append(a);
+    }
+    dailyGrid.after(nav);
   }
   if(/^(agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route())){
     document.body.classList.add('slb-project-page');
