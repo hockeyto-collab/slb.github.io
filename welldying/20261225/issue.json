@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "question": "오늘 가족사진 한 장에 부모님의 어떤 이야기를 함께 남길까?",
+  "lead": "사진 한 장을 함께 고르고, 부모님이 원하시면 그날 이야기를 1분만 녹음해 사진과 함께 보관하자.",
+  "items": [
+    {
+      "title": "상속 이야기를 꺼내기 가장 꺼리는 날은 성탄절",
+      "source": "미국 · 패스트컴퍼니 12.23 기고",
+      "url": "https://www.fastcompany.com/91663294/why-you-shouldnt-bring-up-estate-planning-at-the-holiday-table",
+      "note": "고령 가족이 있는 미국 성인 5,000명을 대상으로 8~9월에 실시한 온라인 조사에서 37%가 죽음이나 상속 이야기를 가장 피하고 싶은 날로 성탄절을 꼽았다."
+    },
+    {
+      "title": "입원 보증과 생활 지원, 사후 사무도 포함될까?",
+      "source": "일본 · 요코하마시 12.24 갱신",
+      "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/shushin-renkeikyotei.html"
+    },
+    {
+      "title": "괴산군, 고립이 우려되는 약 300가구 방문 조사",
+      "source": "한국 · 경향신문 12.24",
+      "url": "https://www.khan.co.kr/article/202612241345001"
+    },
+    {
+      "title": "영주시, 화장과 자연장을 한곳에서 할 수 있게 추진",
+      "source": "한국 · 뉴시스 12.24",
+      "url": "https://www.newsis.com/view/NISX20261224_0003922471"
+    },
+    {
+      "title": "호스피스 병실에서 찍고 인화해 건넨 가족사진",
+      "source": "한국 · 이데일리 12.24",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04168886645681800&mediaCodeNo=257",
+      "note": "국제성모병원 호스피스팀은 성탄 행사 때 병실을 찾아 환자와 가족이 함께 사진을 찍을 자리를 마련했다. 촬영한 사진은 인화해 가족에게 건넸다."
+    },
+    {
+      "title": "집에서 돌보기 어려울 때, 가족 주방이 있는 호스피스",
+      "source": "미국 · 나우조지아 12.24",
+      "url": "https://nowgeorgia.com/northeast-georgias-first-inpatient-hospice-house-opens-in-gainesville/"
+    },
+    {
+      "title": "완화의료 의뢰 뒤 첫 방문까지 확인했나",
+      "source": "미국 · 메디컬이코노믹스 12.23",
+      "url": "https://www.medicaleconomics.com/view/palliative-care-referrals-come-too-late-when-to-refer-and-how-to-make-sure-the-visit-happens"
+    },
+    {
+      "title": "81세 할머니에게 들은 성탄절 이야기",
+      "source": "미국 · 스토리코어 12.23 자료실 표기",
+      "url": "https://archive.storycorps.org/interviews/liz-talks-with-grandma-lillian-81-about-her-life-growing-up-in-new-jersey/",
+      "note": "손녀가 81세 할머니에게 집안에서 이어 온 전통을 물었다. 할머니는 어머니에게 들은 독일의 성탄절 이야기, 팝콘과 과일로 트리를 꾸미던 풍경을 들려줬다. 녹음은 15분 31초다."
+    },
+    {
+      "title": "가족이 서류 원본을 찾을 수 있을까?",
+      "source": "미국 · 스마트애셋 12.24 갱신",
+      "url": "https://smartasset.com/estate-planning/estate-planning-updates"
+    },
+    {
+      "title": "어머니를 떠나보낸 뒤 성탄 모임에서 받은 제안",
+      "source": "미국 · CURE 12.24 기고",
+      "url": "https://www.curetoday.com/view/after-two-cancers-a-stranger-asked-me-to-consider-hospice-work"
+    }
+  ]
+}
