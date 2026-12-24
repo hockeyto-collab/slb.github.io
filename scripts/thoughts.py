@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageChops
 
 HOME = "https://seniorlifebusiness.vercel.app/"
-ORIGIN = "https://hockeyto-collab.github.io/slb.github.io/"
+ORIGIN = HOME
 BRUNCH = "https://brunch.co.kr/@hockeyto/"
 FIELDS = ("title", "summaryTitle", "coverAlt", "summaryAlt")
 
@@ -173,6 +173,7 @@ def permalink(a, index):
         "url": url,
         "isBasedOn": BRUNCH + str(num),
     }
+    schema.update({'@id':url+'#article','author':{'@id': 'https://seniorlifebusiness.vercel.app/#choi-hockey', '@type': 'Person', 'name': '최학희', 'url': 'https://seniorlifebusiness.vercel.app/profile.html'},'publisher':{'@id': 'https://seniorlifebusiness.vercel.app/#organization', '@type': 'Organization', 'name': '시니어라이프비즈니스', 'url': 'https://seniorlifebusiness.vercel.app/'}})
     ld = json.dumps(schema, ensure_ascii=False).replace("<", r"\u003c")
     return f"""<!doctype html>
 <html lang="ko"><head>

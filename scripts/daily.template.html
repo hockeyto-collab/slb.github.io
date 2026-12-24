@@ -34,6 +34,18 @@
 <link rel="stylesheet" href="service-research.css?v=20261222-1">
 <link rel="stylesheet" href="section-mast.css?v=20261222-slb">
 <link rel="stylesheet" href="slb-editorial.css?v=20261223-1">
+<style>
+.dt .slb-issue-by{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0 0;color:#f4f7f9;font-size:15px;line-height:1.55}
+.dt .slb-issue-by a{color:inherit;text-underline-offset:4px}
+.dt .slb-issue-consult{display:flex;gap:16px 20px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:22px 24px;background:#f2f7f8;border-left:4px solid #176968;margin:20px 0 30px;word-break:keep-all}
+.dt .slb-issue-consult h2{font-size:21px;line-height:1.4;margin:0 0 4px;letter-spacing:-.035em;color:#12354b}
+.dt .slb-issue-consult p{font-size:16px;color:#344e60;line-height:1.6;margin:0}
+.dt .slb-issue-consult div:last-child{display:flex;flex-wrap:wrap;gap:9px}
+.dt .slb-issue-consult a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;border-radius:6px;background:#0d394f;color:white;font-size:15px;padding:9px 16px;font-weight:650}
+.dt .slb-issue-consult a:last-child{background:#096963}
+.dt .slb-issue-consult a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:500px){.dt .slb-issue-consult{padding:16px 13px}.dt .slb-issue-consult h2{font-size:19px}.dt .slb-issue-consult a{padding:9px 11px}}
+</style>
 </head>
 <body class="institutional page-daily">
 <a class="skip-link" href="#main-content">본문 바로가기</a>
@@ -109,7 +121,7 @@ $header
    <div class="dt-copy">
     <div class="dt-date"><span>NO. $no</span><time datetime="$date">$stamp</time></div>
     <div class="dt-key">오늘의 질문</div>
-    <h1 id="question">$question</h1>
+    <h1 id="question">$question</h1><div class="slb-issue-by"><a href="profile.html" rel="author">글·선정 최학희</a><span aria-hidden="true">·</span><a href="$slug#briefing">이 호 고유 주소 ↗</a></div>
     <p class="dt-deck">$description</p>
     <div class="dt-actions">
      <a class="dt-btn fill" href="#brief">10건 읽기 $down</a>
@@ -133,6 +145,7 @@ $header
   <aside class="dt-note" aria-labelledby="perspective">
    <div><span>RESEARCH NOTE</span><h2 id="perspective">최학희의 관점</h2></div><p>$comment</p>
   </aside>
+  <aside class="slb-issue-consult" aria-label="강의와 컨설팅 문의"><div><h2>이 주제를 우리 기관에서 다룬다면?</h2><p>참석 대상이나 사업 과제를 알려 주시면 최학희 대표가 강의와 자문 방향을 제안합니다.</p></div><div><a href="contact.html?type=lecture&amp;research=$code">강의 문의 →</a><a href="contact.html?type=consulting&amp;research=$code">컨설팅 문의 →</a></div></aside>
   <section id="brief" class="dt-brief" aria-labelledby="brief-title">
    <div class="dt-subhead"><h2 id="brief-title">트렌드 리포트 10</h2><button type="button" class="dt-size" aria-pressed="false" hidden>글자 크게</button></div>
    <div class="dt-filter" role="group" aria-label="분야 선택" hidden>$filters</div>

@@ -1,0 +1,79 @@
+.pf{--ink:#102d43;--sea:#006663;--rule:#ccdade;--soft:#466174;color:var(--ink);max-width:1080px;width:calc(100% - 88px);margin:auto;word-break:keep-all;letter-spacing:-.025em}
+.pf a,.slb-proof a{color:var(--sea,#056561);text-underline-offset:4px}
+.pf a:hover,.slb-proof a:hover{text-decoration:underline}
+.pf .pf-portrait{background:#eaf3f4;display:flex;align-items:stretch;justify-content:space-between;isolation:isolate;margin:38px auto 0;position:relative;overflow:hidden;border-top:3px solid #136877}
+.pf-bio{padding:43px 4% 42px;width:66%;position:relative;z-index:1}
+.pf .pf-tag,.slb-proof .pf-tag{font-size:15px;font-weight:700;letter-spacing:.02em;color:#006767;margin:0 0 10px}
+.pf h1{font-size:clamp(42px,5vw,61px);line-height:1.14;color:var(--ink);font-weight:780;letter-spacing:-.045em;margin:0}
+.pf h1 small{display:block;font-size:clamp(18px,2vw,22px);margin-top:12px;line-height:1.45;letter-spacing:-.04em;color:#25495c;font-weight:630}
+.pf .pf-intro{line-height:1.78;margin:21px 0 22px;font-size:17px;color:#223e51}
+.pf-photo{width:38%;position:relative;z-index:0;background:linear-gradient(110deg,#eaf3f4 12%,#c4dfe4)}
+.pf-photo img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:106%;max-width:none;width:auto}
+.pf a.pf-button{background:var(--ink);color:white;display:inline-flex;gap:22px;align-items:center;font-size:16px;border-radius:6px;padding:11px 18px;font-weight:650;min-height:48px}
+.pf a.pf-button:hover{background:#006763;text-decoration:none}
+.pf .pf-links,.pf .pf-action{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;font-weight:650}
+.pf .pf-links{padding:13px 0;border-bottom:1px solid var(--rule);justify-content:space-evenly;gap:4px 20px}
+.pf .pf-links a{font-size:16px;line-height:36px;color:var(--ink)}
+.pf .pf-part{padding:39px 0 41px;border-bottom:1px solid var(--rule);scroll-margin-top:90px}
+.pf-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:20px}
+.pf .pf-heading h2,.slb-proof .pf-heading h2{font-size:clamp(24px,3vw,30px);letter-spacing:-.045em;color:#0b3046;line-height:1.35;margin:0}
+.pf-heading a{font-size:15px;font-weight:660}
+.pf .pf-cv{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pf .pf-cv article{border-top:2px solid #297978;padding-top:15px}
+.pf h3{font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-.035em;line-height:1.4;margin:0 0 6px}
+.pf .pf-cv p,.pf .pf-part>p{font-size:16px;margin:0 0 6px;line-height:1.78;color:#385264}
+.pf .pf-cv b{color:#0b665f;font-size:15px;font-weight:620;display:block;margin-bottom:9px}
+.pf .pf-part .pf-note{margin-top:16px;font-size:15px;color:#475d69}
+.pf .pf-library{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
+.pf-library figure{margin:0}
+.pf-library img{height:auto;width:auto;max-width:100%;max-height:100%;box-shadow:1px 4px 10px #19334121;object-fit:contain}
+.pf-library a:first-child{height:180px;display:flex;align-items:flex-end;justify-content:flex-start}
+.pf-library a:last-child{font-size:14px;font-weight:610}
+.pf-library figcaption{font-size:15px;color:#14364b;line-height:1.5;margin-top:13px;font-weight:660;min-height:46px}
+.pf-list{border-top:2px solid #24536a}
+.pf-list a.pf-row{display:grid;grid-template-columns:105px minmax(152px,1fr) minmax(200px,2.7fr) 98px;gap:16px;align-items:center;padding:17px 4px;line-height:1.55;font-size:16px;text-decoration:none;border-bottom:1px solid #dfe7e9;color:#12354c;word-break:keep-all}
+.pf-list .pf-row:hover{background:#f5fafb;text-decoration:none}
+.pf-row time{color:#48616e;font-size:14px;font-variant-numeric:tabular-nums;letter-spacing:0}
+.pf-row b{font-weight:670;color:#145967}
+.pf-row small{color:#006662;font-size:14px;text-align:right;font-weight:600}
+.pf .pf-end{margin:24px 0 50px;padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#f0f6f7;flex-wrap:wrap}
+.pf .pf-end h2{font-size:23px;letter-spacing:-.035em;line-height:1.4;margin:0}
+.slb-proof{margin:36px 0 42px;scroll-margin-top:90px;word-break:keep-all}
+.slb-proof .pf-list{display:block}
+@media(max-width:940px){.pf{width:calc(100% - 50px)}.pf .pf-library{grid-template-columns:repeat(3,1fr)}.pf .pf-cv{gap:16px}.pf-photo img{height:87%}.pf-list a.pf-row{grid-template-columns:94px 1fr 2fr auto;gap:10px}}
+@media(max-width:720px){
+ .pf{width:calc(100% - 36px)}
+ .pf .pf-portrait{margin-top:18px;display:block}
+ .pf .pf-bio{width:100%;padding:25px 20px 22px}
+ .pf .pf-tag{font-size:13px;margin:0 0 20px}
+ .pf h1{font-size:39px}
+ .pf h1 small{font-size:16px;width:65%;margin-top:9px;line-height:1.5}
+ .pf .pf-intro{margin:20px 0 18px;font-size:16px}
+ .pf-photo{position:absolute;top:0;right:0;width:32%;height:164px;background:none}
+ .pf-photo img{height:100%;mask-image:linear-gradient(#000 84%,transparent)}
+ .pf .pf-action{gap:11px 17px;font-size:14px}
+ .pf a.pf-button{font-size:15px;padding:10px 14px;gap:10px}
+ .pf .pf-links{gap:1px 14px;justify-content:space-between}
+ .pf .pf-links a{font-size:14px}
+ .pf .pf-part{padding:29px 0}
+ .pf .pf-cv{grid-template-columns:1fr}
+ .pf .pf-cv article{padding-top:12px}
+ .pf .pf-cv b{margin-bottom:4px}
+ .pf .pf-library{gap:16px 13px}
+ .pf-library a:first-child{height:clamp(106px,33vw,173px)}
+ .pf-library figcaption{font-size:14px;min-height:44px;margin-top:10px}
+ .pf-library a:last-child{font-size:13px}
+ .pf-list a.pf-row{grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:14px 0}
+ .pf-row b{grid-column:1;grid-row:1;font-size:15px}
+ .pf-row time{grid-column:2;grid-row:1;text-align:right}
+ .pf-row span{grid-column:1/-1;grid-row:2;line-height:1.5}
+ .pf-row small{grid-column:1/-1;grid-row:3;text-align:left}
+ .pf .pf-end{margin:18px 0 30px;padding:20px;gap:14px}
+ .pf .pf-end h2{font-size:21px}
+ .pf-heading{margin-bottom:15px}
+}
+@media(max-width:365px){.pf .pf-bio{padding:20px 13px}.pf-photo{height:145px;top:10px}.pf .pf-library{grid-template-columns:repeat(2,1fr)}.pf .pf-action{gap:12px}.pf .pf-tag{font-size:12px}}
+.institutional.page-profile main.pf{background:#fff}
+.pf .pf-photo{background:linear-gradient(110deg,#eaf3f4 20%,#c4dfe4)}
+.pf a.pf-button{text-decoration:none}
+@media(max-width:720px){.pf .pf-photo{background:none}}

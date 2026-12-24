@@ -253,6 +253,9 @@ def webpage(v, date, slug, issues, latest):
         d = dt.date.fromisoformat(row['date'])
         fixed = 'agetech-'+d.strftime('%Y%m%d')+'.html'
         return f"""<li><a href="{fixed}"><time datetime="{d.isoformat()}">{d.strftime('%Y.%m.%d')}</time> {esc(row['question'])}<span aria-hidden="true">↗</span></a></li>"""
+    base_url, article_path, pubdate, headline, image, sources = SITE,slug,date.isoformat(),title,SITE+"agetech/cover.jpg",articles
+    schema = {'@context':'https://schema.org','@type':'Article','@id':base_url+article_path+'#article','url':base_url+article_path,'headline':headline,'datePublished':pubdate,'author':{'@id': 'https://seniorlifebusiness.vercel.app/#choi-hockey', '@type': 'Person', 'name': '최학희', 'url': 'https://seniorlifebusiness.vercel.app/profile.html'},'publisher':{'@id': 'https://seniorlifebusiness.vercel.app/#organization', '@type': 'Organization', 'name': '시니어라이프비즈니스', 'url': 'https://seniorlifebusiness.vercel.app/'},'image':image,'inLanguage':'ko-KR','citation':[x['url'] for x in sources]}
+    article_json=json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')
     archive=''.join(map(entry,issues[:5]))
     question='<br>'.join(map(esc,v['question'].splitlines()))
     return f"""<!doctype html>
@@ -268,6 +271,7 @@ def webpage(v, date, slug, issues, latest):
 <meta property="og:description" content="{display} · 최학희가 고른 국내외 {len(articles)}가지 사례와 실무 제안, 우리 조직의 도입 점검표">
 <meta property="og:image" content="{SITE}agetech/cover.jpg"><meta property="og:url" content="{SITE}{name}">
 <meta property="article:published_time" content="{date.isoformat()}">
+<script type="application/ld+json">{article_json}</script>
 <link rel="canonical" href="{SITE}{name}">
 <link rel="stylesheet" href="agetech/style.css?v=1">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
@@ -337,6 +341,17 @@ def build(path):
     (ROOT/slug).write_text(fixed,'utf-8')
     (ROOT/'agetech.html').write_text(latest,'utf-8')
     index.write_text(json.dumps(issues,ensure_ascii=False,indent=2)+'\n','utf-8')
+    # Include sitemap.xml in the same public release when working from a sparse checkout.
+    sm = ROOT/'sitemap.xml'
+    if sm.is_file():
+        base = SITE
+        xml = sm.read_text(encoding='utf-8')
+        if '</urlset>' not in xml or base not in xml: raise ValueError('Fetch current sitemap.xml')
+        xml = re.sub(r' *<url><loc>'+re.escape(base)+r'agetech(?:-\d{8})?\.html</loc>[^\n]*\n','',xml)
+        dates = [dt.date.fromisoformat(row['date']) for row in issues]
+        links = [('agetech.html',max(dates))]+[('agetech-'+v.strftime('%Y%m%d')+'.html',v) for v in sorted(set(dates),reverse=True)]
+        rows_xml = ''.join(f'  <url><loc>{base}{file}</loc><lastmod>{v.isoformat()}</lastmod></url>\n' for file,v in links)
+        sm.write_text(xml.replace('</urlset>',rows_xml+'</urlset>'),encoding='utf-8')
     print('Generated',slug,len(pdf),'bytes,',len(issues),'issues')
 
 if __name__=='__main__':

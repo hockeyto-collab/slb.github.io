@@ -99,11 +99,15 @@ urlbase='https://seniorlifebusiness.vercel.app/'
 dated='welldying-'+key+'.html'
 def render(latest):
     current='welldying.html' if latest else dated
+    base_url, article_path, pubdate, headline, image, sources = urlbase,dated,d,data["question"],urlbase+folder+"/summary.png",items
+    schema = {'@context':'https://schema.org','@type':'Article','@id':base_url+article_path+'#article','url':base_url+article_path,'headline':headline,'datePublished':pubdate,'author':{'@id': 'https://seniorlifebusiness.vercel.app/#choi-hockey', '@type': 'Person', 'name': '최학희', 'url': 'https://seniorlifebusiness.vercel.app/profile.html'},'publisher':{'@id': 'https://seniorlifebusiness.vercel.app/#organization', '@type': 'Organization', 'name': '시니어라이프비즈니스', 'url': 'https://seniorlifebusiness.vercel.app/'},'image':image,'inLanguage':'ko-KR','citation':[x['url'] for x in sources]}
+    article_json=json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')
     bottom = archive_section() + ('' if latest else refresh_archive)
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{question} | 최학희의 웰다잉 한 장 리서치</title>
 <meta name="description" content="{lead}"><meta name="author" content="최학희">
+<script type="application/ld+json">{article_json}</script>
 <link rel="canonical" href="{urlbase}{current}"><meta property="og:type" content="article"><meta property="og:title" content="{question}">
 <meta property="og:description" content="{lead}"><meta property="og:url" content="{urlbase}{current}"><meta property="og:image" content="{urlbase}{folder}/summary.png">
 <link rel="stylesheet" href="welldying.css?v=20261222-archive">
@@ -135,3 +139,15 @@ save('welldying.html',render(True))
 save(archive,json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
 print(d,issue_no(d),len(rows),'issue(s),',len(items),'sources')
 
+
+# Include sitemap.xml in the same public release when working from a sparse checkout.
+sm = Path('sitemap.xml')
+if sm.is_file():
+    base = urlbase
+    xml = sm.read_text(encoding='utf-8')
+    if '</urlset>' not in xml or base not in xml: raise ValueError('Fetch current sitemap.xml')
+    xml = re.sub(r' *<url><loc>'+re.escape(base)+r'welldying(?:-\d{8})?\.html</loc>[^\n]*\n','',xml)
+    dates = [date.fromisoformat(row['date']) for row in rows]
+    links = [('welldying.html',max(dates))]+[('welldying-'+v.strftime('%Y%m%d')+'.html',v) for v in sorted(set(dates),reverse=True)]
+    rows_xml = ''.join(f'  <url><loc>{base}{file}</loc><lastmod>{v.isoformat()}</lastmod></url>\n' for file,v in links)
+    sm.write_text(xml.replace('</urlset>',rows_xml+'</urlset>'),encoding='utf-8')

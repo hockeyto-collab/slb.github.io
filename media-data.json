@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-24",
   "period": {
     "from": "2023-12-27",
-    "to": "2026-12-14"
+    "to": "2026-12-24"
   },
   "items": [
+    {
+      "date": "2026-12-24",
+      "dateType": "방송일",
+      "publisher": "MBN 보부상",
+      "title": "이젠 나를 위해 지갑 연다! 달라진 요즘 시니어의 연말",
+      "url": "https://youtu.be/d14tKalSmDc",
+      "kind": "방송·영상",
+      "detail": "생방송 출연",
+      "topic": "시니어 소비와 연말 생활",
+      "id": "media-mbn-20261224"
+    },
     {
       "date": "2026-12-14",
       "dateType": "발행일",

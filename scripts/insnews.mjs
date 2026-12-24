@@ -70,7 +70,7 @@ archive = archive
   .replace(/(<p [^>]*id="press-result"[^>]*>)[^<]+/, (_, tag) => tag + '총 ' + total + '건')
   .replace(/(<select id="press-year">).*?<\/select>/, (_, tag) => tag + '<option value="all">전체 연도</option>' +
     years.map(y => `<option value="${y}">${y}년</option>`).join('') + '</select>');
-const sitemap = read('sitemap.xml').replace(/(\/slb\.github\.io\/(?:media\.html)?<\/loc><lastmod>)([\d-]+)/g,
+const sitemap = read('sitemap.xml').replace(/(\/\/seniorlifebusiness\.vercel\.app\/(?:media\.html)?<\/loc><lastmod>)([\d-]+)/g,
   (_, tag, old) => tag + [old, data.updatedAt].sort().at(-1));
 writeFileSync('media-data.json', JSON.stringify(data, null, 2) + '\n');
 writeFileSync('index.html', home);

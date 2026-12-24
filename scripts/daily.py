@@ -9,7 +9,7 @@ import json, re, sys
 from string import Template
 
 home = 'https://seniorlifebusiness.vercel.app/'
-base = 'https://hockeyto-collab.github.io/slb.github.io/'
+base = home
 categories = {"global":"글로벌 트렌드","business":"비즈니스 트렌드","life":"라이프스타일"}
 icons = {
  'arrow':'M4 12h16m-6-6 6 6-6 6', 'next':'M9 6l6 6-6 6', 'cross':'M6 6l12 12M18 6L6 18',
@@ -85,6 +85,7 @@ books=''.join(f'<a href="{href}"><span><img loading="lazy" alt="" src="assets/{i
 def render(is_latest):
     target='daily.html' if is_latest else slug
     schema={'@context':'https://schema.org','@type':'Article','headline':d['question'],'datePublished':iso,'url':home+slug,'inLanguage':'ko','image':home+str(folder)+'/share.jpg','author':{'@type':'Person','name':'최학희','url':home},'isPartOf':{'@type':'Periodical','name':'Daily Trend Research','url':home+'daily.html'},'citation':[i['url'] for i in items]}
+    schema.update({'@id':home+slug+'#article','author':{'@id': 'https://seniorlifebusiness.vercel.app/#choi-hockey', '@type': 'Person', 'name': '최학희', 'url': 'https://seniorlifebusiness.vercel.app/profile.html'},'publisher':{'@id': 'https://seniorlifebusiness.vercel.app/#organization', '@type': 'Organization', 'name': '시니어라이프비즈니스', 'url': 'https://seniorlifebusiness.vercel.app/'}})
     html=Template(Path('scripts/daily.template.html').read_text()).substitute(
         header=header,footer=footer,stamp=stamp,date=iso,no=no,question=q,description=desc,
         comment=esc(d['comment']),folder=folder,code=code,slug=slug,root=home,target=target,
