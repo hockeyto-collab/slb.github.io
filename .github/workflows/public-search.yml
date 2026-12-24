@@ -1,0 +1,28 @@
+name: Public search checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - '.github/workflows/public-search.yml'
+  schedule:
+    - cron: '15 1 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+          persist-credentials: false
+      - name: Check public URLs and notify Naver IndexNow on changes
+        env:
+          EVENT_TYPE: ${{ github.event_name }}
+          PREVIOUS: ${{ github.event.before }}
+        run: python3 scripts/public_search.py
