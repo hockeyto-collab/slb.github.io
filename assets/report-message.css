@@ -1,0 +1,50 @@
+/* Public report controls only, using each reader's existing colour palette. */
+.report-actions {flex-wrap:wrap}
+.report-actions > * {white-space:nowrap}
+.report-actions #sms-open {
+  color:var(--teal,var(--green));border-color:currentColor;background:white;
+}
+.report-actions #sms-open:hover {background:var(--soft,#eff7f4)}
+@media screen and (max-width:600px), screen and (min-width:781px) and (max-width:1120px) {
+  .tools.report-actions,.actions.report-actions {
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px
+  }
+  .report-actions #download,.report-actions #pdf:first-child {grid-column:1/-1}
+  .report-actions > * {width:100%;min-height:46px;padding:9px 4px;font-size:15px;white-space:normal}
+}
+@media screen and (max-width:360px) {
+  .report-actions svg {display:none}
+}
+#pdf-message {
+  --tone:var(--teal,var(--green));
+  color:var(--ink);padding:clamp(17px,5vw,26px);width:min(456px,92vw);
+  border:0;background:white;border-radius:16px;box-shadow:0 12px 48px #08253d33;
+  max-height:90vh;max-height:90dvh;margin:auto;position:fixed;inset:0;
+  font-size:16px;line-height:1.5;overscroll-behavior:contain
+}
+#pdf-message:not([open]) {display:none}
+#pdf-message::backdrop {background:rgba(6,26,43,.55)}
+#pdf-message .sms-head {display:flex;align-items:center;justify-content:space-between;margin:-6px -6px 14px 0}
+#sms-title {font-size:22px;letter-spacing:-.04em}
+#pdf-message #sms-close {display:grid;place-items:center;border:none;width:44px;height:44px;border-radius:50%}
+#pdf-message label,#pdf-message strong {font-weight:700}
+#sms-text {
+  display:block;background:var(--soft,#f2f7f5);color:var(--ink);resize:vertical;
+  width:100%;max-height:16em;font:inherit;line-height:1.5;padding:12px;letter-spacing:-.025em;
+  border:1px solid var(--line);border-radius:8px;margin-top:8px;overflow-wrap:anywhere;word-break:keep-all
+}
+#pdf-message .sms-options {display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+#pdf-message .sms-options > * {
+  flex:1 1 110px;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);color:var(--tone);border-radius:8px;font-weight:700;
+  min-height:48px;padding:8px 3px;text-align:center;line-height:1.35
+}
+#pdf-message .sms-options > :is(#sms-link,#sms-link[hidden]+#sms-copy) {
+  background:var(--tone);color:white;border-color:var(--tone)
+}
+#pdf-message .sms-options > :hover {text-decoration:underline;text-underline-offset:4px}
+#pdf-message .sms-options > :disabled {color:var(--muted);cursor:progress}
+#pdf-message .sms-hint {color:var(--muted);font-size:14px;line-height:1.55;margin-top:10px}
+#sms-feedback:not(:empty) {color:var(--tone);font-size:15px;font-weight:600;margin-top:10px}
+#pdf-message .sms-attachment {margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+@media print {#pdf-message,#pdf-message::backdrop {display:none!important}}
