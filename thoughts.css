@@ -182,3 +182,30 @@
  .dt[data-edition] .dt-top nav a{font-size:13px}
  #th-list .th-thumb{width:55px}
 }
+
+
+/* Standalone originals use a wide reading column and retain downloadable illustrations. */
+#thoughts.th-original .th-original-channel{display:block;margin-left:auto;padding:0;border:0;font-size:14px;color:var(--pine);font-weight:650;white-space:nowrap}
+#thoughts.th-original .th-visuals{align-self:start;align-items:start}
+#thoughts.th-original .th-original-figure{min-width:0;margin:0}
+#thoughts.th-original .th-wide-art{grid-column:1/-1;max-width:800px;margin:15px auto 22px;width:100%}
+#thoughts.th-original .th-wide-art .th-art img{aspect-ratio:auto;max-height:none;object-fit:contain}
+#thoughts.th-original .th-direct-download{display:inline-block;margin-top:5px;color:var(--pine);font-weight:650;font-size:14px;text-underline-offset:4px}
+#thoughts.th-original .th-original-subsection{margin:26px 0 0}
+#thoughts.th-original .th-original-subsection h2,#thoughts.th-original .th-original-subsection h4,#thoughts.th-original .th-original-sources h3{margin:0 0 12px;color:#123730;font-weight:750;line-height:1.5;font-size:clamp(21px,2.1vw,29px);letter-spacing:-.04em;word-break:keep-all}
+#thoughts.th-original .th-original-sources{border-top:1px solid #c3d4c8;margin-top:32px;padding-top:20px}
+#thoughts.th-original .th-original-sources li{list-style:disc;margin:6px 0 6px 22px;line-height:1.6}
+#thoughts.th-original .th-original-sources li a{text-decoration:underline;text-underline-offset:3px;color:var(--pine);font-size:15px}
+.th-page #thoughts.th-original .th-body{max-width:940px;margin-inline:auto;display:block}
+.th-page #thoughts.th-original .th-essay,.th-page #thoughts.th-original .th-longform,.th-page #thoughts.th-original .th-actions{max-width:790px;margin:0 auto}
+.th-page #thoughts.th-original .th-visuals{grid-column:auto;grid-row:auto;display:block;margin:24px auto 24px;max-width:600px}
+.th-page #thoughts.th-original .th-visuals img{max-height:none}
+.th-page #thoughts.th-original .th-longform .th-text p,.th-page #thoughts.th-original .th-longform p{white-space:normal;font-size:clamp(16px,1.4vw,18px);line-height:1.95}
+.th-page #thoughts.th-original .th-actions{margin-top:22px}
+.th-page #thoughts.th-original .th-wide-art{max-width:740px}
+.th-page #thoughts.th-original .th-cover-art img{aspect-ratio:auto}
+@media(max-width:760px){
+ #thoughts.th-original .th-original-channel{font-size:12px;white-space:normal;text-align:right}
+ #thoughts.th-original .th-wide-art{margin:10px auto 16px}
+ #thoughts.th-original .th-original-subsection{margin-top:25px}
+}

@@ -1,4 +1,4 @@
-/* Enhance the server-rendered essay. Text, artwork and the Brunch link work without JavaScript. */
+/* Enhance the server-rendered essay. Text, artwork links and original source work without JavaScript. */
 (() => {
   'use strict';
   const $ = selector => document.querySelector(selector);
@@ -107,28 +107,31 @@
   function compact(value) {
     return value.normalize('NFC').toLowerCase().replace(/(\d)[년월일]/g, '$1').replace(/[\s./-]+/g, '');
   }
-  // Brunch post numbers and in-house research slugs share the reading list only.
-  function bindArchive([essays, research]) {
+  // Brunch posts, in-house research and standalone originals share a reading list.
+  function bindArchive([essays, research, originals]) {
     const seen = new Set([feature.dataset.id]), others = [];
     const dated = $('.dt-top .dt-latest') && $('main[data-edition]');
-    for (const item of [...research, ...essays]) {
+    for (const item of [...research, ...originals, ...essays]) {
       if (!item || seen.has(String(item.id)) || (dated && item.date > dated.dataset.edition) ||
           !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || typeof item.title !== 'string' ||
           typeof item.summaryTitle !== 'string') continue;
-      const report = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
-      if (report ? report[2] !== item.date.replace(/-/g, '') : !/^[1-9]\d*$/.test(String(item.id))) continue;
+      const slug = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
+      if (slug ? slug[2] !== item.date.replace(/-/g, '') : !/^[1-9]\d*$/.test(String(item.id))) continue;
+      const original = item.source === 'original';
+      if (original && !slug) continue;
+      const report = Boolean(slug && !original);
       seen.add(String(item.id));
       const tags = Array.isArray(item.tags) ? item.tags : [];
-      const thumbnail = report ? report[2] + '-' + report[1] + '/share.jpg' : item.id + '/cover.webp';
-      const kind = report ? '한 장 리서치' : '';
-      others.push({...item, thumbnail, kind, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
+      const thumbnail = report ? slug[2] + '-' + slug[1] + '/share.jpg' : item.id + '/cover.webp';
+      const kind = report ? '한 장 리서치' : original ? '원저작' : '';
+      others.push({...item, thumbnail, kind, report, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
     }
     others.sort((a,b) => b.date.localeCompare(a.date));
     if (!others.length) return;
     const input = $('#th-query'), list = $('#th-list'), more = $('#th-more'), count = $('#th-count');
     const batch = 5;
     let limit = batch;
-    const firstReport = others.findIndex(item => item.kind);
+    const firstReport = others.findIndex(item => item.report);
     if (location.hash === '#thought-research') limit = Math.max(limit, firstReport + 1);
     function draw() {
       // Treat a spaced date as one search term so "20" cannot match the year 2026.
@@ -153,7 +156,7 @@
           const kind = document.createElement('small');
           kind.textContent = item.kind;
           info.append(kind);
-          a.className = 'th-research';
+          if (item.report) a.className = 'th-research';
           if (item === others[firstReport]) a.id = 'thought-research';
         }
         info.append(title, summary);
@@ -188,5 +191,5 @@
       return []; // Keep the other collection usable if one request fails.
     }
   }
-  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json')]).then(bindArchive);
+  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json'), readIndex('thoughts/originals.json')]).then(bindArchive);
 })();

@@ -1,6 +1,7 @@
-"""Publish an editor-verified Brunch essay and its two illustrations.
-From project root run: python3 scripts/thoughts.py BRUNCH_ID [BRUNCH_ID ...]
-Only the selected posts need their WebP assets in a sparse checkout.
+"""Publish editor-verified Brunch essays or in-house originals and their illustrations.
+From project root: python3 scripts/thoughts.py BRUNCH_ID [BRUNCH_ID ...] or ORIGINAL_SLUG.
+Keep the Brunch archive numeric; standalone originals live in thoughts/originals.json.
+Only selected posts need their WebP assets in a sparse checkout.
 """
 
 import json
@@ -9,6 +10,7 @@ import sys
 from datetime import date
 from html import escape as h
 from pathlib import Path
+from urllib.parse import urlsplit
 from PIL import Image, ImageChops
 
 HOME = "https://seniorlifebusiness.vercel.app/"
@@ -33,9 +35,10 @@ def replace_block(src, body):
     return output
 
 
-def verify_media(num):
+def verify_media(a):
+    num = a["id"]
     imgs = []
-    for key in ["cover", "summary"]:
+    for key in ["cover", "summary"] + (["concept"] if a.get("conceptAlt") else []):
         name = f"thoughts/{num}/{key}.webp"
         with Image.open(name) as im:
             if im.format != "WEBP":
@@ -44,8 +47,8 @@ def verify_media(num):
                 )
             im.load()
             imgs.append(im.convert("RGB").resize((48, 48)))
-    if not ImageChops.difference(*imgs).getbbox():
-        raise ValueError("The illustration and the summary must be distinct")
+    if any(not ImageChops.difference(left, right).getbbox() for i,left in enumerate(imgs) for right in imgs[i+1:]):
+        raise ValueError("The illustrations must be distinct")
 
 
 def icon(kind):
@@ -76,11 +79,16 @@ def teaser(a):
 </span></a>"""
 
 
+def paragraph_html(paragraphs):
+    return "\n".join("<p>" + h(x) + "</p>" for x in paragraphs)
+
+
 def panel(a, alone=False):
     num = a["id"]
     title = h(a["title"])
     url = HOME + f"thought-{num}.html"
-    text = "\n".join("<p>" + h(x) + "</p>" for x in a["paragraphs"])
+    original = a.get("source") == "original"
+    text = paragraph_html(a["paragraphs"])
     signature = h(a.get("signature") or "최학희")
     essay = f'<div class="th-text">{text}</div>\n   <p class="th-by">{signature}</p>'
     if not alone and len(a["paragraphs"]) > 1:
@@ -103,12 +111,51 @@ def panel(a, alone=False):
 <img src="{src}" alt="{alt}" loading="{loading}" decoding="async">
 <span>{label}<span>크게 보기 {icon('zoom')}</span></span></a>"""
 
-    return f"""<section id="thoughts" aria-labelledby="th-heading" data-id="{num}">
+    section_class = ' class="th-original"' if original else ''
+    channel = ('<span class="th-original-channel">시니어라이프비즈니스 원저작</span>' if original else
+               f'<a class="th-channel" href="{BRUNCH}" target="_blank" rel="noopener noreferrer">브런치 {icon("out")}</a>')
+    original_link = ('' if original else
+                     f'<a class="th-read" href="{BRUNCH}{num}" target="_blank" rel="noopener noreferrer">브런치 원문 {icon("out")}</a>')
+    def original_art(role, label, extra=""):
+        src = f"thoughts/{num}/{role}.webp"
+        alt = h(a[role + "Alt"])
+        download = f"thoughts/{num}/{role}.png"
+        return (f'<figure class="th-original-figure {extra}">{art(role,label)}'
+                f'<a class="th-direct-download" href="{download}" download="최학희의_단상_{num}_{role}.png">{label} PNG 저장</a></figure>')
+    longform = ""
+    visual_block = art('cover','썸네일') + "\n" + art('summary','한 장 요약')
+    if original:
+        parts = []
+        for i, section in enumerate(a.get("sections", [])):
+            heading_level = "h2" if alone else "h4"
+            parts.append(f'<section class="th-original-subsection"><{heading_level}>{h(section["heading"])}</{heading_level}>' +
+                         paragraph_html(section["paragraphs"]) + '</section>')
+            if alone and i == 1 and a.get("conceptAlt"):
+                parts.append(original_art('concept', '나다움세권 개념도', 'th-wide-art'))
+        if alone:
+            parts.append(original_art('summary', '네 컷 한 장 요약', 'th-wide-art'))
+        if a.get("sources"):
+            parts.append('<section class="th-original-sources"><h3>참고 자료</h3><ul>' +
+                         ''.join('<li><a href="' + h(source["url"]) + '" target="_blank" rel="noopener noreferrer">' +
+                                 h(source["label"]) + '</a></li>' for source in a["sources"]) + '</ul></section>')
+        rest = "\n".join(parts)
+        if alone:
+            essay = f'<div class="th-text">{text}</div>'
+            visual_block = original_art('cover', '썸네일', 'th-cover-art')
+            longform = f'<div class="th-longform th-text">{rest}<p class="th-by">{signature}</p></div>'
+        else:
+            essay = (f'<div class="th-text th-preview">{text}</div>'
+                     f'<details class="th-full"><summary>단상 전문 펼쳐보기</summary>'
+                     f'<div class="th-text">{rest}</div><p class="th-by">{signature}</p></details>')
+            visual_block = original_art('cover', '썸네일') + original_art('summary', '네 컷 한 장 요약')
+            if a.get("conceptAlt"):
+                visual_block += original_art('concept', '나다움세권 개념도', 'th-wide-art')
+    return f"""<section id="thoughts"{section_class} aria-labelledby="th-heading" data-id="{num}">
 <div class="wrap">
  <div class="th-heading">
  <{section_tag} id="th-heading">{icon("pen")}최학희의 단상</{section_tag}>
  <span>초고령사회 전환 전략</span>
- <a class="th-channel" href="https://brunch.co.kr/@hockeyto" target="_blank" rel="noopener noreferrer">브런치 {icon('out')}</a>
+ {channel}
  </div>
  <article class="th-body">
   <div class="th-essay">
@@ -117,12 +164,12 @@ def panel(a, alone=False):
    {essay}
   </div>
   <div class="th-visuals">
-   {art('cover','썸네일')}
-   {art('summary','한 장 요약')}
+   {visual_block}
   </div>
+  {longform}
   <div class="th-actions">
    {full_link}
-   <a class="th-read" href="{BRUNCH}{num}" target="_blank" rel="noopener noreferrer">브런치 원문 {icon('out')}</a>
+   {original_link}
    <button type="button" data-th-share data-url="{url}" data-title="{title}" hidden>{icon('share')} 이 글 공유</button>
   </div>
  </article>
@@ -171,8 +218,16 @@ def permalink(a, index):
         "author": {"@type": "Person", "name": "최학희", "url": HOME},
         "image": [cover, cover.replace("cover.webp", "summary.webp")],
         "url": url,
-        "isBasedOn": BRUNCH + str(num),
     }
+    if a.get("source") == "original":
+        schema["copyrightHolder"] = {"@type": "Person", "name": "최학희"}
+        schema["copyrightYear"] = int(a["date"][:4])
+        if a.get("conceptAlt"):
+            schema["image"].append(cover.replace("cover.webp", "concept.webp"))
+        if a.get("sources"):
+            schema["citation"] = [source["url"] for source in a["sources"]]
+    else:
+        schema["isBasedOn"] = BRUNCH + str(num)
     schema.update({'@id':url+'#article','author':{'@id': 'https://seniorlifebusiness.vercel.app/#choi-hockey', '@type': 'Person', 'name': '최학희', 'url': 'https://seniorlifebusiness.vercel.app/profile.html'},'publisher':{'@id': 'https://seniorlifebusiness.vercel.app/#organization', '@type': 'Organization', 'name': '시니어라이프비즈니스', 'url': 'https://seniorlifebusiness.vercel.app/'}})
     ld = json.dumps(schema, ensure_ascii=False).replace("<", r"\u003c")
     return f"""<!doctype html>
@@ -192,13 +247,13 @@ def permalink(a, index):
 <link rel="stylesheet" href="institutional.css?v=20261212-1">
 <link rel="stylesheet" href="daily-entry.css?v=20261218">
 <link rel="stylesheet" href="daily.css?v=20261218">
-<link rel="stylesheet" href="thoughts.css?v=1">
+<link rel="stylesheet" href="thoughts.css?v=20261226-original">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261218-thoughts"></script>
-<script defer src="thoughts.js?v=1"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
+<script defer src="thoughts.js?v=20261226-original"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
 <!-- SLB mobile navigation -->
 <link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
-<script defer src="mobile-app.js?v=20261222-dashboard"></script>
+<script defer src="mobile-app.js?v=20261225-project-art"></script>
 </head>
 <body class="institutional page-daily th-page"><a class="skip-link" href="#main-content">본문 바로가기</a>
 {header}
@@ -210,6 +265,44 @@ def permalink(a, index):
 {footer}
 </body></html>
 """
+
+
+def valid_body(a):
+    return (a.get("paragraphs") and a.get("tags") and all(
+        type(v) == str and v.strip() for v in a["paragraphs"] + a["tags"]))
+
+
+def read_originals():
+    path = Path("thoughts/originals.json")
+    if not path.exists():
+        return []
+    originals = json.loads(read(path))
+    for a in originals:
+        key = a.get("id")
+        if not isinstance(key, str) or not re.fullmatch(r"[a-z][a-z0-9-]*-\d{8}", key):
+            raise ValueError("Check original ID " + str(key))
+        if a.get("source") != "original" or key.rsplit("-",1)[1] != a["date"].replace("-",""):
+            raise ValueError("Check original source and date")
+        if date.fromisoformat(a["date"]) < date(2026, 12, 17) or not all(
+            a.get(k, "").strip() for k in FIELDS + ("signature",)
+        ) or not valid_body(a):
+            raise ValueError("Missing original attribution, title, illustrations or body")
+        if not a.get("sections") or not all(
+            isinstance(x.get("heading"), str) and x["heading"].strip() and
+            x.get("paragraphs") and all(isinstance(p, str) and p.strip() for p in x["paragraphs"])
+            for x in a["sections"]
+        ):
+            raise ValueError("Check original sections")
+        for source in a.get("sources", []):
+            url = urlsplit(source.get("url",""))
+            if (url.scheme not in ("http","https") or not url.hostname or url.username or url.password
+                or not source.get("label","").strip()):
+                raise ValueError("Check original source reference")
+    return originals
+
+
+def version_assets(src):
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261226-original", src)
 
 
 def build(ids):
@@ -224,47 +317,56 @@ def build(ids):
             a.get(k, "").strip() for k in FIELDS
         ):
             raise ValueError("Missing attribution, title or image information")
-        if (
-            not a.get("paragraphs")
-            or not a["tags"]
-            or not all(
-                type(v) == str and v.strip() for v in a["paragraphs"] + a["tags"]
-            )
-        ):
+        if not valid_body(a):
             raise ValueError("Check body and tags")
         lookup[key] = a
     articles.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
-    latest = articles[0]
-    index = replace_block(read("index.html"), teaser(latest))
+    originals = read_originals()
+    for a in originals:
+        if a["id"] in lookup:
+            raise ValueError("Duplicate original " + a["id"])
+        lookup[a["id"]] = a
+    latest = max(articles + originals, key=lambda x: (
+        x["date"], x.get("source") == "original", str(x["id"])))
+    index = version_assets(replace_block(read("index.html"), teaser(latest)))
     output = {
         archive: json.dumps(articles, ensure_ascii=False, indent=2) + "\n",
         "index.html": index,
     }
     block = panel(latest)
-    output["daily.html"] = replace_block(read("daily.html"), block)
+    output["daily.html"] = version_assets(replace_block(read("daily.html"), block))
     # Keep a static copy in the daily template. Its morning build needs no new dependencies.
     template = "scripts/daily.template.html"
-    output[template] = replace_block(read(template), block.replace("$", "$$"))
+    output[template] = version_assets(replace_block(read(template), block.replace("$", "$$")))
     for key in ids:
-        verify_media(key)
+        verify_media(lookup[key])
         output[f"thought-{key}.html"] = permalink(lookup[key], index)
+        # A standalone original belongs on its own day's dated issue as well as the rolling hub.
+        if lookup[key].get("source") == "original":
+            issue = Path("daily-" + lookup[key]["date"].replace("-","") + ".html")
+            if issue.exists():
+                same_day = [a for a in articles + originals if a["date"] <= lookup[key]["date"]]
+                dated_latest = max(same_day, key=lambda x: (x["date"], x.get("source") == "original", str(x["id"])))
+                output[str(issue)] = version_assets(replace_block(read(issue), panel(dated_latest)))
     sitemap = read("sitemap.xml")
+    ids_to_list = articles + originals
+    ids_to_replace = "|".join(re.escape(str(a["id"])) for a in ids_to_list)
     sitemap = re.sub(
-        r" *<url><loc>" + re.escape(ORIGIN) + r"thought-\d+\.html</loc>[^\n]+\n",
+        r" *<url><loc>" + re.escape(ORIGIN) + r"thought-(?:" + ids_to_replace + r")\.html</loc>[^\n]+\n",
         "",
         sitemap,
     )
     urls = "".join(
         f'  <url><loc>{ORIGIN}thought-{a["id"]}.html</loc><lastmod>{a["date"]}</lastmod></url>\n'
-        for a in articles
+        for a in sorted(ids_to_list, key=lambda x: x["date"], reverse=True)
     )
     output["sitemap.xml"] = sitemap.replace("</urlset>", urls + "</urlset>")
     for name, content in output.items():
         Path(name).write_text(content, encoding="utf-8")
-    print("Thoughts:", len(articles), "latest:", latest["title"], "built:", ids)
+    print("Thoughts:", len(ids_to_list), "latest:", latest["title"], "built:", ids)
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        raise SystemExit("Provide the Brunch post ID")
-    build([int(arg) for arg in sys.argv[1:]])
+        raise SystemExit("Provide a Brunch post ID or an original slug")
+    build([int(arg) if arg.isdigit() else arg for arg in sys.argv[1:]])
