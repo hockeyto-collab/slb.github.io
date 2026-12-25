@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-26",
+  "question": "호스피스 입원을 기다리는 동안, 간병하는 가족은 언제 쉴 수 있을까?",
+  "lead": "이번 주말에 대신 맡을 일과 시간을 정해 “토요일 저녁은 제가 준비할게요”처럼 먼저 제안하자.",
+  "items": [
+    {
+      "title": "부모 돌봄의 중심은 가족일까, 외부 인력일까?",
+      "source": "일본 · 후생노동성 12.22",
+      "url": "https://www.mhlw.go.jp/content/12605000/R06hou.pdf#page=21",
+      "note": "2024년 7월 조사에서 40대 여성 383명 중 35.2%는 방문요양 인력 등이 주로 돌보고 가족도 참여하길 바랐다. 가족이 주로 돌보고 외부 도움을 받길 원한 비율은 26.4%다."
+    },
+    {
+      "title": "가족을 돌보는 청년에게 세탁기·욕실 청소 지원",
+      "source": "한국 · 아시아경제 12.24",
+      "url": "https://view.asiae.co.kr/article/2026122409462127411"
+    },
+    {
+      "title": "지역에서 사전돌봄계획을 어떻게 가르칠까?",
+      "source": "일본 · 가가와현 12.21 갱신",
+      "url": "https://www.pref.kagawa.lg.jp/kenko/iryo-hoken/1003167/1003186/1022883/1026132.html"
+    },
+    {
+      "title": "가평추모공원 봉안담 2,844기 추가 설치 계획",
+      "source": "한국 · 경기인저널 12.24",
+      "url": "https://www.gijn.kr/news/articleView.html?idxno=430143"
+    },
+    {
+      "title": "호스피스 병상 20개, 입원 대기는 40~80명",
+      "source": "한국 · BBS 12.25",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126912",
+      "note": "BBS가 취재한 동국대일산병원에는 호스피스 병상이 20개 있다. 이 병원에서 입원을 기다리는 환자는 40명에서 많게는 80명에 이른다고 보도했다."
+    },
+    {
+      "title": "유언장 작성 수수료 대신 호스피스에 기부",
+      "source": "영국 · 디스이즈더코스트 12.24",
+      "url": "https://www.thisisthecoast.co.uk/news/local-news/thousands-raised-for-hospice-care-during-make-a-will-week/"
+    },
+    {
+      "title": "돌봄 제공 기관에서 비용 지원 기관으로?",
+      "source": "미국 · 호스피스뉴스 12.23",
+      "url": "https://hospicenews.com/2026/12/23/chapters-health-system-considering-repurposing-hospice-east-bay-assets/"
+    },
+    {
+      "title": "간병하는 가족을 위한 장보기와 한 끼 식사",
+      "source": "미국 · 굿사마리탄 호스피스 12.23",
+      "url": "https://goodsam.care/insights/holiday-caregiving-support-for-family-caregivers",
+      "note": "굿사마리탄 호스피스는 가족에게 식사 준비나 장보기처럼 구체적인 일을 부탁하라고 권했다. 안전하게 돌볼 수 있다면 보호자가 쉬는 동안 환자 곁에 머물러 달라고 해도 좋다."
+    },
+    {
+      "title": "간병하느라 뜸해진 친구와 문자 한 통으로 다시 연결",
+      "source": "미국 · 베이알람메디컬 12.24",
+      "url": "https://www.bayalarmmedical.com/caregiver-support/ep-38-abandoned-by-everyone-else-why-friends-and-family-disappear/"
+    },
+    {
+      "title": "치매가 있는 가족의 평소 식사 시간에 맞춘 모임",
+      "source": "미국 · USAging 12.23",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427059/0/en/dementia-friendly-america-offers-advice-to-families-for-planning-dementia-friendly-holiday-gatherings.html"
+    }
+  ]
+}
