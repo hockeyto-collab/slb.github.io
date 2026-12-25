@@ -1,0 +1,38 @@
+
+/* EconomyChosun: editorial book recognition; scoped to these three placements. */
+.institutional .book-recognition-card {
+  display:grid;grid-template-columns:92px minmax(0,1fr);gap:20px;align-items:center;
+  padding:18px 20px;margin:0 0 14px;background:#f7f9fb;
+  border:1px solid #ccdae7;border-left:4px solid #193b64;border-radius:6px;
+  color:#162c47;box-sizing:border-box;scroll-margin-top:110px;word-break:keep-all
+}
+.institutional .book-recognition-cover {display:block;min-width:0;}
+.institutional .book-recognition-cover img{display:block;width:100%;height:auto;border-radius:1px;box-shadow:0 2px 7px #0e274b26}
+.institutional .book-recognition-meta{font-weight:700;font-size:13px;line-height:1.45;letter-spacing:-.01em;color:#234e78;margin:0 0 5px}
+.institutional .book-recognition-meta span{font-size:12px;color:#52657a;font-weight:500;margin-left:7px}
+.institutional .book-recognition-copy h3{margin:0;font-size:clamp(19px,2.2vw,27px);line-height:1.37;font-weight:800;color:#17314f;letter-spacing:-.04em}
+.institutional .book-recognition-copy h3 span{font-size:.8em;color:#315a7b;font-weight:650}
+.institutional .book-recognition-copy .book-recognition-note{margin:6px 0 9px;font-size:14px;color:#445772;line-height:1.5}
+.institutional .book-recognition-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.institutional .book-recognition-actions a{font-size:14px;font-weight:700;text-decoration:none;color:#234e78;display:inline-flex;gap:5px;align-items:center;line-height:1.4;padding:7px 0}
+.institutional .book-recognition-actions .book-recognition-primary{background:#1d3b61;padding:8px 16px;color:#fff;border-radius:4px}
+.institutional .book-recognition-actions a:hover{text-decoration:underline;text-underline-offset:3px}
+.institutional .book-recognition-card a:focus-visible,.institutional .book-recognition-note-box a:focus-visible{outline:3px solid #2b6aaf;outline-offset:4px}
+.institutional .press-row[id="media-economychosun-20261221"]{scroll-margin-top:100px}
+.institutional .press-thumb.press-book-recognition{background:#f2f5f8}
+.institutional .press-thumb.press-book-recognition img{object-fit:contain;object-position:center}
+.institutional .press-book-link{margin-top:5px;font-weight:700}
+.institutional .book-recognition-note-box{margin:15px 0 18px;padding:14px 16px;background:#f5f8fb;border-left:3px solid #234e78;border-radius:3px;color:#17314f;word-break:keep-all;scroll-margin-top:100px}
+.institutional .book-recognition-note-box .book-recognition-meta{font-size:13px;line-height:1.45;margin:0 0 4px}
+.institutional .book-recognition-note-box strong{display:block;font-size:17px;font-weight:750;line-height:1.55}
+.institutional .book-recognition-note-box a{display:inline-block;color:#255483;font-size:14px;font-weight:700;margin-top:5px;text-underline-offset:3px}
+@media(max-width:640px){
+ .institutional .book-recognition-card{grid-template-columns:76px minmax(0,1fr);gap:13px;padding:14px 12px;margin-bottom:12px}
+ .institutional .book-recognition-copy h3{font-size:18px}
+ .institutional .book-recognition-meta span{display:block;margin-left:0;font-size:11.5px}
+ .institutional .book-recognition-note-box .book-recognition-meta span{display:inline;margin-left:7px}
+ .institutional .book-recognition-copy .book-recognition-note{font-size:13px;margin:5px 0}
+ .institutional .book-recognition-actions{gap:4px 10px}
+ .institutional .book-recognition-actions a{font-size:13px}
+ .institutional .book-recognition-actions .book-recognition-primary{padding:7px 10px}
+}
