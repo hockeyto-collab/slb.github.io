@@ -4,12 +4,12 @@
   scroll-margin-top:100px;word-break:keep-all;background:#fff;letter-spacing:-.035em
 }
 #pnu-lecture .pnu-lecture-link {
-  display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:clamp(20px,3vw,40px);
+  position:relative;display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:clamp(20px,3vw,40px);
   padding:18px 34px 18px 18px;align-items:center;color:#17324f;text-decoration:none;
   border:1px solid #d4dee9;border-radius:7px;box-sizing:border-box;background:#fff
 }
 #pnu-lecture .pnu-lecture-link:hover {border-color:#8099b5}
-#pnu-lecture .pnu-lecture-link:focus-visible {outline:3px solid #2155a6;outline-offset:4px}
+#pnu-lecture a:focus-visible {outline:3px solid #2155a6;outline-offset:4px}
 #pnu-lecture .pnu-lecture-cover {
   width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:contain;
   box-shadow:0 3px 10px #142e4e17,0 0 0 1px #dbe4ed;border-radius:1px
@@ -20,18 +20,26 @@
 #pnu-lecture #pnu-lecture-title {font-size:clamp(20px,2.2vw,27px);font-weight:750;letter-spacing:-.05em;color:#142e4e;line-height:1.38;margin:6px 0}
 #pnu-lecture .pnu-lecture-meta {font-size:15px;color:#445772}
 #pnu-lecture .pnu-lecture-meta span {margin:0 5px}
-#pnu-lecture .pnu-lecture-access {display:grid;gap:8px;text-align:center;justify-items:stretch}
-#pnu-lecture .pnu-lecture-open {
-  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;
-  background:#1d3654;color:#fff;font-size:15px;font-weight:700;border-radius:5px;padding:0 17px
+#pnu-lecture .pnu-lecture-access {
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;text-align:center
 }
-#pnu-lecture .pnu-lecture-hint {font-size:13px;color:#50617a;line-height:1.4}
-#pnu-lecture .pnu-lecture-link:hover .pnu-lecture-open {background:#25517e}
-@media(max-width:910px){
+#pnu-lecture .pnu-lecture-access a {
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;
+  box-sizing:border-box;font-size:15px;line-height:1.4;font-weight:700;border-radius:5px;
+  padding:8px 14px;text-decoration:none;border:1px solid #1d3654
+}
+#pnu-lecture .pnu-lecture-open {background:#1d3654;color:white}
+#pnu-lecture .pnu-lecture-open::after {content:"";position:absolute;inset:0}
+#pnu-lecture .pnu-lecture-download {background:#fff;color:#1d3654;position:relative;z-index:1}
+#pnu-lecture .pnu-lecture-hint {grid-column:1/-1;font-size:13px;color:#50617a;line-height:1.45}
+#pnu-lecture .pnu-lecture-open:hover {background:#25517e}
+#pnu-lecture .pnu-lecture-download:hover {background:#eef4fa}
+@media(max-width:990px){
   #pnu-lecture .pnu-lecture-link{grid-template-columns:164px minmax(0,1fr);gap:12px 24px;padding:17px}
   #pnu-lecture .pnu-lecture-cover{grid-row:1/3}
-  #pnu-lecture .pnu-lecture-access{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
-  #pnu-lecture .pnu-lecture-open{font-size:14px;padding:0 13px}
+  #pnu-lecture .pnu-lecture-access{justify-self:start;gap:7px 10px}
+  #pnu-lecture .pnu-lecture-access a{font-size:14px;padding:7px 13px}
+  #pnu-lecture .pnu-lecture-hint{text-align:left}
 }
 @media(max-width:620px){
   .institutional #pnu-lecture{width:calc(100% - 32px);margin:16px auto 20px}
@@ -40,5 +48,10 @@
   #pnu-lecture .pnu-lecture-kicker {font-size:13px}
   #pnu-lecture #pnu-lecture-title{font-size:clamp(17px,5vw,21px);margin:5px 0 3px}
   #pnu-lecture .pnu-lecture-meta{font-size:14px}
-  #pnu-lecture .pnu-lecture-access{display:grid;gap:5px}
+  #pnu-lecture .pnu-lecture-access{justify-self:stretch;gap:9px 8px}
+  #pnu-lecture .pnu-lecture-access a{padding:7px 3px;gap:5px}
+  #pnu-lecture .pnu-lecture-hint{text-align:center}
+}
+@media(max-width:359px){
+  #pnu-lecture .pnu-lecture-access{grid-template-columns:1fr}
 }
