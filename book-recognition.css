@@ -36,3 +36,12 @@
  .institutional .book-recognition-actions a{font-size:13px}
  .institutional .book-recognition-actions .book-recognition-primary{padding:7px 10px}
 }
+
+/* Make the editorial recognition visible before archive filters and on related landing pages. */
+.institutional .book-recognition-feature{margin-top:12px;margin-bottom:18px}
+.institutional .book-recognition-feature .book-recognition-card{margin:0}
+.institutional.page-media .book-recognition-feature+.press-archive{padding-top:18px}
+.institutional .book-recognition-lecture+.visual-section{padding-top:24px}
+.institutional .book-recognition-badge{display:inline-block;font-size:12px!important;font-weight:700!important;color:#234e78!important;line-height:1.4;text-decoration:none;word-break:keep-all;background:#e8f0f8;border-radius:4px;padding:3px 6px;margin:4px 0}
+.institutional .book-recognition-badge:hover{text-decoration:underline}
+@media(max-width:640px){.institutional .book-recognition-feature{margin-top:4px;margin-bottom:12px}.institutional .book-recognition-feature .book-recognition-copy h3{font-size:17px}}
