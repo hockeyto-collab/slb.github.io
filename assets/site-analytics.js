@@ -17,7 +17,8 @@
     'index.html': 'home', 'education.html': 'education', 'lecture.html': 'lecture',
     'consulting.html': 'consulting', 'publication.html': 'research',
     'magazine.html': 'magazine', 'media.html': 'media', 'contact.html': 'contact',
-    'services.html': 'services', 'daily.html': 'daily', 'agetech.html': 'agetech'
+    'services.html': 'services', 'daily.html': 'daily', 'agetech.html': 'agetech',
+    'thought-nadaum-20261226.html': 'research_note'
   };
   var path = window.location.pathname;
   var file = path.slice(prefix.length) || 'index.html';
