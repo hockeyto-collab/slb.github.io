@@ -108,7 +108,7 @@
     if(/^(lecture|media)\.html$/.test(name))return 'media';
     if(/^(consulting|services)\.html$/.test(name))return 'consulting';
     if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine)\.html$/.test(name))return 'research';
-    if(/^(agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
+    if(/^(agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
     return '';
   }
   const menu=document.createElement('nav');
@@ -224,11 +224,11 @@
     }
     dailyGrid.after(nav);
   }
-  if(/^(agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route())){
+  if(/^(agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route())){
     document.body.classList.add('slb-project-page');
   }
   // A single quiet inquiry route on long editorial/project pages.
-  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media|agetech(?:-\d+)?|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
+  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media|agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
   const main=document.querySelector('main');
   if(researchPage&&main&&!document.querySelector('.ask-service-end, .home-inquiry, #consult')){
     const inquiry=document.createElement('aside');
