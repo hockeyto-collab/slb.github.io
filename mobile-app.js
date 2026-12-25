@@ -97,7 +97,7 @@
     ['consulting','컨설팅','consulting.html','사업 컨설팅'],
     ['media','강연·언론','lecture.html','강연 현장·출연 동영상·언론 기고'],
     ['research','리서치','daily.html','데일리 리서치'],
-    ['projects','프로젝트','index.html#senior-projects','시니어프로젝트']
+    ['projects','프로젝트','index.html?v=20261225-project-art#senior-projects','시니어프로젝트']
   ];
   const route = () => location.pathname.split('/').pop() || 'index.html';
   const isHome = () => route() === 'index.html';
