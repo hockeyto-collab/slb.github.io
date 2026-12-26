@@ -128,17 +128,22 @@ def render(root,slug,data,private_output=None):
     return record
 def hub(root):
     configs=json.loads((root/"briefings/projects.json").read_text());url=BASE+"/briefings/"
-    doc='<!doctype html><html lang="ko"><head>'+meta("프로젝트별 데일리 웹진 | 시니어라이프비즈니스","매일 발행하는 분야별 뉴스와 사례. 카톡·문자 공유용 링크를 바로 복사하세요.",url)+'<link rel="stylesheet" href="style.css?v=1"><script defer src="share.js?v=1"></script></head><body style="--theme:#244B69"><header class="mast"><div class="frame"><a class="wordmark" href="../index.html#senior-projects">시니어라이프비즈니스</a><a href="../index.html#senior-projects">홈페이지 프로젝트</a></div></header><main class="frame hub"><p class="eyebrow">PROJECT DAILY WEBZINE</p><h1>분야별 데일리 웹진</h1><p class="sub">매일 업데이트되는 현장 소식, 고객에게 링크 하나로 공유하세요. 각 웹진은 다운로드 없이 바로 읽을 수 있습니다.</p><div class="group-label">시니어 비즈니스 · 라이프스타일</div><div class="grid">'
+    doc='<!doctype html><html lang="ko"><head>'+meta("프로젝트별 데일리 웹진 | 시니어라이프비즈니스","매일 발행하는 분야별 뉴스와 사례. 카톡·문자 공유용 링크를 바로 복사하세요.",url)+'<link rel="stylesheet" href="style.css?v=2"><script defer src="share.js?v=1"></script></head><body style="--theme:#244B69"><header class="mast"><div class="frame"><a class="wordmark" href="../index.html#senior-projects">시니어라이프비즈니스</a><a href="../index.html#senior-projects">홈페이지 프로젝트</a></div></header><main class="frame hub"><p class="eyebrow">PROJECT DAILY WEBZINE</p><h1>분야별 데일리 웹진</h1><p class="sub">매일 업데이트되는 현장 소식, 고객에게 링크 하나로 공유하세요. 각 웹진은 다운로드 없이 바로 읽을 수 있습니다.</p><div class="owner-shortcut"><div><strong>내 전용 공유 관리실</strong><p>본인 로그인 후 공개·비공개 웹진 14개를 한 화면에서 복사하고 공유하세요.</p></div><a class="button primary" href="https://senior-projects.hockeychoi.chatgpt.site/share-desk" rel="noreferrer">14개 통합보기</a></div><div class="group-label">공개 웹진 · 8개</div><div class="grid">'
     for slug,c in configs.items():
         if c.get("archive_only") or c.get("public_teaser"): continue
-        if slug=="carebridge-management":doc+='</div><div class="group-label">케어브릿지 · 3개 브리핑 및 생활관리 가이드</div><div class="grid">'
         p=root/"briefings"/slug/"manifest.json"
         latest=json.loads(p.read_text())[0] if p.exists() else None
         a=f'{slug}/index.html';fallback=latest["url"] if latest else a
         img=latest["image"] if latest else ""
         label=f'{date_labels(latest["date"])[1]} · {latest["count"]}건' if latest else "준비 중"
         doc+=f'<article class="card" data-project="{slug}" style="--theme:{c["color"]}"><a class="cardimg" href="{esc(fallback)}" data-today><img width="1200" height="630" loading="lazy" src="{esc(img)}" alt="{esc(c["name"])} 오늘의 공유용 썸네일"></a><div class="cardbody"><h2>{esc(c["name"])}</h2><p data-label>{esc(label)}</p><p>{esc(c["label"])}</p><div class="actions"><a class="button primary" data-today href="{esc(fallback)}">오늘 웹진</a><button class="button" data-copy="{esc(fallback)}">링크 복사</button><a class="button" href="{a}">지난 호</a></div><p class="status" role="status"></p></div></article>'
-    doc+='</div><p class="note">비공개 프로젝트의 공유용 웹진과 내부 자료는 이 공개 목록에 표시되지 않습니다.</p><p><a class="button" href="../daily.html">전체 시니어라이프 비즈니스 체크</a></p></main><script defer src="hub.js?v=1"></script></body></html>'
+    desk="https://senior-projects.hockeychoi.chatgpt.site/share-desk"
+    lock='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>'
+    doc+='</div><div class="group-label">비공개 웹진 · 6개</div><p class="sub">개별 공유 링크는 본인 계정으로 로그인한 공유 관리실에서만 확인할 수 있습니다.</p><div class="grid">'
+    for slug,c in configs.items():
+        if not c.get("public_teaser") or c.get("archive_only"):continue
+        doc+=f'<article class="locked-card" aria-label="{esc(c["name"])} 비공개"><div class="locked-head"><span class="locked-badge">{lock} 비공개</span><span class="locked-category">{esc(c["label"])}</span></div><h2>{esc(c["name"])}</h2><p>공유받은 개별 링크로만 열람 가능</p><a class="button" href="{desk}" rel="noreferrer">본인 전용 관리실</a></article>'
+    doc+='</div><p class="note">비공개 웹진의 내용, 썸네일, 날짜별 주소와 내부 자료는 이 목록에서 공개되지 않습니다.</p><p><a class="button" href="../daily.html">전체 시니어라이프 비즈니스 체크</a></p></main><script defer src="hub.js?v=1"></script></body></html>' 
     (root/"briefings/index.html").write_text(doc)
 if __name__=="__main__":
     parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--private-output",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
