@@ -97,7 +97,7 @@
     ['consulting','컨설팅','consulting.html','사업 컨설팅'],
     ['media','강연·언론','lecture.html','강연 현장·출연 동영상·언론 기고'],
     ['research','리서치','daily.html','데일리 리서치'],
-    ['projects','프로젝트','index.html?v=20261225-project-art#senior-projects','시니어프로젝트']
+    ['projects','프로젝트','index.html?v=20261226-nadaum#senior-projects','시니어프로젝트']
   ];
   const route = () => location.pathname.split('/').pop() || 'index.html';
   const isHome = () => route() === 'index.html';
@@ -108,7 +108,7 @@
     if(/^(lecture|media)\.html$/.test(name))return 'media';
     if(/^(consulting|services)\.html$/.test(name))return 'consulting';
     if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine)\.html$/.test(name))return 'research';
-    if(/^(agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
+    if(/^(agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
     return '';
   }
   const menu=document.createElement('nav');
@@ -224,11 +224,11 @@
     }
     dailyGrid.after(nav);
   }
-  if(/^(agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route())){
+  if(/^(agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route())){
     document.body.classList.add('slb-project-page');
   }
   // A single quiet inquiry route on long editorial/project pages.
-  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media|agetech(?:-\d+)?|seniormice|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
+  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media|agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
   const main=document.querySelector('main');
   if(researchPage&&main&&!document.querySelector('.ask-service-end, .home-inquiry, #consult')){
     const inquiry=document.createElement('aside');
