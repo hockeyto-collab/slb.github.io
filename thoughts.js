@@ -108,22 +108,22 @@
     return value.normalize('NFC').toLowerCase().replace(/(\d)[년월일]/g, '$1').replace(/[\s./-]+/g, '');
   }
   // Brunch posts, in-house research and standalone originals share a reading list.
-  function bindArchive([essays, research, originals]) {
+  function bindArchive([essays, research, originals, sns]) {
     const seen = new Set([feature.dataset.id]), others = [];
     const dated = $('.dt-top .dt-latest') && $('main[data-edition]');
-    for (const item of [...research, ...originals, ...essays]) {
+    for (const item of [...research, ...sns, ...originals, ...essays]) {
       if (!item || seen.has(String(item.id)) || (dated && item.date > dated.dataset.edition) ||
           !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || typeof item.title !== 'string' ||
           typeof item.summaryTitle !== 'string') continue;
       const slug = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
       if (slug ? slug[2] !== item.date.replace(/-/g, '') : !/^[1-9]\d*$/.test(String(item.id))) continue;
-      const original = item.source === 'original';
-      if (original && !slug) continue;
-      const report = Boolean(slug && !original);
+      const original = item.source === 'original', social = item.source === 'sns';
+      if ((original || social) && !slug) continue;
+      const report = Boolean(slug && !original && !social);
       seen.add(String(item.id));
       const tags = Array.isArray(item.tags) ? item.tags : [];
       const thumbnail = report ? slug[2] + '-' + slug[1] + '/share.jpg' : item.id + '/cover.webp';
-      const kind = report ? '한 장 리서치' : original ? '원저작' : '';
+      const kind = social ? 'SNS 단상' : report ? '한 장 리서치' : original ? '원저작' : '';
       others.push({...item, thumbnail, kind, report, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
     }
     others.sort((a,b) => b.date.localeCompare(a.date));
@@ -191,5 +191,5 @@
       return []; // Keep the other collection usable if one request fails.
     }
   }
-  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json'), readIndex('thoughts/originals.json')]).then(bindArchive);
+  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json'), readIndex('thoughts/originals.json'), readIndex('thoughts/sns.json')]).then(bindArchive);
 })();

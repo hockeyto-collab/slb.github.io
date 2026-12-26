@@ -302,7 +302,7 @@ def read_originals():
 
 
 def version_assets(src):
-    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261226-original", src)
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261227-sns", src)
 
 
 def build(ids):
