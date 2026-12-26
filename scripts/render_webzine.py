@@ -46,7 +46,7 @@ def meta(title,description,url,image=None,noindex=False):
 def prompt_share(url,title):
     return f'<button class="button primary" data-copy="{esc(url)}" type="button">공유 링크 복사</button><button class="button" data-share="{esc(url)}" data-title="{esc(title)}" type="button">카톡·문자 공유</button>'
 def wrap_head(brand,hub="../index.html"):
-    return f'<header class="mast"><div class="frame"><a class="wordmark" href="{hub}">{esc(brand)}</a><a href="{hub}">전체 웹진 보기</a></div></header>'
+    return f'<header class="mast"><div class="frame"><a class="wordmark home-link" href="../../index.html">{esc(brand)} · 홈</a><a href="{hub}">전체 웹진 보기</a></div></header>'
 def fit(draw,s,maxw,n=44,minsize=29,bold=True):
     s=clean(s)
     while n>minsize and draw.textlength(s,font=font(n,bold))>maxw:n-=1
@@ -86,7 +86,7 @@ def story(x,i,top=True):
     if top:return f'<article class="story"><div class="storytop">{marker}<div><h3>{esc(x["title"])}</h3></div></div>{p}</article>'
     return f'<details><summary>{marker}{esc(x["title"])}</summary>{p}</details>'
 def pdf_first_block(pdf,page,width,height,name):
-    return f'<section class="pdf-first" aria-label="한 장 브리핑 PDF 첫 페이지"><div class="pdf-toolbar"><span>오늘의 브리핑 PDF</span><a href="{esc(pdf)}" target="_blank" rel="noopener noreferrer">PDF 원문 열기</a></div><a class="pdf-view" href="{esc(pdf)}" target="_blank" rel="noopener noreferrer"><img src="{esc(page)}" width="{width}" height="{height}" alt="{esc(name)} 한 장짜리 PDF 브리핑" fetchpriority="high" decoding="async"></a><p class="pdf-note"><span>PDF 지면 그대로 · 다운로드 없이 열람</span><a href="#news">기사별 상세 정보 및 출처 보기</a></p></section>'
+    return f'<section class="pdf-first" aria-label="한 장 브리핑 PDF 첫 페이지"><div class="pdf-toolbar"><span>오늘의 브리핑 PDF</span><a href="{esc(pdf)}" target="_blank" rel="noopener noreferrer">PDF 원문 열기</a></div><a class="pdf-view" href="{esc(pdf)}" target="_blank" rel="noopener noreferrer"><img src="{esc(page)}" width="{width}" height="{height}" alt="{esc(name)} 한 장짜리 PDF 브리핑" fetchpriority="high" decoding="async"></a><p class="pdf-note"><span>PDF 지면 그대로 · 다운로드 없이 열람</span><a href="#articles">누적 기사 검색</a></p></section>'
 def preview_pdf(source,output,width=1460):
     import fitz
     with fitz.open(source) as document:
@@ -98,6 +98,18 @@ def make_share_pdf(issue,slug,output,config):
     script=Path(__file__).with_name("render_share_pdf.py")
     subprocess.run([sys.executable,str(script),"--input",str(issue),"--slug",slug,"--output",str(output),"--name",config["name"],"--brand",config["brand"],"--accent",config["color"]],check=True)
     return output/"document.pdf",output/"page.webp"
+def archive_section():
+    return '<section class="catalog-section" id="articles" data-article-catalog="catalog.json" aria-labelledby="catalog-heading"><h2 id="catalog-heading">누적 기사 검색</h2><p class="catalog-sub">발행일·제목·출처를 검색해 지난 소식을 찾아보세요. 제목을 누르면 원문이 열립니다.</p><div class="catalog-controls"><input type="search" data-keyword aria-label="기사 키워드 검색" placeholder="기사 제목·키워드·출처 검색"><select data-date aria-label="발행일 선택"><option value="">전체 날짜</option></select><button class="button" data-reset type="button">초기화</button></div><p class="catalog-count" data-count role="status" aria-live="polite">누적 목록 불러오는 중…</p><ul class="catalog-list" data-results></ul><button class="button catalog-more" data-more type="button" hidden>기사 더 보기</button><noscript><p>검색 기능을 사용하려면 JavaScript가 필요합니다. <a href="index.html">날짜별 이전 호 보기</a></p></noscript></section>'
+def merge_catalog(p,slug,date,items,full):
+    f=p/"catalog.json"; previous=json.loads(f.read_text()).get("entries",[]) if f.exists() else []
+    records={}
+    for z in previous:
+        if re.fullmatch(r"\d{8}",str(z.get("date"))) and z.get("url"):records[(z["date"],z["title"],z["url"])]=z
+    for z in items:
+        record={"date":date,"title":z["title"],"summary":z["summary"],"source":z["source"],"category":z["category"],"url":z["url"],"issue_url":full}
+        records[(date,z["title"],z["url"])]=record
+    entries=sorted(records.values(),key=lambda z:z["date"],reverse=True)
+    f.write_text(json.dumps({"project":slug,"entries":entries},ensure_ascii=False,indent=2)+"\n")
 def render(root,slug,data,private_output=None,source_pdf=None):
     config=json.loads((root/"briefings/projects.json").read_text())[slug]
     x=normalized(data);date=x["date"];hyph,dtlabel=date_labels(date);fmt={"date":date,"hyphen":hyph,"issue":x.get("issue",0)};name=config["name"]
@@ -134,11 +146,10 @@ def render(root,slug,data,private_output=None,source_pdf=None):
         if source_pdf is None or not source_pdf.is_file():raise ValueError("Provide exact current public source PDF via --source-pdf; no fake or stale issue")
         dimensions=preview_pdf(source_pdf,pagepath)
     pdf_first=pdf_first_block(pdf,pagepath.name,*dimensions,name)
-    body='<!doctype html><html lang="ko"><head>'+meta(ogtitle,desc,url,img,config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=3"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'
-    body+=wrap_head(config["brand"])+f'<main class="frame"><article class="issue">{pdf_first}<header class="issue-head" id="news"><p class="eyebrow">{esc(name)} · DAILY BRIEFING</p><time class="date" datetime="{hyph}">{dtlabel} 발행</time><h1>{esc(x["question"] or x["items"][0]["title"])}</h1><p class="lead">{esc(x["lead"] or config["label"])}</p><div class="actions">{prompt_share(url,ogtitle)}<a class="button" href="{date}.jpg" download>이미지 저장</a></div><p class="status" aria-live="polite" role="status"></p></header>'
-    body+='<section class="section"><p class="eyebrow">30초 핵심 요약</p><h2>오늘의 핵심 '+str(min(3,len(x["items"])))+'</h2><div class="stories">'+''.join(story(z,i+1) for i,z in enumerate(x["items"][:3]))+'</div></section>'
-    if len(x["items"])>3:body+=f'<section class="section"><p class="eyebrow">3분 더 읽기</p><h2>이어 읽을 {len(x["items"])-3}개 소식</h2>'+''.join(story(z,i+4,False) for i,z in enumerate(x["items"][3:]))+'</section>'
-    body+='<section class="section conclusion"><h2>더 읽고, 함께 생각하기</h2><p>'+esc("공개 기사와 공식 자료를 바탕으로 독자용으로 편집했습니다." if config.get("public_teaser") else "자료의 전체 내용과 이전 호도 확인할 수 있습니다.")+'</p><div class="actions">'+link(contact,config["cta"],"button primary")+link(full,"전체 리포트 보기","button")+link(pdf,"PDF 원문 보기","button")+link("index.html","지난 호","button")+'</div></section><footer class="footer">'+esc(config["brand"])+f' | {dtlabel} 발행 · 각 기사 출처 표시 · 외부 링크는 원문으로 이어집니다.</footer></article></main></body></html>'
+    merge_catalog(p,slug,date,x["items"],full or url)
+    body='<!doctype html><html lang="ko"><head>'+meta(ogtitle,desc,url,img,False)+'<link rel="stylesheet" href="../style.css?v=4"><script defer src="../share.js?v=1"></script><script defer src="../catalog.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'
+    body+=wrap_head(config["brand"])+f'<main class="frame"><article class="issue">{pdf_first}'+archive_section()
+    body+='<nav class="webzine-exit" aria-label="홈페이지 연결">'+link("../../index.html","홈페이지 돌아가기","button primary")+link("../index.html","다른 웹진 보기","button")+link(contact,config["cta"],"button")+'</nav><footer class="footer">'+esc(config["brand"])+f' | {dtlabel} 발행 · 각 기사 출처 표시 · 외부 링크는 원문으로 이어집니다.</footer></article></main></body></html>'
     (p/f"{date}.html").write_text(body,encoding="utf8")
     manifest=p/"manifest.json"
     prev=json.loads(manifest.read_text()) if manifest.exists() else []
@@ -147,9 +158,9 @@ def render(root,slug,data,private_output=None,source_pdf=None):
     manifest.write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
     archive_title=f"{name} · 데일리 웹진"
     archive_url=f"{BASE}/briefings/{slug}/index.html"
-    archive='<!doctype html><html lang="ko"><head>'+meta(archive_title,config["label"],archive_url,records[0]["image"],config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=1"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'+wrap_head(config["brand"])+'<main class="frame hub"><p class="eyebrow">DAILY WEBZINE</p><h1>'+esc(name)+'</h1><p class="sub">'+esc(config["label"])+'</p><div class="archive"><h2>날짜별 브리핑</h2><ul>'
+    archive='<!doctype html><html lang="ko"><head>'+meta(archive_title,config["label"],archive_url,records[0]["image"],config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=4"><script defer src="../share.js?v=1"></script><script defer src="../catalog.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'+wrap_head(config["brand"])+'<main class="frame hub"><p class="eyebrow">DAILY WEBZINE</p><h1>'+esc(name)+'</h1><p class="sub">'+esc(config["label"])+'</p><div class="archive"><h2>날짜별 브리핑</h2><ul>'
     for r in records:archive+=f'<li><time datetime="{date_labels(r["date"])[0]}">{date_labels(r["date"])[1]}</time><a href="{r["date"]}.html">{esc(r["title"])}</a> · {r["count"]}건</li>'
-    archive+='</ul></div></main></body></html>';(p/"index.html").write_text(archive)
+    archive+='</ul></div><article class="issue">'+archive_section()+'</article><p><a class="button" href="../../index.html">홈페이지 돌아가기</a></p></main></body></html>';(p/"index.html").write_text(archive)
     return record
 def hub(root):
     configs=json.loads((root/"briefings/projects.json").read_text());url=BASE+"/briefings/"

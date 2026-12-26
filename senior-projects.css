@@ -33,3 +33,13 @@
  #senior-projects .sp-private{top:auto;bottom:7px;right:7px;padding:4px 7px;gap:4px;font-size:.8125rem}
  #senior-projects .sp-private svg{width:13px;height:13px}
 }
+
+/* Clear, reader-first project webzine entry. */
+#senior-projects .sp-webzine-entry{display:flex;align-items:center;gap:13px;max-width:100%;box-sizing:border-box;margin:0 0 20px;padding:14px 17px;border:1px solid #ccdae5;border-radius:13px;background:#f2f7fa;color:#183a53;text-decoration:none;transition:background .15s ease;box-shadow:0 2px 8px rgba(15,49,70,.05)}
+#senior-projects .sp-webzine-entry:hover{background:#e7f1f6}#senior-projects .sp-webzine-entry:focus-visible{outline:3px solid #267aa3;outline-offset:3px}
+#senior-projects .sp-webzine-icon{flex:0 0 44px;height:44px;display:grid;place-items:center;border-radius:10px;background:#deedf4;color:#234c6c}
+#senior-projects .sp-webzine-text{display:flex;flex-direction:column;min-width:0;flex:1;gap:3px;line-height:1.25}
+#senior-projects .sp-webzine-text strong{font-size:clamp(16px,2.5vw,20px);font-weight:800;letter-spacing:-.04em;color:#183a53}
+#senior-projects .sp-webzine-text>span{font-size:13px;color:#526d81;font-weight:600;letter-spacing:-.02em}
+#senior-projects .sp-webzine-action{display:flex;align-items:center;gap:3px;flex:none;padding:9px 11px;border-radius:8px;background:#204766;color:white;font-weight:760;font-size:14px;white-space:nowrap}
+@media(max-width:500px){#senior-projects .sp-webzine-entry{padding:12px 10px;gap:9px;border-radius:10px}#senior-projects .sp-webzine-icon{flex-basis:36px;height:36px}#senior-projects .sp-webzine-icon svg{width:23px;height:23px}#senior-projects .sp-webzine-text strong{font-size:15px}#senior-projects .sp-webzine-text>span{font-size:11px}#senior-projects .sp-webzine-action{padding:7px 8px;font-size:12px}#senior-projects .sp-webzine-action svg{width:13px;height:13px}}

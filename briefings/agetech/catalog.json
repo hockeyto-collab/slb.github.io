@@ -1,0 +1,455 @@
+{
+  "project": "agetech",
+  "entries": [
+    {
+      "date": "20261226",
+      "title": "걸었는데 순위표에 안 뜨는 이유",
+      "source": "미야기현",
+      "url": "https://www.pref.miyagi.jp/soshiki/kensui/walk15.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "스마트폰·접근성",
+      "summary": "미야기현 걷기 앱은 연동을 허용해야 걸음 수와 순위가 반영된다."
+    },
+    {
+      "date": "20261226",
+      "title": "하루치 누락, 상품권도 줄어들까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223058600064",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "지역화폐·건강",
+      "summary": "괴산군은 내년 하루 8천 보를 채우면 1천 원씩 상품권을 줄 계획이다."
+    },
+    {
+      "date": "20261226",
+      "title": "걷기 포인트로 사내 자판기 음료 교환",
+      "source": "아사히음료",
+      "url": "https://prtimes.com/main/html/rd/p/000001111.000039153.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "기업 복지·유통",
+      "summary": "아사히음료는 내년 1월 걷기 앱과 자판기를 잇는 서비스를 시작할 계획이다."
+    },
+    {
+      "date": "20261226",
+      "title": "병원 2만1천 병상, 퇴원 뒤엔?",
+      "source": "더벨·머니투데이",
+      "url": "https://www.mt.co.kr/amp/stock/2026/12/24/2026122412299667169",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "AI·재택 건강",
+      "summary": "씨어스의 입원 모니터링 플랫폼이 2026년 3분기까지 구축된 병상 수다. 삼성화재와는 퇴원환자 관리와 예후 예측 모델을, 제로웹과는 집에서의 활동·수면 정보와 착용 기기 신호를 결합하는 시스템을 개발하고 있다. 환자 대상 실증은 2027년 하반기 계획이다. 재택 유료 계약 규모는 아직 알 수 없다."
+    },
+    {
+      "date": "20261226",
+      "title": "논산 어르신과 로봇 ‘파루’의 1년 반",
+      "source": "한국일보",
+      "url": "https://www.hankookilbo.com/news/article/amp/A2026122417110004976",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "반려로봇",
+      "summary": "한국일보가 18일 논산에서 만난 70대 이용자는 반려로봇이 끼니와 약 먹을 때를 알려 주고 운동을 제안한다고 말했다. 1년 반을 함께한 한 사람의 경험이다. 보건소 담당자가 밝힌 보유량 216대로는 실제 사용 빈도나 운동량 변화를 알 수 없다."
+    },
+    {
+      "date": "20261226",
+      "title": "연구를 마친 84%, 앱도 매일 썼나",
+      "source": "미국생활습관의학지",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/15598276261516838",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "디지털 건강·연구",
+      "summary": "홍콩 연구진의 무작위 대조시험에서 고령자 107명 중 두 집단을 합쳐 90명이 연구를 마쳤다. 3개월간 식사·운동·마음챙김 등과 디지털 자가 기록을 결합한 집단은 대조군보다 혈압과 혈중 지질 지표가 개선됐다. 앱만의 효과나 매일 기록한 비율은 연구 완료율에서 읽을 수 없다."
+    },
+    {
+      "date": "20261226",
+      "title": "월 20일 걸어도 추첨을 거친다",
+      "source": "히로시마현",
+      "url": "https://www.pref.hiroshima.lg.jp/soshiki/55/hiroshima04.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "보상 설계",
+      "summary": "히로시마현이 안내한 토시포 앱에서는 하루 6천 보 이상을 월 20일 이상 기록하면 추첨으로 200명에게 300포인트를 준다. 자격을 갖추고도 당첨되지 않은 사람과 기록이 빠져 추첨 기회를 잃은 사람에게는 다른 안내가 필요하다."
+    },
+    {
+      "date": "20261226",
+      "title": "65세 이상 앱 교실은 전화로도 접수",
+      "source": "고시가야시",
+      "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/koureisha/koureisha_project/kirapo.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "교육·접근성",
+      "summary": "고시가야시는 스마트폰을 가진 65세 이상 주민에게 매달 지역센터에서 앱 설치와 조작, 포인트 신청 방법을 안내한다. 90분 설명회는 전화나 전자 신청으로 접수한다. 교육 뒤 혼자 신청을 마친 비율은 안내문에 없다."
+    },
+    {
+      "date": "20261226",
+      "title": "쇼핑몰 길 안내, QR 다음이 관건",
+      "source": "아시라세",
+      "url": "https://prtimes.jp/main/html/rd/p/000000049.000080967.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "이동·여가",
+      "summary": "아시라세는 히로시마 유메타운에서 24일 스마트폰으로 QR을 읽어 행사장이나 매장까지 가는 실내 길 안내 체험을 제공한다고 사전에 알렸다. 시각장애인과 개발한 기술을 활용한다. 발표문에는 당일 참가 인원이나 고령 방문객의 도착률이 없다."
+    },
+    {
+      "date": "20261226",
+      "title": "TV 영상전화 두 대, 요금도 두 건",
+      "source": "치카쿠",
+      "url": "https://prtimes.jp/main/html/rd/p/000000228.000015422.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261226.html",
+      "category": "주거·가족 구독",
+      "summary": "치카쿠는 17일부터 시니어용 TV 영상전화 대여 기기를 앱 하나에서 여러 대 관리할 수 있게 했다. 관리 기능은 추가 비용이 없지만 월 대여료는 기기마다 발생한다. 한 대만 해지해도 나머지 계약은 유지된다. 구매형과 대여형을 같은 계정에서 묶을 수 없다."
+    },
+    {
+      "date": "20261225",
+      "title": "초인등을 달고 나면, 출장비는 누가 낼까",
+      "source": "도봉노인종합복지관",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1050233",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "주거·접근성",
+      "summary": "도봉구에서 후원금으로 난청 어르신 댁에 방문을 빛으로 알리는 장치를 달았다."
+    },
+    {
+      "date": "20261225",
+      "title": "안부전화 무료 체험, 7일일까 3일일까",
+      "source": "헬프얼럿",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425801/0/en/who-is-looking-after-mom-during-the-holidays-helpalert-announces-u-s-availability-of-daily-check-in-calls-for-older-adults.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "가족 구독",
+      "summary": "미국 출시 안내는 7일, 기존 웹 약관은 3일이다. 실제 첫 청구일은 확인이 필요하다."
+    },
+    {
+      "date": "20261225",
+      "title": "지역센터 회원은 재활에 얼마를 낼까",
+      "source": "디센트홀딩",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426828/0/en/decent-holding-announces-plan-to-launch-senior-healthcare-packages-to-advance-commercialization-of-community-based-health-management.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "건강·재활",
+      "summary": "기존 회원용 건강관리 상품의 예상 가격은 800~2,000달러다. 판매 실적은 미공개다."
+    },
+    {
+      "date": "20261225",
+      "title": "효돌이 농협 창구에 예약을 알린다",
+      "source": "머니투데이",
+      "url": "https://www.mt.co.kr/future/2026/12/24/2026122212533015073",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "로봇·금융",
+      "summary": "효돌과 농협상호금융은 경남 함양 지곡농협 고령 조합원을 대상으로 로봇에 방문 예약을 요청하면 창구 담당자에게 알림이 가는 기능을 실증했다. 24일 보도된 기술검증 사례다. 전 지점 도입이나 창구 대기시간 단축은 확인되지 않았다."
+    },
+    {
+      "date": "20261225",
+      "title": "경로당 111곳을 잇는 노래자랑",
+      "source": "타임뉴스",
+      "url": "https://www.timenews.co.kr/article/1805994",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "여가·화상 연결",
+      "summary": "홍천군은 28일 스마트 경로당 111곳을 화상으로 잇는 노래자랑을 열 계획이다. 건강 체조와 교육에 쓰던 설비를 활용한다. 연결 대상 수와 실제로 노래를 주고받은 곳의 수를 구분하면 다음 행사에 필요한 기술 인력을 가늠할 수 있다."
+    },
+    {
+      "date": "20261225",
+      "title": "보청기 보조금 신청 101건",
+      "source": "가리야시 다니구치 시의원",
+      "url": "https://www.komei.or.jp/km/taniguchi-mutsuo-kariya/2026/12/23/%E5%88%88%E8%B0%B7%E5%B8%82%E3%80%8C%E9%9B%A3%E8%81%B4%E9%AB%98%E9%BD%A2%E8%80%85%E8%A3%9C%E8%81%B4%E5%99%A8%E8%B3%BC%E5%85%A5%E8%B2%BB%E5%8A%A9%E6%88%90%E4%BA%8B%E6%A5%AD%E3%80%8D%E3%81%8C%E5%A5%BD/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "청각·구입비",
+      "summary": "가리야시 다니구치 시의원에 따르면 11월 말까지 신청 101건에 지원액은 190만2,500엔이었다. 12월 정례회에는 102만 엔을 더하는 추가경정예산이 올라왔다. 신청 건수와 판매 건수는 다를 수 있다. 시는 구입 전 신청을 요구한다."
+    },
+    {
+      "date": "20261225",
+      "title": "고양시, AI 횡단보도 실증 협약",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224111500060",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "이동·보행",
+      "summary": "고양시는 24일 보행자 중심 AI-CROSS 등 두 사업의 실증 협약을 맺었다. 시가 대상지 선정과 설비 설치를 돕고 참여 기관이 유지관리와 외부 성능 검증을 맡는다. 보행 속도가 느린 어르신에게 어떤 변화가 있는지는 별도 측정이 필요하다."
+    },
+    {
+      "date": "20261225",
+      "title": "목욕의자를 사기 전 확인할 계약",
+      "source": "도쿄도 네리마구",
+      "url": "https://www.city.nerima.tokyo.jp/dl/kaigohoken/service/yougujuryouinin.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "주거·복지용구",
+      "summary": "네리마구가 22일 갱신한 안내에 따르면 구입비를 한꺼번에 내기 어려운 대상자가 사업자에게 보험급여 수령을 맡기려면 구와 계약한 업체를 이용해 구입 전에 신청해야 한다. 목욕의자와 욕조용 손잡이 등이 대상이다. 일본 해당 지역의 지급 절차다."
+    },
+    {
+      "date": "20261225",
+      "title": "점자도서관에 들어온 음성 단말기",
+      "source": "부산일보",
+      "url": "https://mobile.busan.com/view/election/view.php?code=2026122414561428756",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "독서·접근성",
+      "summary": "코이카는 성남 한마음점자도서관에 점자·음성 단말기 한소네7, 스마트폰 보조기기 리보 3S 등을 기증했다. 시각장애인 대상 사업으로 고령 이용자별 실적은 공개되지 않았다. 시니어 독서 프로그램에 적용한다면 첫 수업과 반복 이용에 드는 지도 시간을 나눠 볼 수 있다."
+    },
+    {
+      "date": "20261225",
+      "title": "스마트폰 교육 전, 무엇이 어렵나",
+      "source": "BMC Geriatrics",
+      "url": "https://link.springer.com/article/10.1186/s12877-026-08871-z",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261225.html",
+      "category": "교육·평가",
+      "summary": "튀르키예 연구진은 고령자 154명을 포함한 305명을 대상으로 모바일 기기 활용 능력을 묻는 16문항의 튀르키예어판을 검증했다. 같은 사람이 다시 답했을 때 응답의 일관성이 높았다. 이 결과만으로 특정 앱의 활용 능력이나 한국어판의 타당성을 판단할 수 없다."
+    },
+    {
+      "date": "20261224",
+      "title": "말로 강좌를 찾고 결제는 본인이",
+      "source": "뉴스버스",
+      "url": "https://www.newsverse.kr/news/articleView.html?idxno=12366",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "AI·여가",
+      "summary": "‘챙겨드림’ 개발팀은 두 기관의 예약 절차를 시연했다. 최종 결제는 본인이 한다."
+    },
+    {
+      "date": "20261224",
+      "title": "QR을 열어도 이미 아는 내용이라면",
+      "source": "BMC 노인의학",
+      "url": "https://link.springer.com/article/10.1186/s12877-026-08887-5",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "방문돌봄",
+      "summary": "12주간 방문돌봄 QR 15개를 스캔한 횟수다. 정기 방문 직원은 중복 정보를 지적했다."
+    },
+    {
+      "date": "20261224",
+      "title": "20GB 요금제, 영상 수업도 될까",
+      "source": "이온모바일",
+      "url": "https://aeonmobile.jp/news/release_261207_01/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "통신비",
+      "summary": "60세 이상 음성 SIM 기준이다. 21일 출시한 상품의 다운로드 속도는 최대 1Mbps다."
+    },
+    {
+      "date": "20261224",
+      "title": "어려운 방송 안내를 쉬운 말로",
+      "source": "방송미디어통신위원회",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795234&pWise=mSub&pWiseSub=C3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "미디어 접근성",
+      "summary": "방미통위는 고령층 등 이용자 특성에 맞게 콘텐츠를 쉬운 정보로 바꾸는 AI 기술 개발과 맞춤 교육을 종합계획에 담았다. 2027년부터 단계적으로 추진할 계획이다. 안내를 단순화하는 과정에서 신청 기한이나 예외가 빠지면 고객의 선택이 달라진다."
+    },
+    {
+      "date": "20261224",
+      "title": "건강 앱에서 잘못 누를까 봐",
+      "source": "AgeWellJapan 발표·도레마가",
+      "url": "https://news.toremaga.com/life/senior/4423141.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "제품 개발",
+      "summary": "에이지웰재팬은 시니어가 건강 앱을 써 보고 대화하는 과정에서 실수에 대한 두려움이 드러났다고 소개했다. 참여자 수와 장기 사용률은 해당 앱 사례에서 제시하지 않았다. 첫 입력을 고칠 수 있는지 확인하는 과제를 시제품 평가에 넣어 볼 만하다."
+    },
+    {
+      "date": "20261224",
+      "title": "스마트폰 수업 뒤 복습도 예약",
+      "source": "도쿄도 스미다구",
+      "url": "https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/oiwai_ikigai_syakaisanka/kourei-sumaho0611.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "디지털 교육",
+      "summary": "도쿄 스미다구가 21일 갱신한 일정에 따르면 60세 이상 도민 대상 초급반은 1월 네 차례 열리고 2월 4일에는 별도 복습·상담 과정이 열린다. 수강료는 무료이며 초급반은 기기도 빌릴 수 있다. 공고만으로 수료 뒤 숙련도를 알기는 어렵다."
+    },
+    {
+      "date": "20261224",
+      "title": "집에서 운동 영상 보면 추가 적립",
+      "source": "삿포로시",
+      "url": "https://healthapp.city.sapporo.jp/news",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "재택 운동",
+      "summary": "삿포로시는 12월 21일부터 내년 2월 28일까지 건강 앱에서 체중·혈압 기록과 영상 시청 포인트를 높인다. 제휴사 SHARE의 집에서 따라 하는 운동 영상도 추가한다. 시민 대상 사업으로 고령층의 실제 운동 빈도 변화는 발표되지 않았다."
+    },
+    {
+      "date": "20261224",
+      "title": "AI 영상으로 익히는 사기 대응",
+      "source": "전국투자자교육협의회",
+      "url": "https://www.kcie.or.kr/intro/notice/notice/view?_back=list&idx=1165",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "금융 교육",
+      "summary": "투교협은 노후 자산관리와 투자, 금융사기 예방을 담은 영상 여섯 편을 제작해 22일부터 화요일마다 한 편씩 공개한다. 생활 속 사례를 AI 영상으로 구성했다. 시청자가 낯선 권유를 받았을 때 어떤 행동을 하는지는 따로 평가해야 한다."
+    },
+    {
+      "date": "20261224",
+      "title": "같은 건강 앱, 다른 보상 선호",
+      "source": "BMC Public Health",
+      "url": "https://link.springer.com/article/10.1186/s12889-026-30882-z",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "건강 앱 설계",
+      "summary": "독일 브레멘과 남아공 케이프타운의 55세 이상 42명이 집단 면담에 참여했다. 독일 참여자는 개인별 게임 요소를 넣은 AI 상호작용을, 남아공 참여자는 수행 기록과 개선 정도, 보상을 선호했다. 세 지역의 탐색 연구여서 국가 전체로 일반화하기 어렵다."
+    },
+    {
+      "date": "20261224",
+      "title": "신체기능 평가 앱, 누구와 쓰나",
+      "source": "Geriatric Nursing·PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211322/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261224.html",
+      "category": "재활·평가",
+      "summary": "캐나다 연구진이 고령자 신체기능 평가 앱 14개를 검토했다. 9개는 전문가와 이용자가 함께 쓰고 5개는 의료 전문가가 쓰는 용도였다. 임상적 유효성 검증이 제한적이라는 결론이다. 가정에 보급하려면 촬영과 결과 해석에 필요한 인력을 견적에 반영해야 한다."
+    },
+    {
+      "date": "20261223",
+      "title": "장 보러 갈 때 부른 버스, 올 때도 탈 수 있나",
+      "source": "강원일보",
+      "url": "https://kwnews.co.kr/article/20261221500776",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "수요응답 교통",
+      "summary": "횡성군은 23일 시범운행을 예고했다. 65세 이상은 무임교통카드로 무료다."
+    },
+    {
+      "date": "20261223",
+      "title": "휠체어를 타면 예약 마감도 달라진다",
+      "source": "도미오카시",
+      "url": "https://www.city.tomioka.lg.jp/www/contents/1555568319243/index.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "휠체어 접근성",
+      "summary": "일반 예약은 승차 20분 전까지, 휠체어 탑승은 이틀 전까지 전화로만 받는다."
+    },
+    {
+      "date": "20261223",
+      "title": "무료 왕복이 두 번 줄면 어디를 포기할까",
+      "source": "WBUR",
+      "url": "https://www.wbur.org/news/2026/12/21/older-people-rides-state-programs-medical-transit",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "운영비",
+      "summary": "한 운송사가 고령자·장애인의 월 무료 왕복 한도를 8회에서 6회로 줄였다."
+    },
+    {
+      "date": "20261223",
+      "title": "인천 반디콜, 카카오T로도 접수",
+      "source": "인천 반디콜",
+      "url": "https://www.intis.or.kr/board?bd_idx=135&mcode=nt&pcon=3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "예약 접근성",
+      "summary": "인천 반디콜은 12월 21일 바우처 차량부터 카카오T 접수를 시작하고 2027년 1월 1일 전 차량으로 확대한다고 공지했다. 센터 등록과 첫 인증이 필요하다. 앱과 전화는 같은 배차 시스템에 접수된다. 접수 창구를 늘린 효과는 실제 승차까지 걸린 시간으로 확인할 수 있다."
+    },
+    {
+      "date": "20261223",
+      "title": "고성군, 호출버스까지 무료화 예고",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261222132100052",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "공공 요금",
+      "summary": "경남 고성군은 12월 22일 운송사 두 곳과 협약을 맺었다. 2027년 1월 1일부터 수요응답콜버스를 포함한 23대, 31개 노선에 주소지·연령 제한 없이 무료 승차를 적용할 계획이다. 도입 후 이용 수요 자료를 노선 조정에 쓸 예정이다."
+    },
+    {
+      "date": "20261223",
+      "title": "버펄로, 승객 없이 자율주행 시험",
+      "source": "ADASTEC",
+      "url": "https://www.adastec.com/news-coverage/news-adastec-buffalo-all-access-full-size-automated-bus",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "자율주행",
+      "summary": "업체에 따르면 버펄로 의료단지 일대의 기존 셔틀은 앱으로 예약하고 키오스크와 상담센터에서도 도움을 받을 수 있다. 같은 사업에서 개발 중인 대형 자율주행 전기버스는 안전요원과 운전자가 동승한 채 승객 없이 시험 중이다."
+    },
+    {
+      "date": "20261223",
+      "title": "요금을 낮춘 날 노선도 늘렸다",
+      "source": "다마시",
+      "url": "https://www.city.tama.lg.jp/kenkofukushi/kenkou/1010408/1016520.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "근거리 이동",
+      "summary": "다마시는 나가야마 일대 소형 자율주행 이동 서비스 실증에서 12월 14일부터 편도 요금을 300엔에서 100엔으로 내리고, 스와 2초메 구간의 노선과 승하차 지점도 늘린다고 안내했다. 이용객이 늘어도 가격과 정류장 효과를 나눠 봐야 한다."
+    },
+    {
+      "date": "20261223",
+      "title": "숙소 세 곳이 역 픽업 차량을 공유",
+      "source": "소셜무버",
+      "url": "https://prtimes.jp/main/html/rd/p/000000009.000151638.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "관광·여가",
+      "summary": "미나카미마치의 숙소 세 곳은 역과 숙소를 잇는 차량을 함께 쓰기로 했다. 소셜무버는 11월 19일~12월 18일 실증 기간 중 예약을 모아 숙소별 순번 운행과 운송사·돌봄택시 위탁을 병행한다고 발표했다. 승객은 무료이고 기관끼리 원가를 어떻게 나눌지는 검증 과제로 남았다."
+    },
+    {
+      "date": "20261223",
+      "title": "전동 이동기기와 앱의 수명은 다르다",
+      "source": "WHILL",
+      "url": "https://whill.inc/jp/news/174123",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "이동기기",
+      "summary": "WHILL은 모델 S·R의 프리미엄 케어 신규 접수 마감을 12월 18일로 공지했다. 해당 서비스와 패밀리 앱은 2028년 12월 31일 종료할 예정이다. 스마트 케어는 계속 제공한다. 기기 구매 시 연계 서비스별 종료 조건을 확인할 이유다."
+    },
+    {
+      "date": "20261223",
+      "title": "걸음 수와 걷는 속도는 달랐다",
+      "source": "npj Aging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173201/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261223.html",
+      "category": "재활·보행",
+      "summary": "지역사회에 사는 노쇠·전노쇠 고령자 159명을 분석했다. 12개월 시점에 7일간 센서로 측정한 결과, 가정 운동을 포함한 복합 프로그램 참여군의 하루 평균 걸음 수가 통상 관리군보다 1,207보 많았다. 보행 속도의 집단 간 차이는 유의하지 않았다. 센서는 측정에 쓰였다."
+    },
+    {
+      "date": "20261222",
+      "title": "침대 센서가 보낸 기록, 누가 언제 볼까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221098100063",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "재택 돌봄",
+      "summary": "침대 센서로 심박·호흡·수면 패턴을 살핀다. 실증은 내년 3월까지다."
+    },
+    {
+      "date": "20261222",
+      "title": "돌봄로봇에 도움을 청하자 전화가 왔다",
+      "source": "화성특례시",
+      "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261214145644301&q_deptCode=55306620000",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "긴급 연락",
+      "summary": "관제센터가 전화로 상황을 확인하고, 최초 접수 7분 만에 119에 출동을 요청했다."
+    },
+    {
+      "date": "20261222",
+      "title": "가상병동에서 환자 기록을 살피는 간호팀",
+      "source": "리즈 NHS",
+      "url": "https://www.leedsth.nhs.uk/news/2000-patients-and-counting-the-positive-impact-of-leeds-virtual-wards/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "가상병동",
+      "summary": "누적 환자가 2천 명을 넘었다. 간호팀이 기록을 검토하고 필요하면 진료팀에 알린다."
+    },
+    {
+      "date": "20261222",
+      "title": "부산 요양원 5곳에 AI 도입",
+      "source": "부산광역시",
+      "url": "https://www.busan.go.kr/nbtnewsBU/1768007",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "시설 운영",
+      "summary": "부산시는 요양시설 5곳에 AI 기반 스마트 요양 서비스를 구축했다. 총 9억 원은 사업 전체에 투입한 금액이다. 시설별 계약 단가를 알려 주는 수치는 아니다."
+    },
+    {
+      "date": "20261222",
+      "title": "입주 견학 분석, 18곳 시험 뒤 확대 보류",
+      "source": "Senior Housing News",
+      "url": "https://seniorhousingnews.com/2026/12/18/more-senior-living-operators-tech-vendors-seeking-collaboration-transparency-in-partnerships/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "영업 관리",
+      "summary": "시니어 주거 운영사 사고라 시니어리빙(Sagora Senior Living)는 18개 단지에서 입주 견학 분석 도구를 시험했다. 다른 영업 활동도 동시에 진행해 각각의 효과를 가려 보려고 전면 확대를 서두르지 않았다."
+    },
+    {
+      "date": "20261222",
+      "title": "신시로시, 녹화 없는 안부 확인",
+      "source": "신시로시",
+      "url": "https://www.city.shinshiro.lg.jp/kenko/fukushi/korei/mimamori-system.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "재택 돌봄",
+      "summary": "신시로시는 혼자 사는 고령자를 대상으로 영상과 음성을 저장하지 않는 실증 참여자를 모집했다. 전력회사의 스마트미터 통신망을 활용하며 설치 환경에 따라 신호가 닿지 않을 수 있다고 안내했다."
+    },
+    {
+      "date": "20261222",
+      "title": "가족을 구별하지 못하는 센서",
+      "source": "JMIR",
+      "url": "https://www.jmir.org/2026/1/e103558/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "사용자 경험",
+      "summary": "재택 스마트기술 관련 연구 31편을 종합한 논문은 잦은 오경보, 움직임 감지 누락, 가족 구성원을 구별하기 어려운 상황이 신뢰에 영향을 준다고 분석했다. 사용 전 인식을 다룬 연구도 포함했다."
+    },
+    {
+      "date": "20261222",
+      "title": "로봇과 태블릿, 6개월 뒤 달라진 평가",
+      "source": "JMIR Aging",
+      "url": "https://aging.jmir.org/2026/1/e104686/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "사용자 경험",
+      "summary": "유럽 3개국에서 경도인지장애가 있는 참여자가 로봇 활동, 태블릿과 활동계를 함께 썼다. 참여군의 시스템 사용성 점수는 3개월 58.81점에서 6개월 68.54점으로 올랐다. 인지 기능 개선 여부와는 구분해야 한다."
+    },
+    {
+      "date": "20261222",
+      "title": "전화로 묻고 앱에서 받는 증명서",
+      "source": "SK텔레콤",
+      "url": "https://news.sktelecom.com/233980",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "디지털 접근성",
+      "summary": "SK텔레콤은 15일 출시한 에이닷올에서 가입 없이 전화로 정보를 물을 수 있다고 안내했다. 공공 증명서를 발급받으려면 PASS 인증과 앱 사용이 필요하다. 일반 이용자 대상 서비스다."
+    },
+    {
+      "date": "20261222",
+      "title": "돌봄 전자기록 전환에 현장 지원",
+      "source": "영국 보건사회복지부",
+      "url": "https://socialcare.blog.gov.uk/2026/12/18/making-digital-work-for-social-care/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261222.html",
+      "category": "시설 운영",
+      "summary": "영국 보건사회복지부는 잉글랜드의 돌봄기관이 NHS England의 요건을 충족하는 디지털 돌봄 기록을 쓰도록 현장 지원을 맡길 기관을 선정했다. 지원에는 일상 업무에 기술을 정착시키는 과정도 들어간다."
+    }
+  ]
+}

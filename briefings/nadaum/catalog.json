@@ -1,0 +1,95 @@
+{
+  "project": "nadaum",
+  "entries": [
+    {
+      "date": "20261226",
+      "title": "경로당이 동네 거실로 바뀐다",
+      "source": "서울특별시",
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=472703",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "지역사회",
+      "summary": "서울, 2030년 경로당 600곳 개방·이음라운지 500곳 목표"
+    },
+    {
+      "date": "20261226",
+      "title": "통기타 취향이 무대가 된다",
+      "source": "브라보마이라이프",
+      "url": "https://m.bravo.etoday.co.kr/view/atc_view.php?varAtcId=20790",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "취향",
+      "summary": "50+ 포크피플, 앱 예선에서 백화점 공연 8팀 결선으로"
+    },
+    {
+      "date": "20261226",
+      "title": "시니어 주택 식당이 동네 살롱으로",
+      "source": "도미 시니어(운영사)",
+      "url": "https://www.dormy-senior.com/event/nakanoegota-20261201/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "라이프스타일",
+      "summary": "도미 나카노에고타, 주민에게 식당 교류공간 개설"
+    },
+    {
+      "date": "20261226",
+      "title": "50+ 동네지도에서 취미를 찾는다",
+      "source": "브라보마이라이프·App Store",
+      "url": "https://bravo.etoday.co.kr/view/atc_view/20757",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "라이프스타일",
+      "summary": "시온, 근처 문화·교육·여가와 소모임 정보 제공"
+    },
+    {
+      "date": "20261226",
+      "title": "선배시민의 기억이 공동연극으로",
+      "source": "한양대 뉴스H",
+      "url": "https://www.newshyu.com/news/articleView.html?idxno=1027371",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "유산",
+      "summary": "한양대와 사근동 복지관, 노년·청년 공동창작 공연"
+    },
+    {
+      "date": "20261226",
+      "title": "50+가 아이에게 이야기를 건넨다",
+      "source": "People’s Association",
+      "url": "https://www.pa.gov.sg/discover-programmes/active-ageing/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "유산",
+      "summary": "StoryBridge, 생활 경험·문화유산을 어린이와 공유"
+    },
+    {
+      "date": "20261226",
+      "title": "세대가 만나는 동네 공간의 시간표",
+      "source": "Buildings / Zhou 등",
+      "url": "https://www.mdpi.com/2075-5309/16/24/5128",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "지역사회",
+      "summary": "자오쭤 핑광지구 연구, 5개 연령대 활동 17~20시 집중"
+    },
+    {
+      "date": "20261226",
+      "title": "수리 기술을 이웃에게 나누는 카페",
+      "source": "Gawler Environment Centre",
+      "url": "https://www.gawlerenvironmentcentre.org.au/event-gawler-repair-cafe/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "자기다움",
+      "summary": "골러 Repair Café, 자원봉사자와 함께 물건을 고친다"
+    },
+    {
+      "date": "20261226",
+      "title": "주민 동아리에 1년 활동 공간을",
+      "source": "평택서부노인복지관",
+      "url": "https://www.sbnoin.net/bbs/board.php?bo_table=sub05_01&page=1&wr_id=1472",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "어울림",
+      "summary": "평택서부노인복지관, 2027년 활동 시간·공간 조율"
+    },
+    {
+      "date": "20261226",
+      "title": "5060도 새로운 친구와 동반자를 찾는다",
+      "source": "더버터",
+      "url": "https://slv.thebutter.org/news/articleView.html?idxno=3506",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261226",
+      "category": "어울림",
+      "summary": "시놀 단체미팅에서 취향·여행·관계에 대한 수요 관찰"
+    }
+  ]
+}

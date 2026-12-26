@@ -1,0 +1,455 @@
+{
+  "project": "seniorcare",
+  "entries": [
+    {
+      "date": "20261226",
+      "title": "한파 위기경보 격상, 야간 난방 점검",
+      "source": "행정안전부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pWise=mMain&pWiseMain=L2",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "한파·시설 안전",
+      "summary": "한파 위기경보가 ‘주의’로 올랐다. 주말 중부 아침은 영하 15도 안팎 전망."
+    },
+    {
+      "date": "20261226",
+      "title": "1월 위탁검사료, 어디로 입금될까",
+      "source": "보건복지부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795342&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "수가·정산",
+      "summary": "내년 1월부터 건보공단이 검사를 맡긴 기관과 검사한 기관에 각각 지급한다."
+    },
+    {
+      "date": "20261226",
+      "title": "내년 주야간보호 평가, 우리 센터도 대상일까",
+      "source": "엔젤시터",
+      "url": "https://www.angelsitter.co.kr/board.view.php?board=bbs3&no=827",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "장기요양·평가",
+      "summary": "내년 재가급여 평가는 2월 1일 시작한다. 지정일과 기관기호를 함께 본다."
+    },
+    {
+      "date": "20261226",
+      "title": "가족이 진료 대신 AI 답변을 내밀 때",
+      "source": "하버드 의대",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "AI·환자 안전",
+      "summary": "가상 환자가 거듭 반박하자 끝까지 안전 기준을 지킨 AI 대화는 17%였다."
+    },
+    {
+      "date": "20261226",
+      "title": "외박한 하루, 두 장부가 왜 다를까",
+      "source": "Sage",
+      "url": "https://www.sage.com/en-us/blog/senior-living-finance-metrics-revpor-ppd-hppd/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "가동률·손익",
+      "summary": "하루당 원가를 비교하려면 외박과 당일 이용을 어떻게 셌는지 확인해야 한다."
+    },
+    {
+      "date": "20261226",
+      "title": "답이 없는 신청서에 요금이 붙었다",
+      "source": "노인돌봄품질안전위원회",
+      "url": "https://www.agedcarequality.gov.au/news-publications/media-releases/commission-takes-action-over-higher-everyday-living-fees",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "추가 비용·동의",
+      "summary": "호주 감독기관은 동의 없는 유료 서비스 자동 가입을 중단하라고 요구했다."
+    },
+    {
+      "date": "20261226",
+      "title": "순회 간호인력 90명, 한 곳에 자리 잡다",
+      "source": "시니어하우징뉴스",
+      "url": "https://seniorhousingnews.com/2026/12/23/9-quotes-that-defined-senior-living-in-2026-set-the-stage-for-2027/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "채용·인력",
+      "summary": "미국 트릴로지는 내부 순회 간호인력 90명을 사업장 상근 직원으로 전환했다."
+    },
+    {
+      "date": "20261226",
+      "title": "식당까지 걷는 길에서 달라진 점",
+      "source": "JAMDA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198263/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "보행·돌봄",
+      "summary": "평창 고령자 추적 연구에서 느린 보행과 이후 장기요양 인정 사이에 연관이 있었다."
+    },
+    {
+      "date": "20261226",
+      "title": "새해 첫날 점심, 12월 식단표에 있다",
+      "source": "KB골든라이프케어",
+      "url": "https://www.kbgoldenlifecare.co.kr/bbs/board.php?bo_table=sub05_1&wr_id=3124",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "급식·가족 안내",
+      "summary": "위례빌리지는 12월 마지막 주 식단표에 1월 3일까지의 식사와 간식을 담았다."
+    },
+    {
+      "date": "20261226",
+      "title": "칠곡 주간보호센터의 12번째 산타",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/amp/view/AKR20261225031800053",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261226",
+      "category": "여가·관계",
+      "summary": "칠곡 주간보호센터 직원들이 12년째 이어 온 성탄 행사에서 조끼를 건넸다."
+    },
+    {
+      "date": "20261225",
+      "title": "차가 도착할 때까지 어디서 기다릴까",
+      "source": "질병관리청",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795298&pWise=mMain&pWiseMain=L5",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "한파·송영",
+      "summary": "질병청은 25일 오후 강추위를 앞두고 고령층의 실내 보온도 당부했다."
+    },
+    {
+      "date": "20261225",
+      "title": "증상이 멎은 조리원, 오늘 출근해도 될까",
+      "source": "질병관리청",
+      "url": "https://www.kdca.go.kr/kdca/2848/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQyJTJGMzEzNjg5JTJGYXJ0Y2xWaWV3LmRvJTNG",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "감염·인력",
+      "summary": "노로바이러스 감염 시 증상이 멎은 뒤에도 최소 48시간 출근 자제를 권고한다."
+    },
+    {
+      "date": "20261225",
+      "title": "새해 진료 안내문, 병원 명단이 맞나",
+      "source": "보건복지부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795291&pWise=mSub&pWiseSub=C3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "평가·진료 연계",
+      "summary": "내년 1월부터 상급종합병원 47곳 지정. 경기북부와 제주는 처음이다."
+    },
+    {
+      "date": "20261225",
+      "title": "비급여 가격 상한, 아직 법안 단계",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224128600530?section=society%2Fwelfare-labor",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "비급여·법안",
+      "summary": "비급여 가격 상한을 두는 법안이 발의됐다. 시행일은 정해지지 않았다."
+    },
+    {
+      "date": "20261225",
+      "title": "요양비 관리가 어려울 때 연결할 곳",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261224036800062?section=local%2Fgangwon%2Findex",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "비용·보호자",
+      "summary": "원주시는 재산관리가 어려운 어르신의 요양비·생활비 지출을 돕는 서비스를 안내했다."
+    },
+    {
+      "date": "20261225",
+      "title": "사전 판매율 79%, 실제 입주율은?",
+      "source": "지글러",
+      "url": "https://www.prnewswire.com/news-releases/ziegler-closes-152-520-000-financing-for-forefront-living-302973891.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "입주·자금",
+      "summary": "댈러스 시니어 주택 증축 사업의 사전 판매율은 넉 달 안에 79%에 이르렀다."
+    },
+    {
+      "date": "20261225",
+      "title": "외출 알림 전화, 첫 직원이 못 받으면",
+      "source": "NEARIZE",
+      "url": "https://prtimes.jp/main/html/rd/p/000000268.000022173.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "기술·안전",
+      "summary": "일본 업체는 태그 신호가 끊기면 등록 전화로 알리는 서비스를 소개했다."
+    },
+    {
+      "date": "20261225",
+      "title": "성탄 특식 외에 고를 메뉴가 있나",
+      "source": "레스터대학병원 NHS",
+      "url": "https://www.uhleicester.nhs.uk/news/meet-the-hospital-catering-teams-bringing-christmas-cheer-to-patients/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "식사·선택",
+      "summary": "레스터 지역 병원 세 곳은 성탄 메뉴 외에 환자가 고를 다른 음식도 준비했다."
+    },
+    {
+      "date": "20261225",
+      "title": "외식이 힘들어진 가족을 식탁에 초대하다",
+      "source": "센트럴 라디오",
+      "url": "https://www.central.radio/news/east-lancashire-news/annual-care-home-christmas-dinner-gives-residents-precious-time-with-loved-ones/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "가족·면회",
+      "summary": "영국 우들랜즈는 입소자 가족을 초대하는 성탄 식사를 10년 넘게 이어 왔다."
+    },
+    {
+      "date": "20261225",
+      "title": "오래 응원한 축구팀이 만든 점심 약속",
+      "source": "아임저스트브라이턴",
+      "url": "https://www.imjustbrighton.co.uk/brighton-news/partridge-house-bevendean-albion-fans-amex-christmas-lunch-2026",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261225",
+      "category": "여가·관계",
+      "summary": "영국 요양시설 입소자들이 축구장 점심 행사에서 같은 팀을 응원하는 팬을 만났다."
+    },
+    {
+      "date": "20261224",
+      "title": "오늘 저녁 6시, 대피를 도울 사람은",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223032400530?section=society%2Fall",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "연휴·안전",
+      "summary": "소방당국의 성탄절 특별경계근무는 24일 18시부터 28일 9시까지다."
+    },
+    {
+      "date": "20261224",
+      "title": "빈 침대와 오늘 모실 수 있는 침대",
+      "source": "보건사회복지부",
+      "url": "https://www.gov.uk/government/statistics/adult-social-care-provider-statistics-england-quarterly-update-to-november-2026/adult-social-care-provider-statistics-england-quarterly-update-to-november-2026",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "가동률·매출",
+      "summary": "잉글랜드 돌봄시설 전체 침대의 3.0%는 비어도 당일 입소가 어려웠다."
+    },
+    {
+      "date": "20261224",
+      "title": "퇴원하는 날, 첫날밤은 어디서 보낼까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261223036300530?section=local%2Fall",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "퇴원·돌봄",
+      "summary": "광산구는 퇴원 직후 거처가 없는 의료급여 수급자에게 임시 거처를 제공했다."
+    },
+    {
+      "date": "20261224",
+      "title": "요양병원 호스피스 수가, 어디서 확인하나",
+      "source": "건강보험심사평가원",
+      "url": "https://www.hira.or.kr/rc/drug/insuadtcrtr/bbsView.do?brdBltNo=53260&brdScnBltNo=4&pgmid=HIRAA030069000400",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "수가·청구",
+      "summary": "심평원은 요양병원 호스피스 시범수가를 건보공단에 확인하도록 안내했다."
+    },
+    {
+      "date": "20261224",
+      "title": "울주군, 근속 2년부터 돌봄활동수당",
+      "source": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921174",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "인력·보상",
+      "summary": "울주군은 내년 1월부터 근속 24~35개월 종사자에게도 월 3만 원을 준다."
+    },
+    {
+      "date": "20261224",
+      "title": "심평원, MRI 이력 실시간 제공 계획",
+      "source": "청년의사",
+      "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045757",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "심사·기술",
+      "summary": "심평원은 2027년 계획에 MRI 이력 실시간 제공과 급여기준 공개를 담았다."
+    },
+    {
+      "date": "20261224",
+      "title": "입주 문의 전화, 본인이 직접 걸었다",
+      "source": "LIFULL senior",
+      "url": "https://prtimes.jp/main/html/rd/p/000000984.000033058.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "입주·상담",
+      "summary": "일본 라이풀의 65세 이상 자립형 입주 상담 중 59.3%는 본인이 문의했다."
+    },
+    {
+      "date": "20261224",
+      "title": "같은 아침 메뉴를 네 가지 형태로",
+      "source": "베네세스타일케어그룹",
+      "url": "https://prtimes.jp/main/html/rd/p/000000062.000160719.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "급식·인력",
+      "summary": "일본 베네세팔레트가 같은 아침 메뉴를 삼킴 기능에 맞춰 네 형태로 공급한다."
+    },
+    {
+      "date": "20261224",
+      "title": "산책할지 묻는 시간도 바꿔 보자",
+      "source": "더컨버세이션",
+      "url": "https://theconversation.com/five-ways-to-make-people-living-with-dementia-comfortable-at-christmas-298282",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "치매·가족",
+      "summary": "영국 전문가는 식후 산책을 식사가 끝날 무렵 제안하는 예를 들었다."
+    },
+    {
+      "date": "20261224",
+      "title": "이웃의 선물을 직접 고른 입소자들",
+      "source": "사우스리즈라이프",
+      "url": "https://southleedslife.com/middleton-care-home-spreads-christmas-cheer-by-giving-back-to-community/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261224",
+      "category": "여가·관계",
+      "summary": "영국 리즈의 요양시설 입소자들이 이웃의 희망 목록을 보고 선물을 준비했다."
+    },
+    {
+      "date": "20261223",
+      "title": "스프링클러 설치 내역, 바로 찾을 수 있나",
+      "source": "소방청",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978475&pWise=main&pWiseMain=L1",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "소방·안전",
+      "summary": "소방청이 병원급 의료기관의 소급설치 기한을 12월 31일로 안내했다."
+    },
+    {
+      "date": "20261223",
+      "title": "장기요양보험료율과 이용료는 다르다",
+      "source": "보건복지부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794935&pWise=main&pWiseMain=L3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "보험·상담",
+      "summary": "2027년 1월분부터 소득 대비 장기요양보험료율은 0.9994%다."
+    },
+    {
+      "date": "20261223",
+      "title": "환자가 바라는 돌봄, 언제 물을까",
+      "source": "보건복지부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795029&pWise=sub&pWiseSub=C1",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "의료·상담",
+      "summary": "국가생명윤리심의위가 환자와 의료진의 사전돌봄계획 도입 검토를 권고했다."
+    },
+    {
+      "date": "20261223",
+      "title": "위탁 연장 뒤 새해 첫 등원은 언제일까",
+      "source": "연합시민의소리",
+      "url": "https://cunews.net/detail.php?number=174856&thread=22r12r03",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "위탁·운영",
+      "summary": "인천 서해구가 국제성모병원과 주간보호센터 위탁을 2년 연장했다."
+    },
+    {
+      "date": "20261223",
+      "title": "AI가 아낀 시간, 어르신께 돌아갔나",
+      "source": "후생노동성",
+      "url": "https://www.mhlw.go.jp/content/12300000/001784307.pdf#page=10",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "기술·인력",
+      "summary": "일본 심의보고서는 기술과 업무 분담으로 번 시간을 직접 돌봄에 쓰도록 제안했다."
+    },
+    {
+      "date": "20261223",
+      "title": "입주 목표, 이전 단지 실적으로 설명되나",
+      "source": "시니어하우징뉴스",
+      "url": "https://seniorhousingnews.com/2026/12/21/how-lenders-operators-work-together-to-find-funding-for-new-projects/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "가동률·투자",
+      "summary": "미국 대출기관은 운영사의 입주 실적과 주변 시세보다 높은 가격의 근거를 본다."
+    },
+    {
+      "date": "20261223",
+      "title": "김장 사진 한 장에 어떤 일이 담겼나",
+      "source": "한국사회복지저널",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3079424",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "활동·가족",
+      "summary": "군위군 치매환자쉼터가 재배부터 김장까지 담은 영상을 가족과 함께 봤다."
+    },
+    {
+      "date": "20261223",
+      "title": "같은 노래를 아는 이웃을 초대했다",
+      "source": "케어 UK",
+      "url": "https://www.careuk.com/news/2026/12/crowborough-care-home-welcomes-special-guests-for-christmas-event",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "여가·관계",
+      "summary": "영국 요양시설이 이웃 시설 세 곳의 입소자와 퇴역 군인을 초대해 함께 노래했다."
+    },
+    {
+      "date": "20261223",
+      "title": "첫술을 뜨기 전, 음식이 먹음직스러운가",
+      "source": "시니어하우징뉴스",
+      "url": "https://seniorhousingnews.com/2026/12/18/survey-75-of-assisted-living-residents-dont-always-get-the-care-they-need/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "식사·품질",
+      "summary": "미국 입주자 62명 중 34%는 음식이 먹음직스러운 경우가 드물거나 없다고 답했다."
+    },
+    {
+      "date": "20261223",
+      "title": "연휴 중 호흡기 증상, 누가 보고받나",
+      "source": "영국 보건안보청",
+      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-17-december-2026-week-51",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261223",
+      "category": "감염·인계",
+      "summary": "잉글랜드 돌봄시설의 12월 7~13일 급성 호흡기 감염 보고는 332건이었다."
+    },
+    {
+      "date": "20261222",
+      "title": "식재료비, 단가와 횟수가 보이나",
+      "source": "보건복지부",
+      "url": "https://www.nhis.or.kr/lm/lmxsrv/data/ogLmPpView.do?seqn=89486",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "비용·제도",
+      "summary": "비급여 산정 내역을 구체화하는 개정안. 12월 23일 의견 마감."
+    },
+    {
+      "date": "20261222",
+      "title": "내년엔 간병비가 줄어드나요?",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612211328529949",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "간병·상담",
+      "summary": "2027년 상반기 335곳을 목표로 한 간병 급여화 시범사업안."
+    },
+    {
+      "date": "20261222",
+      "title": "함께 먹는 점심, 얼마나 달랐나",
+      "source": "로열프리런던",
+      "url": "https://www.royalfree.nhs.uk/news/small-changes-making-big-difference-dementia-care",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "식사·생활",
+      "summary": "영국 병동 환자 40명 평가에서 함께 먹을 때 한 끼 평균 71kcal 더 섭취."
+    },
+    {
+      "date": "20261222",
+      "title": "비대면진료 뒤 약은 누가 받을까",
+      "source": "보건복지부",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978400",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "의료 연계",
+      "summary": "12월 24일 시행. 장기요양수급자 등은 약국 밖 대면 수령 가능."
+    },
+    {
+      "date": "20261222",
+      "title": "1월 근무표, 원하는 날 쉴 수 있나",
+      "source": "플러스피벗",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000134020.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "인력·근무표",
+      "summary": "일본 돌봄직 508명 중 53%가 장기 근속 조건으로 희망 휴무를 꼽았다."
+    },
+    {
+      "date": "20261222",
+      "title": "입주 안내가와 계약가의 차이",
+      "source": "NIC",
+      "url": "https://www.nic.org/blog/3q2026-actual-rate-trends-memory-care-rate-growth-slows-and-the-discount-widens/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "가격·수익",
+      "summary": "미국 자립생활형 주택의 9월 신규 입주 요금은 제시가보다 10.8% 낮았다."
+    },
+    {
+      "date": "20261222",
+      "title": "송영차가 비는 시간, 누가 쓸까",
+      "source": "다이하쓰",
+      "url": "https://www.daihatsu.com/jp/news/2026/20261215-1.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "송영·운영",
+      "summary": "일본 야스시의 지역 협회가 11곳 송영을 맡고 낮에는 장보기를 돕는다."
+    },
+    {
+      "date": "20261222",
+      "title": "돌봄이 더 필요해져도 같은 건물에서",
+      "source": "BINJE",
+      "url": "https://binje.com/sectors/real-estate/benchmark-and-national-development-open-86-unit-senior-living-community-in-scotch-plains/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "주거·사업",
+      "summary": "미국 뉴저지 한 건물에 생활지원형 63가구와 인지 돌봄형 23가구 배치."
+    },
+    {
+      "date": "20261222",
+      "title": "퇴원 뒤 집에서 가장 힘든 동작",
+      "source": "보건복지부",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156792515",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "퇴원·재가",
+      "summary": "재택의료센터 62곳이 장기요양 재택자립훈련 시범사업에 선정됐다."
+    },
+    {
+      "date": "20261222",
+      "title": "카드를 받고, 답장을 건넨 날",
+      "source": "케어 UK",
+      "url": "https://www.careuk.com/news/2026/12/uxbridge-care-home-residents-spread-christmas-cheer-with-card-exchange",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261222",
+      "category": "관계·여가",
+      "summary": "영국 요양시설 입소자와 인근 학생이 직접 만든 성탄 카드를 교환했다."
+    }
+  ]
+}
