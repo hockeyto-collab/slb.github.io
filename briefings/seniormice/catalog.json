@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20261227",
+      "title": "도쿄 Re라이프페스, 두 사람의 참여 설계",
+      "summary": "2월 22~23일 도쿄 국제포럼. 무대 추첨 1월 31일까지.",
+      "source": "아사히신문",
+      "category": "해외 / 시니어 문화전시",
+      "url": "https://www.asahi.com/ads/relifefes/2027/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "부산 남포역, 코리아그랜드세일 지역 체험",
+      "summary": "12월 23일~2월 13일. 쿠폰, 체험, 지역 콘텐츠 팝업.",
+      "source": "비짓부산",
+      "category": "부산·기타 국내 / 관광 판촉",
+      "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6544&menuCd=DOM_000000204019000000",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "진주실크박물관, 가족 공예를 전시와 연결",
+      "summary": "12월 25~27일 특별 공예, 실크 홀리데이는 1월 3일까지.",
+      "source": "경남진",
+      "category": "경남 / 문화 체험",
+      "url": "https://gyeongnamzine.com/12753",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "봉화 산타마을, 지역 상인이 만드는 겨울 시장",
+      "summary": "12월 19일~2월 14일. 1월부터 주말 산타마켓 예정.",
+      "source": "경북청년농부포털",
+      "category": "경북 / 지역 관광",
+      "url": "https://www.gbyfarmer.kr/pages/sub.htm?mode=view&mv_data=aWR4PTE5MjIzJnN0YXJ0UGFnZT0mbGlzdE5vPSZ0YWJsZT1jc19iYnNfZGF0YSZjb2RlPW5vdGljZTAwNiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPQ%3D%3D%7C%7C&nav_code=yfa1624608113",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "대구 스포츠·레저·골프산업 박람회",
+      "summary": "1월 7~10일 엑스코. 부산 행사 5월 26~29일 안내.",
+      "source": "동아전람",
+      "category": "대구·부산 / 레저산업 전시",
+      "url": "https://dong-afairs.co.kr/sub_introduction/fair2.php?p_idx=317",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "울산 눈꽃축제, 상권과 공연을 한 거리에서",
+      "summary": "12월 24~27일 무료. 시장, 합창, 거리 공연 연계.",
+      "source": "축제 공식 홈페이지",
+      "category": "울산 / 도심 축제",
+      "url": "https://ulsansnow.com/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "서울 호텔페어, 숙박 운영 솔루션 한자리에",
+      "summary": "1월 20~22일 코엑스 D홀. 사전등록 무료.",
+      "source": "코엑스",
+      "category": "서울 / 숙박산업 전시",
+      "url": "https://www.coex.co.kr/exhibitions/2027-%ED%98%B8%ED%85%94%ED%8E%98%EC%96%B4/?list_type=LIST&search_end_date=2027.02.06&search_start_date=2026.02.06&var_page=32",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "교육박람회, 평생·직업교육도 전시",
+      "summary": "1월 27~29일 코엑스. 사전등록 1월 25일 오후 6시.",
+      "source": "코엑스",
+      "category": "서울 / 교육산업 전시",
+      "url": "https://www.coex.co.kr/exhibitions/2027-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EA%B5%90%EC%9C%A1%EB%B0%95%EB%9E%8C%ED%9A%8C/?list_type=LIST&search_end_date=2028.06.01&search_start_date=2026.11.19&var_page=6",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "경주 HICO, 지역 특산품과 건강 박람회",
+      "summary": "12월 31일~1월 4일 공식 행사 달력 등록.",
+      "source": "경주화백컨벤션센터",
+      "category": "경북 / 건강·지역전시",
+      "url": "https://hico.or.kr/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "온천천 빛축제, 시민 참여형 저녁 산책",
+      "summary": "12월 18일~2월 10일. 조명 전시·시민 참여 프로그램.",
+      "source": "비짓부산",
+      "category": "부산 / 도시문화 관광",
+      "url": "https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6523&menuCd=DOM_000000204019000000",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261227"
+    },
+    {
       "date": "20261226",
       "title": "경남 K-거상 관광, 해설사 기획 상품 4종",
       "source": "CBS노컷뉴스",
