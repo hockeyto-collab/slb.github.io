@@ -1,0 +1,133 @@
+#!/usr/bin/env python3
+"""Render a shareable, public-only daily editorial issue. Never input private reports."""
+import argparse, datetime, html, json, re
+from pathlib import Path
+from urllib.parse import urlparse
+from PIL import Image, ImageDraw, ImageFont
+
+BASE="https://seniorlifebusiness.vercel.app"
+CONTACT=BASE+"/contact.html"
+FONTROOT=Path("/usr/share/fonts/opentype/noto")
+def font(size,bold=False):
+    return ImageFont.truetype(str(FONTROOT/("NotoSansCJK-Bold.ttc" if bold else "NotoSansCJK-Regular.ttc")),size,index=1)
+def esc(s): return html.escape(str(s or ""),quote=True)
+def clean(s): return re.sub(r"\s+"," ",str(s or "")).strip()
+def public_url(s):
+    s=clean(s)
+    if not s:return ""
+    u=urlparse(s)
+    if u.scheme not in ("https","http") or not u.netloc or u.username or u.password or "senior-projects.hockeychoi.chatgpt.site" in u.netloc or "carebridge-notes.hockeychoi.chatgpt.site" in u.netloc:raise ValueError("Non-public source URL")
+    return s
+def link(url,label,cls="",new=False):
+    if not url:return ""
+    return f'<a class="{cls}" href="{esc(url)}"'+(' target="_blank" rel="noopener noreferrer"' if new else '')+f'>{esc(label)}</a>'
+def date_labels(ymd):
+    d=datetime.datetime.strptime(ymd,"%Y%m%d").date()
+    return d.isoformat(),f"{d.year}. {d.month:02d}. {d.day:02d}"
+def normalized(data):
+    if data.get("public_editorial") is not True:raise ValueError("Only explicitly curated public_editorial=true inputs may be rendered")
+    if not re.fullmatch(r"\d{8}",str(data.get("date",""))):raise ValueError("date must be YYYYMMDD")
+    date_labels(data["date"])
+    result={"public_editorial":True,"date":data["date"],"question":clean(data.get("question")),"lead":clean(data.get("lead")),"items":[]}
+    if data.get("issue") is not None:result["issue"]=int(data["issue"])
+    if not 1<=len(data.get("items",[]))<=20:raise ValueError("1–20 verified public editorial items required")
+    for item in data["items"]:
+        x={k:clean(item.get(k)) for k in ("title","summary","detail","insight","source","date","category")}
+        x["url"]=public_url(item.get("url"))
+        if not x["title"] or not x["source"] or not x["url"]:raise ValueError("Title, public source and direct URL required")
+        if x["detail"]==x["summary"]:x["detail"]=""
+        result["items"].append(x)
+    return result
+def meta(title,description,url,image=None,noindex=False):
+    tag=f'<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{esc(description)}"><meta name="robots" content="{"noindex,follow" if noindex else "index,follow"}"><title>{esc(title)}</title>'
+    tag+=f'<link rel="canonical" href="{esc(url)}"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(url)}">'
+    if image:tag+=f'<meta property="og:image" content="{esc(image)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image">'
+    return tag
+def prompt_share(url,title):
+    return f'<button class="button primary" data-copy="{esc(url)}" type="button">공유 링크 복사</button><button class="button" data-share="{esc(url)}" data-title="{esc(title)}" type="button">카톡·문자 공유</button>'
+def wrap_head(brand,hub="../index.html"):
+    return f'<header class="mast"><div class="frame"><a class="wordmark" href="{hub}">{esc(brand)}</a><a href="{hub}">전체 웹진 보기</a></div></header>'
+def fit(draw,s,maxw,n=44,minsize=29,bold=True):
+    s=clean(s)
+    while n>minsize and draw.textlength(s,font=font(n,bold))>maxw:n-=1
+    f=font(n,bold)
+    if draw.textlength(s,font=f)>maxw:
+        while s and draw.textlength(s+"…",font=f)>maxw:s=s[:-1]
+        s+="…"
+    return s,f
+def artwork(out,config,data,dtlabel):
+    w,h=1200,630; ink="#18324A";theme=config["color"];img=Image.new("RGB",(w,h),"#F7F9FA");d=ImageDraw.Draw(img)
+    d.rectangle((0,0,1200,142),fill=theme)
+    d.text((60,23),config["brand"],font=font(23,True),fill="#FFFFFF")
+    date=dtlabel.replace(" ","");datefont=font(24,True);d.text((1140-d.textlength(date,font=datefont),26),date,font=datefont,fill="#FFFFFF")
+    titlef,ft=fit(d,config["name"],1080,47,38);d.text((57,58),titlef,font=ft,fill="white")
+    d.text((58,166),"DAILY BRIEFING  /  오늘의 핵심 뉴스",font=font(24,True),fill=theme)
+    top=data["items"][:3]
+    for i,x in enumerate(top):
+        y=214+i*114
+        d.rounded_rectangle((54,y,1146,y+95),radius=10,fill="#FFFFFF",outline="#DDE5EB",width=2)
+        d.rounded_rectangle((69,y+19,124,y+74),radius=10,fill=theme)
+        label=f"{i+1:02d}";f=font(28,True);d.text((96-d.textlength(label,font=f)/2,y+26),label,font=f,fill="white")
+        txt,f=fit(d,x["title"],980,41,32);d.text((144,y+11),txt,font=f,fill=ink)
+        sub=x.get("summary") or x.get("source");sub,f=fit(d,sub,970,23,19,False);d.text((145,y+59),sub,font=f,fill="#52687B")
+    d.rectangle((0,573,1200,630),fill="#E8EEF1")
+    d.text((56,585),f"{len(data['items'])}개 소식 · 원문 링크 · 웹진에서 바로 읽기",font=font(23,True),fill=theme)
+    end="DAILY  WEBZINE";f=font(20,True);d.text((1144-d.textlength(end,font=f),588),end,font=f,fill="#63798D")
+    img.save(out,"JPEG",quality=86,optimize=True,subsampling=0)
+def source_line(x):
+    info=x["source"]+(" · "+x["date"] if x["date"] and x["date"] not in x["source"] else "")
+    return f'<div class="source">{esc(info)} · {link(x["url"],"출처 원문",new=True)}</div>'
+def story(x,i,top=True):
+    marker=f'<span class="n">{i:02d}</span>'
+    p=f'<p>{esc(x["summary"])}</p>' if x["summary"] else ""
+    if x["detail"]:p+=f'<p>{esc(x["detail"])}</p>'
+    if x["insight"]:p+=f'<p class="insight"><b>현장 관점</b> · {esc(x["insight"])}</p>'
+    p+=source_line(x)
+    if top:return f'<article class="story"><div class="storytop">{marker}<div><h3>{esc(x["title"])}</h3></div></div>{p}</article>'
+    return f'<details><summary>{marker}{esc(x["title"])}</summary>{p}</details>'
+def render(root,slug,data):
+    config=json.loads((root/"briefings/projects.json").read_text())[slug]
+    x=normalized(data);date=x["date"];hyph,dtlabel=date_labels(date);fmt={"date":date,"hyphen":hyph,"issue":x.get("issue",0)};name=config["name"]
+    p=root/"briefings"/slug;p.mkdir(parents=True,exist_ok=True)
+    url=f"{BASE}/briefings/{slug}/{date}.html";img=f"{BASE}/briefings/{slug}/{date}.jpg"
+    full=(config.get("full") or "").format(**fmt);pdf=(config.get("pdf") or "").format(**fmt)
+    if slug=="trustacademy" and not x.get("issue"):raise ValueError("Trust issue number required")
+    contact=config.get("contact") or CONTACT
+    ogtitle=f"{name} · {dtlabel} 데일리 웹진"
+    desc=" / ".join(z["title"] for z in x["items"][:3])
+    artwork(p/f"{date}.jpg",config,x,dtlabel)
+    (p/f"{date}.json").write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
+    body='<!doctype html><html lang="ko"><head>'+meta(ogtitle,desc,url,img,config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=1"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'
+    body+=wrap_head(config["brand"])+f'<main class="frame"><article class="issue"><header class="issue-head"><p class="eyebrow">{esc(name)} · DAILY BRIEFING</p><time class="date" datetime="{hyph}">{dtlabel} 발행</time><h1>{esc(x["question"] or x["items"][0]["title"])}</h1><p class="lead">{esc(x["lead"] or config["label"])}</p><div class="actions">{prompt_share(url,ogtitle)}<a class="button" href="{date}.jpg" download>이미지 저장</a></div><p class="status" aria-live="polite" role="status"></p></header>'
+    body+='<section class="section"><p class="eyebrow">30초 핵심 요약</p><h2>오늘의 핵심 '+str(min(3,len(x["items"])))+'</h2><div class="stories">'+''.join(story(z,i+1) for i,z in enumerate(x["items"][:3]))+'</div></section>'
+    if len(x["items"])>3:body+=f'<section class="section"><p class="eyebrow">3분 더 읽기</p><h2>이어 읽을 {len(x["items"])-3}개 소식</h2>'+''.join(story(z,i+4,False) for i,z in enumerate(x["items"][3:]))+'</section>'
+    body+='<section class="section conclusion"><h2>더 읽고, 함께 생각하기</h2><p>'+esc("공개 기사와 공식 자료를 바탕으로 독자용으로 편집했습니다." if config.get("public_teaser") else "자료의 전체 내용과 이전 호도 확인할 수 있습니다.")+'</p><div class="actions">'+link(contact,config["cta"],"button primary")+link(full,"전체 리포트 보기","button")+link(pdf,"PDF 저장","button")+link("index.html","지난 호","button")+'</div></section><footer class="footer">'+esc(config["brand"])+f' | {dtlabel} 발행 · 각 기사 출처 표시 · 외부 링크는 원문으로 이어집니다.</footer></article></main></body></html>'
+    (p/f"{date}.html").write_text(body,encoding="utf8")
+    manifest=p/"manifest.json"
+    prev=json.loads(manifest.read_text()) if manifest.exists() else []
+    record={"date":date,"title":x["question"] or x["items"][0]["title"],"count":len(x["items"]),"url":url,"image":img}
+    records=sorted([r for r in prev if r["date"]!=date]+[record],key=lambda r:r["date"],reverse=True)
+    manifest.write_text(json.dumps(records,ensure_ascii=False,indent=2)+"\n")
+    archive_title=f"{name} · 데일리 웹진"
+    archive_url=f"{BASE}/briefings/{slug}/index.html"
+    archive='<!doctype html><html lang="ko"><head>'+meta(archive_title,config["label"],archive_url,records[0]["image"],config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=1"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'+wrap_head(config["brand"])+'<main class="frame hub"><p class="eyebrow">DAILY WEBZINE</p><h1>'+esc(name)+'</h1><p class="sub">'+esc(config["label"])+'</p><div class="archive"><h2>날짜별 브리핑</h2><ul>'
+    for r in records:archive+=f'<li><time datetime="{date_labels(r["date"])[0]}">{date_labels(r["date"])[1]}</time><a href="{r["date"]}.html">{esc(r["title"])}</a> · {r["count"]}건</li>'
+    archive+='</ul></div></main></body></html>';(p/"index.html").write_text(archive)
+    return record
+def hub(root):
+    configs=json.loads((root/"briefings/projects.json").read_text());url=BASE+"/briefings/"
+    doc='<!doctype html><html lang="ko"><head>'+meta("프로젝트별 데일리 웹진 | 시니어라이프비즈니스","매일 발행하는 분야별 뉴스와 사례. 카톡·문자 공유용 링크를 바로 복사하세요.",url)+'<link rel="stylesheet" href="style.css?v=1"><script defer src="share.js?v=1"></script></head><body style="--theme:#244B69"><header class="mast"><div class="frame"><a class="wordmark" href="../index.html#senior-projects">시니어라이프비즈니스</a><a href="../index.html#senior-projects">홈페이지 프로젝트</a></div></header><main class="frame hub"><p class="eyebrow">PROJECT DAILY WEBZINE</p><h1>분야별 데일리 웹진</h1><p class="sub">매일 업데이트되는 현장 소식, 고객에게 링크 하나로 공유하세요. 각 웹진은 다운로드 없이 바로 읽을 수 있습니다.</p><div class="group-label">시니어 비즈니스 · 라이프스타일</div><div class="grid">'
+    for slug,c in configs.items():
+        if slug=="carebridge-management":doc+='</div><div class="group-label">케어브릿지 · 청소관리 3종</div><div class="grid">'
+        p=root/"briefings"/slug/"manifest.json"
+        latest=json.loads(p.read_text())[0] if p.exists() else None
+        a=f'{slug}/index.html';fallback=latest["url"] if latest else a
+        img=latest["image"] if latest else ""
+        label=f'{date_labels(latest["date"])[1]} · {latest["count"]}건' if latest else "준비 중"
+        doc+=f'<article class="card" data-project="{slug}" style="--theme:{c["color"]}"><a class="cardimg" href="{esc(fallback)}" data-today><img width="1200" height="630" loading="lazy" src="{esc(img)}" alt="{esc(c["name"])} 오늘의 공유용 썸네일"></a><div class="cardbody"><h2>{esc(c["name"])}</h2><p data-label>{esc(label)}</p><p>{esc(c["label"])}</p><div class="actions"><a class="button primary" data-today href="{esc(fallback)}">오늘 웹진</a><button class="button" data-copy="{esc(fallback)}">링크 복사</button><a class="button" href="{a}">지난 호</a></div><p class="status" role="status"></p></div></article>'
+    doc+='</div><p class="note">비공개 프로젝트는 공개 기사 기반 독자용 세션만 제공합니다. 내부 회원·업무 자료는 기존 보호된 자료실에 유지됩니다.</p><p><a class="button" href="../daily.html">전체 시니어라이프 비즈니스 체크</a></p></main><script defer src="hub.js?v=1"></script></body></html>'
+    (root/"briefings/index.html").write_text(doc)
+if __name__=="__main__":
+    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
+    if a.hub:hub(a.root)
+    else:print(json.dumps(render(a.root,a.project,json.loads(a.input.read_text())),ensure_ascii=False))

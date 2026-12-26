@@ -1,0 +1,15 @@
+{
+ "nadaum":{"name":"나다움세권","label":"취향 · 지역사회 · 라이프스타일","brand":"시니어라이프비즈니스","color":"#266A57","full":"https://seniorlifebusiness.vercel.app/nadaum.html?date={date}","pdf":"https://seniorlifebusiness.vercel.app/nadaum/{date}.pdf","cta":"지역사회·생활권 프로젝트 협업 문의"},
+ "agetech":{"name":"에이지테크","label":"제품 · 기술 · 돌봄 혁신","brand":"시니어라이프비즈니스","color":"#236D89","full":"https://seniorlifebusiness.vercel.app/agetech-{date}.html","pdf":"https://seniorlifebusiness.vercel.app/agetech/{date}.pdf","cta":"에이지테크 신사업·교육 문의"},
+ "seniorfinance":{"name":"시니어 금융","label":"노후 자산 · 금융 서비스","brand":"시니어라이프비즈니스","color":"#33558C","full":"https://seniorlifebusiness.vercel.app/seniorfinance.html?date={date}","pdf":"https://seniorlifebusiness.vercel.app/seniorfinance/{date}.pdf","cta":"시니어 금융 교육·컨설팅 문의"},
+ "seniorcare":{"name":"시니어케어","label":"시설 경영 · 현장 · 서비스","brand":"시니어라이프비즈니스","color":"#20736E","full":"https://seniorlifebusiness.vercel.app/seniorcare.html?date={date}","pdf":"https://seniorlifebusiness.vercel.app/seniorcare/{date}.pdf","cta":"케어시설 경영·교육 문의"},
+ "welldying":{"name":"웰다잉","label":"돌봄 · 관계 · 삶의 마무리","brand":"시니어라이프비즈니스","color":"#787048","full":"https://seniorlifebusiness.vercel.app/welldying-{date}.html","pdf":"https://seniorlifebusiness.vercel.app/welldying/{date}/brief.pdf","cta":"웰다잉 프로그램·강연 문의"},
+ "trustacademy":{"name":"신탁 아카데미","label":"자산관리 · 신탁 · 유산","brand":"시니어라이프비즈니스","color":"#806446","full":"https://seniorlifebusiness.vercel.app/trustacademy.html?issue={issue}","cta":"신탁·시니어 레거시 교육 문의"},
+ "seniormice":{"name":"시니어MICE","label":"행사 · 관광 · 지역 경제","brand":"시니어라이프비즈니스","color":"#475984","full":"https://seniorlifebusiness.vercel.app/seniormice.html?date={date}","pdf":"https://seniorlifebusiness.vercel.app/seniormice/{date}.pdf","cta":"시니어MICE 행사·기획 컨설팅 문의"},
+ "dear-senior":{"name":"디어시니어","label":"기록 · 공감 · 전승","brand":"Dear Senior","color":"#326C60","full":"https://hockeyto-collab.github.io/dear-senior/?date={date}#research","cta":"내 이야기 쓰기","contact":"https://hockeyto-collab.github.io/dear-senior/#join"},
+ "community":{"name":"지역사회","label":"주민 활동 · 공모 · 지역 혁신","brand":"시니어라이프비즈니스","color":"#567344","public_teaser":true,"cta":"지역사회 프로젝트 협업·교육 문의"},
+ "playpark":{"name":"플레이파크","label":"파크골프 · 구장 · 대회 · 문화","brand":"PLAYPARK","color":"#267446","full":"https://hockeyto-collab.github.io/playpark/news-{hyphen}.html","contact":"https://playpark.app/magazine/vol01/","cta":"플레이파크 공개 e매거진","public_teaser":true},
+ "carebridge-management":{"name":"케어브릿지 경영 브리핑","label":"시설관리 · MRO · 시장 동향","brand":"CAREBRIDGE","color":"#244F78","contact":"https://carebridge.hockeychoi.chatgpt.site/","cta":"기업 시설관리·MRO 협업 문의","public_teaser":true},
+ "carebridge-cleaning":{"name":"케어브릿지 청소 브리핑","label":"거주청소 · 청소 플랫폼","brand":"CAREBRIDGE","color":"#227D80","contact":"https://carebridge.hockeychoi.chatgpt.site/","cta":"청소·시설관리 상담","public_teaser":true},
+ "carebridge-blog":{"name":"케어브릿지 생활관리 가이드","label":"블로그 편집실 · 고객용 생활 팁","brand":"CAREBRIDGE","color":"#496A96","contact":"https://carebridge.hockeychoi.chatgpt.site/","cta":"청소·집수리 상담","public_teaser":true}
+}
