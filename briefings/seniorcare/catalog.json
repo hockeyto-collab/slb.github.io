@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20261227",
+      "title": "월요일 첫차, 언덕길은 누가 확인하나",
+      "summary": "27일 오후부터 28일 아침까지 중부지방에 많은 눈이 오는 곳이 있겠다.",
+      "source": "기상청",
+      "category": "송영·안전",
+      "url": "https://www.weather.go.kr/w/repositary/xml/wrn/pdf/fax_wcmt_202612270440_108_131.pdf",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "당직실에서도 처방 전 DUR 확인되나",
+      "summary": "24일부터 의사·치과의사는 의료용 마약류 처방·직접 조제 전 DUR 확인 의무.",
+      "source": "보건복지부",
+      "category": "환자안전·제도",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795128&pWise=main&pWiseMain=T1_1&pWiseMinistry=ministryNews&repCode=A00012",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "비대면진료 자격, 누가 조회하나",
+      "summary": "환자가 동의하면 병·의원과 약국이 장기요양 수급 여부 등을 조회할 수 있다.",
+      "source": "이투데이",
+      "category": "보호자 상담·의료 연계",
+      "url": "https://www.etoday.co.kr/news/view/2665291?trc=right_categori_news_estudio",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "의료급여 일반식, 한 끼 580원 인상 의결",
+      "summary": "내년 1월 1일 의료급여 입원 일반식 수가가 4,810원으로 오를 예정이다.",
+      "source": "보건복지부",
+      "category": "수가·급식",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156794008&pWise=mSub&pWiseSub=C5",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "도봉구 요양시설 6곳에 환기설비 10대",
+      "summary": "도봉구는 소규모 요양시설 6곳에 공기질을 실시간으로 보는 설비를 지원했다.",
+      "source": "산경일보",
+      "category": "시설관리·기술",
+      "url": "https://sankyungilbo.com/news/articleView.html?idxno=544916",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "일본, 돌봄 인력 승급 절차를 가산 요건으로",
+      "summary": "일본은 재택 돌봄계획 지원기관의 처우개선 가산에 승급 절차를 반영할 계획이다.",
+      "source": "개호뉴스 Joint",
+      "category": "인력·보상",
+      "url": "https://www.joint-kaigo.com/articles/51568/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "입주율이 올랐나, 비교 대상부터 보자",
+      "summary": "11월 입주율은 전년 동월 대비 전체 0.8%p 상승, 동일 시설 0.1%p 하락.",
+      "source": "브룩데일",
+      "category": "가동률·경영",
+      "url": "https://brookdaleinvestors.com/news/news-details/2026/Brookdale-Reports-November-2026-Occupancy/default.aspx",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "AI 상담 뒤 같은 말을 또 해야 할까",
+      "summary": "영국 한 도시는 음성 AI가 받은 돌봄 문의를 요약해 상담원에게 넘길 계획이다.",
+      "source": "스토크온트렌트시",
+      "category": "상담·기술",
+      "url": "https://www.stoke.gov.uk/news/article/2226/new_ai_technology_to_improve_access_to_adult_social_care_support_in_stoke-on-trent",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "월요일 오전 체육에 늦는다면",
+      "summary": "양주 골드필드 주간보호센터는 28일 오전 체육과 오후 미술 활동을 편성했다.",
+      "source": "골드필드 주간보호센터",
+      "category": "여가·일정",
+      "url": "https://goldfieldyangju.kr/schedule/2026-12",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "아버지의 걷기 습관이 상 이름이 됐다",
+      "summary": "서울 한 센터는 걷기와 친절 등 평소 보인 강점을 상 이름에 담았다.",
+      "source": "오마이뉴스",
+      "category": "관계·보호자 경험",
+      "url": "https://m.ohmynews.com/NWS_Web/Mobile/amp.aspx?CNTN_CD=A0003296836",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261227"
+    },
+    {
       "date": "20261226",
       "title": "한파 위기경보 격상, 야간 난방 점검",
       "source": "행정안전부",
