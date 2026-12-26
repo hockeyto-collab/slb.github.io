@@ -85,9 +85,21 @@ def story(x,i,top=True):
     p+=source_line(x)
     if top:return f'<article class="story"><div class="storytop">{marker}<div><h3>{esc(x["title"])}</h3></div></div>{p}</article>'
     return f'<details><summary>{marker}{esc(x["title"])}</summary>{p}</details>'
-def render(root,slug,data):
+def render(root,slug,data,private_output=None):
     config=json.loads((root/"briefings/projects.json").read_text())[slug]
     x=normalized(data);date=x["date"];hyph,dtlabel=date_labels(date);fmt={"date":date,"hyphen":hyph,"issue":x.get("issue",0)};name=config["name"]
+    if config.get("archive_only"):
+        raise ValueError("Legacy combined cleaning webzine is no longer published")
+    if config.get("public_teaser"):
+        if private_output is None or not private_output.is_absolute() or private_output.resolve().is_relative_to(root.resolve()):
+            raise ValueError("Private-project editorial requires --private-output outside the public checkout")
+        private_output.mkdir(parents=True,exist_ok=True)
+        jpg=private_output/f"{slug}-{date}.jpg"
+        issue=private_output/f"{slug}-{date}.json"
+        artwork(jpg,config,x,dtlabel)
+        issue.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
+        return {"project":slug,"date":date,"count":len(x["items"]),"image_path":str(jpg),"issue_path":str(issue),"requires_protected_publish":True}
+    if private_output is not None:raise ValueError("Public project does not accept --private-output")
     p=root/"briefings"/slug;p.mkdir(parents=True,exist_ok=True)
     url=f"{BASE}/briefings/{slug}/{date}.html";img=f"{BASE}/briefings/{slug}/{date}.jpg"
     full=(config.get("full") or "").format(**fmt);pdf=(config.get("pdf") or "").format(**fmt)
@@ -129,6 +141,6 @@ def hub(root):
     doc+='</div><p class="note">비공개 프로젝트의 공유용 웹진과 내부 자료는 이 공개 목록에 표시되지 않습니다.</p><p><a class="button" href="../daily.html">전체 시니어라이프 비즈니스 체크</a></p></main><script defer src="hub.js?v=1"></script></body></html>'
     (root/"briefings/index.html").write_text(doc)
 if __name__=="__main__":
-    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--private-output",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
     if a.hub:hub(a.root)
-    else:print(json.dumps(render(a.root,a.project,json.loads(a.input.read_text())),ensure_ascii=False))
+    else:print(json.dumps(render(a.root,a.project,json.loads(a.input.read_text()),a.private_output),ensure_ascii=False))
