@@ -1,0 +1,78 @@
+{
+  "public_editorial": true,
+  "date": "20261226",
+  "question": "다시 와 달라는 요청, 언제 비용을 안내할까?",
+  "lead": "살고 있는 집의 대청소·부분청소·정기관리 사례 7건. 서비스 범위, 비용, 사후관리와 공공지원 사례를 따로 살펴봅니다.",
+  "items": [
+    {
+      "title": "부산 홀몸 어르신 가정 청소 봉사",
+      "summary": "부산자생한방병원과 봉사단은 12월 22일 청소와 배수구 정비 봉사를 진행했다. 유료서비스 실적은 아니다.",
+      "detail": "",
+      "insight": "",
+      "source": "더밸류뉴스",
+      "date": "12.23 보도",
+      "category": "",
+      "url": "https://www.thevaluenews.co.kr/news/204714"
+    },
+    {
+      "title": "입주청소 A/S 접수 기간을 미리 살핀다",
+      "summary": "클린앤제이는 청소 후 8일 이내 무상 A/S 접수를 안내한다. 실제 적용 조건은 해당 업체 확인이 필요하다.",
+      "detail": "",
+      "insight": "",
+      "source": "클린앤제이",
+      "date": "12.26 상시 안내 확인",
+      "category": "",
+      "url": "https://www.cleannj.co.kr/sp.php?p=24"
+    },
+    {
+      "title": "20~24평 격주 정기관리의 공개 가격",
+      "summary": "20~24평 격주 77,000원, 최소 3회 기본 총 231,000원. 특수오염 및 구조에 따라 별도 비용이 달라진다.",
+      "detail": "",
+      "insight": "",
+      "source": "먼지잡는부부",
+      "date": "12.26 상시 안내 확인",
+      "category": "",
+      "url": "https://www.dustbubu.com/homeclean"
+    },
+    {
+      "title": "원주 주민자치위원회 주거환경 정리 봉사",
+      "summary": "태장2동 주민자치위원회는 12월 20일 도움이 필요한 가구의 환경정리 봉사를 했다.",
+      "detail": "",
+      "insight": "",
+      "source": "원주시",
+      "date": "12.24 발표",
+      "category": "",
+      "url": "https://www.wonju.go.kr/www/selectBbsNttView.do?bbsNo=145&key=222&nttNo=498859&pageIndex=1&pageUnit=50&searchCnd=all"
+    },
+    {
+      "title": "광양 아파트, 청소와 도배장판 교체 지원",
+      "summary": "광양와우LH아파트에서 12월 12일 내부 청소·도배장판 교체 봉사를 진행했다.",
+      "detail": "",
+      "insight": "",
+      "source": "NSP통신",
+      "date": "12.17 보도",
+      "category": "",
+      "url": "https://www.nspna.com/country/?mode=view&newsid=841073"
+    },
+    {
+      "title": "수원시 위기가구 클린케어와 복지 연계",
+      "summary": "저소득 위기가구에 청소·소독 뒤 사례관리와 복지서비스를 연계한다. 후원금 소진 시 종료되는 공공 지원이다.",
+      "detail": "",
+      "insight": "",
+      "source": "경기주거복지포털",
+      "date": "5.15 안내",
+      "category": "",
+      "url": "https://housing.gg.go.kr/contents/171/view"
+    },
+    {
+      "title": "부분청소 2구역, 작업시간과 사후관리 확인",
+      "summary": "제이엘하우스는 기본 2구역 16만원 VAT 별도·최대 4시간. 추가구역은 사전 안내하고 작업 끝난 뒤 별도 A/S 접수는 불가하다고 안내한다.",
+      "detail": "",
+      "insight": "",
+      "source": "제이엘하우스",
+      "date": "12.26 공개 조건 확인",
+      "category": "",
+      "url": "https://jlhouse.co.kr/partial-cleaning"
+    }
+  ]
+}

@@ -118,7 +118,8 @@ def hub(root):
     configs=json.loads((root/"briefings/projects.json").read_text());url=BASE+"/briefings/"
     doc='<!doctype html><html lang="ko"><head>'+meta("프로젝트별 데일리 웹진 | 시니어라이프비즈니스","매일 발행하는 분야별 뉴스와 사례. 카톡·문자 공유용 링크를 바로 복사하세요.",url)+'<link rel="stylesheet" href="style.css?v=1"><script defer src="share.js?v=1"></script></head><body style="--theme:#244B69"><header class="mast"><div class="frame"><a class="wordmark" href="../index.html#senior-projects">시니어라이프비즈니스</a><a href="../index.html#senior-projects">홈페이지 프로젝트</a></div></header><main class="frame hub"><p class="eyebrow">PROJECT DAILY WEBZINE</p><h1>분야별 데일리 웹진</h1><p class="sub">매일 업데이트되는 현장 소식, 고객에게 링크 하나로 공유하세요. 각 웹진은 다운로드 없이 바로 읽을 수 있습니다.</p><div class="group-label">시니어 비즈니스 · 라이프스타일</div><div class="grid">'
     for slug,c in configs.items():
-        if slug=="carebridge-management":doc+='</div><div class="group-label">케어브릿지 · 청소관리 3종</div><div class="grid">'
+        if c.get("archive_only"): continue
+        if slug=="carebridge-management":doc+='</div><div class="group-label">케어브릿지 · 3개 브리핑 및 생활관리 가이드</div><div class="grid">'
         p=root/"briefings"/slug/"manifest.json"
         latest=json.loads(p.read_text())[0] if p.exists() else None
         a=f'{slug}/index.html';fallback=latest["url"] if latest else a

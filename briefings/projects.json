@@ -98,13 +98,22 @@
     "cta": "기업 시설관리·MRO 협업 문의",
     "public_teaser": true
   },
-  "carebridge-cleaning": {
-    "name": "케어브릿지 청소 브리핑",
-    "label": "거주청소 · 청소 플랫폼",
+  "carebridge-platform": {
+    "name": "케어브릿지 청소 플랫폼 브리핑",
+    "label": "국내 청소 예약 · 매칭 · 서비스",
     "brand": "CAREBRIDGE",
     "color": "#227D80",
     "contact": "https://carebridge.hockeychoi.chatgpt.site/",
-    "cta": "청소·시설관리 상담",
+    "cta": "청소 플랫폼·시설관리 협업 문의",
+    "public_teaser": true
+  },
+  "carebridge-residential": {
+    "name": "케어브릿지 거주청소 리포트",
+    "label": "부분청소 · 대청소 · 정기관리",
+    "brand": "CAREBRIDGE",
+    "color": "#397344",
+    "contact": "https://carebridge.hockeychoi.chatgpt.site/",
+    "cta": "주거청소·집수리 상담",
     "public_teaser": true
   },
   "carebridge-blog": {
@@ -115,5 +124,15 @@
     "contact": "https://carebridge.hockeychoi.chatgpt.site/",
     "cta": "청소·집수리 상담",
     "public_teaser": true
+  },
+  "carebridge-cleaning": {
+    "name": "케어브릿지 청소 브리핑",
+    "label": "거주청소 · 청소 플랫폼",
+    "brand": "CAREBRIDGE",
+    "color": "#227D80",
+    "contact": "https://carebridge.hockeychoi.chatgpt.site/",
+    "cta": "청소·시설관리 상담",
+    "public_teaser": true,
+    "archive_only": true
   }
 }
