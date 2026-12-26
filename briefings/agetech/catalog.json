@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20261227",
+      "title": "전화는 막혔고 앱 예약은 통했다",
+      "summary": "피클은 매장 직원과 통화하지 못했다. 캐치테이블 예약은 마쳤다.",
+      "source": "한국경제",
+      "category": "외식·여가",
+      "url": "https://www.hankyung.com/article/202612236634g",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "AI 비서와 의사소통 보조를 구분한다",
+      "summary": "경주시는 AI 대리전화 응대 기준에서 의사소통 보조기술을 제외했다.",
+      "source": "경주시",
+      "category": "공공서비스·접근성",
+      "url": "https://gyeongju.go.kr/news/page.do?mnu_uid=1336&parm_bod_uid=344172&step=258",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "택시는 오후 6시까지, 전화는 3시까지",
+      "summary": "하치조섬 합승택시는 웹으로 상시 예약할 수 있다. 전화 접수는 평일뿐이다.",
+      "source": "하치조정",
+      "category": "이동·실증",
+      "url": "https://www.town.hachijo.tokyo.jp/kurashi/koutsu/smartmobility/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "AI가 건 전화, 상담 시간은 늘었나",
+      "summary": "통화 시간을 비교할 수 있던 상담 노동자의 64%가 AI와 통화할 때 더 길었다고 답했다.",
+      "source": "뉴시스",
+      "category": "상담 운영",
+      "url": "https://www.newsis.com/view/NISX20261224_0003922872",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "피클 이용자 중 4050이 41.3%",
+      "summary": "12월 20일 피클 앱 일간 이용자 중 40·50대 비중이다. 월정액은 내년 상반기 출시 계획이다.",
+      "source": "뉴시스",
+      "category": "구독·시장",
+      "url": "https://files.newsis.com/view/NISX20261224_0003922771",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "AI 전화 응대, 월 3천 엔부터",
+      "summary": "일본 기업용 AIRI의 세금 별도 시작 가격이다.",
+      "source": "라이브러시",
+      "category": "기업 도입비",
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000191949.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "의원 예약 전화를 직원이 넘겨받을 때",
+      "summary": "세이노 위장내과는 AI가 처리하기 어려운 용건을 직원이 확인한다고 안내했다.",
+      "source": "세이노의원",
+      "category": "진료 예약",
+      "url": "https://www.seino-naika-cl.com/2026/12/19/ai%E9%9B%BB%E8%A9%B1%EF%BC%88%E8%87%AA%E5%8B%95%E9%9F%B3%E5%A3%B0%E5%BF%9C%E7%AD%94%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89%E5%B0%8E%E5%85%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "예솜AI, 음성 입력은 내년 계획",
+      "summary": "예금보험공사는 일상어로 제도를 안내하고 음성 입력과 민원 신청 기능을 준비 중이다.",
+      "source": "연합뉴스",
+      "category": "금융 접근성",
+      "url": "https://www.yna.co.kr/view/AKR20261224056000002?section=industry%2Ftechnology-science",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "배송 안내를 사칭한 자동음성 전화",
+      "summary": "일본 니가타현에서 운송사를 사칭한 자동음성 전화로 시작한 사기 사건을 경찰이 수사 중이다.",
+      "source": "니가타종합TV",
+      "category": "전화 사기 예방",
+      "url": "https://www.fnn.jp/articles/-/1178600",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
+      "date": "20261227",
+      "title": "고령자 대화형 AI 연구 15편의 한계",
+      "summary": "문헌 검토 결과, 고령자용 대화형 AI의 사용성은 이용 집단과 환경에 따라 달랐다.",
+      "source": "IJMI",
+      "category": "고령자 연구",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131634/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261227.html"
+    },
+    {
       "date": "20261226",
       "title": "걸었는데 순위표에 안 뜨는 이유",
       "source": "미야기현",
