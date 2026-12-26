@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20261227",
+      "title": "산책길에 들르는 동네 거실, 고노미",
+      "summary": "이치하라시 주민단체, 월 1회 자유 교류와 수어 모임",
+      "source": "이치하라시 시민활동",
+      "category": "일본·지역사회",
+      "url": "https://ichihara-machisapo.jp/news/2026/11_post_149.php",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "55+ 문화모임, 참가자가 다음 활동을 정한다",
+      "summary": "토론토 Jamii, 월별 운영위원회 12월 21일 안내",
+      "source": "Jamii Esplanade",
+      "category": "캐나다·자기다움",
+      "url": "https://www.jamii.ca/event-details/belonging-older-adults-programming-committee-meeting-2026-12-21-13-00",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "운동하고 쉬는 곳, 시니어 바리스타가 있다",
+      "summary": "과천국민체육센터 12월 14일 임시 운영, 카페나루 입점",
+      "source": "경기진·체육센터",
+      "category": "한국·라이프스타일",
+      "url": "https://ggzine.com/18850",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "매주 수요일이 기다려지는 철도클럽",
+      "summary": "헤일셤 55+ 클럽, 12월 16일 성탄 모임·곧 2주년",
+      "source": "헤일셤 시의회",
+      "category": "영국·어울림",
+      "url": "https://www.hailsham-tc.gov.uk/news/hailshams-railway-club-celebrates-christmas-as-it-approaches-second-anniversary-2/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "아무 프로그램 없어도 갈 수 있는 라운지",
+      "summary": "베르트램 커뮤니티센터 매주 수요일, 12월 23일 포함",
+      "source": "Befriend",
+      "category": "호주·지역사회",
+      "url": "https://befriend.org.au/my-calendar/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "동지 음식의 기억, 이웃과 빚는 탕위안",
+      "summary": "화롄 공유식당 12월 18일 전통 음식 체험 안내",
+      "source": "젠광 사회복지재단",
+      "category": "대만·유산",
+      "url": "https://www.zenlight.org.tw/news/520-kitchen-tangyuan-workshop-2026",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "내 인생의 명작, 온라인에도 전시한다",
+      "summary": "시흥, 17개 프로그램 작품 120여 점 12월 31일까지",
+      "source": "NSP통신",
+      "category": "한국·취향",
+      "url": "https://www.nspna.com/country/?mode=view&newsid=841053",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "동네에서 배운 그림과 춤이 축제가 되다",
+      "summary": "미산동문화복지센터, 17일 성과공유회 주민 등 100여 명",
+      "source": "경기진",
+      "category": "한국·어울림",
+      "url": "https://ggzine.com/19333",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "쇼핑센터에서 만나는 노년의 작품",
+      "summary": "후쿠이 12월 5일 문화제, 61명이 83점 출품",
+      "source": "후쿠이현 노인클럽연합회",
+      "category": "일본·취향",
+      "url": "https://fukui-rouren.jp/news/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
+      "date": "20261227",
+      "title": "시니어가 다른 시니어를 위해 연주한다",
+      "summary": "올랜도 Silver Tones, 시니어 공연단 매주 월요일 일정",
+      "source": "올랜도시",
+      "category": "미국·자기다움",
+      "url": "https://www.orlando.gov/Events/Silver-Tones-at-Beardall",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261227"
+    },
+    {
       "date": "20261226",
       "title": "경로당이 동네 거실로 바뀐다",
       "source": "서울특별시",
