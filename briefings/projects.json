@@ -69,7 +69,8 @@
     "color": "#326C60",
     "full": "https://hockeyto-collab.github.io/dear-senior/?date={date}#research",
     "cta": "내 이야기 쓰기",
-    "contact": "https://hockeyto-collab.github.io/dear-senior/#join"
+    "contact": "https://hockeyto-collab.github.io/dear-senior/#join",
+    "pdf": "https://seniorlifebusiness.vercel.app/briefings/dear-senior/{date}.pdf"
   },
   "community": {
     "name": "지역사회",

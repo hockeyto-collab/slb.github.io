@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render a shareable, public-only daily editorial issue. Never input private reports."""
-import argparse, datetime, html, json, re
+import argparse, datetime, html, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont
@@ -85,7 +85,20 @@ def story(x,i,top=True):
     p+=source_line(x)
     if top:return f'<article class="story"><div class="storytop">{marker}<div><h3>{esc(x["title"])}</h3></div></div>{p}</article>'
     return f'<details><summary>{marker}{esc(x["title"])}</summary>{p}</details>'
-def render(root,slug,data,private_output=None):
+def pdf_first_block(pdf,page,width,height,name):
+    return f'<section class="pdf-first" aria-label="한 장 브리핑 PDF 첫 페이지"><div class="pdf-toolbar"><span>오늘의 브리핑 PDF</span><a href="{esc(pdf)}" target="_blank" rel="noopener noreferrer">PDF 원문 열기</a></div><a class="pdf-view" href="{esc(pdf)}" target="_blank" rel="noopener noreferrer"><img src="{esc(page)}" width="{width}" height="{height}" alt="{esc(name)} 한 장짜리 PDF 브리핑" fetchpriority="high" decoding="async"></a><p class="pdf-note"><span>PDF 지면 그대로 · 다운로드 없이 열람</span><a href="#news">기사별 상세 정보 및 출처 보기</a></p></section>'
+def preview_pdf(source,output,width=1460):
+    import fitz
+    with fitz.open(source) as document:
+        if len(document)<1:raise ValueError("Empty source PDF")
+        page=document[0];pix=page.get_pixmap(matrix=fitz.Matrix(width/page.rect.width,width/page.rect.width),alpha=False)
+        image=Image.frombytes("RGB",(pix.width,pix.height),pix.samples);image.save(output,"WEBP",quality=90,method=6)
+        return image.size
+def make_share_pdf(issue,slug,output,config):
+    script=Path(__file__).with_name("render_share_pdf.py")
+    subprocess.run([sys.executable,str(script),"--input",str(issue),"--slug",slug,"--output",str(output),"--name",config["name"],"--brand",config["brand"],"--accent",config["color"]],check=True)
+    return output/"document.pdf",output/"page.webp"
+def render(root,slug,data,private_output=None,source_pdf=None):
     config=json.loads((root/"briefings/projects.json").read_text())[slug]
     x=normalized(data);date=x["date"];hyph,dtlabel=date_labels(date);fmt={"date":date,"hyphen":hyph,"issue":x.get("issue",0)};name=config["name"]
     if config.get("archive_only"):
@@ -98,7 +111,8 @@ def render(root,slug,data,private_output=None):
         issue=private_output/f"{slug}-{date}.json"
         artwork(jpg,config,x,dtlabel)
         issue.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
-        return {"project":slug,"date":date,"count":len(x["items"]),"image_path":str(jpg),"issue_path":str(issue),"requires_protected_publish":True}
+        sharepdf,sharepage=make_share_pdf(issue,slug,private_output,config)
+        return {"project":slug,"date":date,"count":len(x["items"]),"image_path":str(jpg),"issue_path":str(issue),"pdf_path":str(sharepdf),"page_path":str(sharepage),"requires_protected_publish":True}
     if private_output is not None:raise ValueError("Public project does not accept --private-output")
     p=root/"briefings"/slug;p.mkdir(parents=True,exist_ok=True)
     url=f"{BASE}/briefings/{slug}/{date}.html";img=f"{BASE}/briefings/{slug}/{date}.jpg"
@@ -108,12 +122,23 @@ def render(root,slug,data,private_output=None):
     ogtitle=f"{name} · {dtlabel} 데일리 웹진"
     desc=" / ".join(z["title"] for z in x["items"][:3])
     artwork(p/f"{date}.jpg",config,x,dtlabel)
-    (p/f"{date}.json").write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
-    body='<!doctype html><html lang="ko"><head>'+meta(ogtitle,desc,url,img,config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=1"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'
-    body+=wrap_head(config["brand"])+f'<main class="frame"><article class="issue"><header class="issue-head"><p class="eyebrow">{esc(name)} · DAILY BRIEFING</p><time class="date" datetime="{hyph}">{dtlabel} 발행</time><h1>{esc(x["question"] or x["items"][0]["title"])}</h1><p class="lead">{esc(x["lead"] or config["label"])}</p><div class="actions">{prompt_share(url,ogtitle)}<a class="button" href="{date}.jpg" download>이미지 저장</a></div><p class="status" aria-live="polite" role="status"></p></header>'
+    normalized_path=p/f"{date}.json"
+    normalized_path.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n")
+    pagepath=p/f"{date}-page.webp"
+    if slug=="dear-senior":
+        with tempfile.TemporaryDirectory(prefix="dear-share-") as temp:
+            newpdf,newpage=make_share_pdf(normalized_path,slug,Path(temp),config)
+            shutil.copyfile(newpdf,p/f"{date}.pdf");shutil.copyfile(newpage,pagepath)
+        dimensions=Image.open(pagepath).size
+    else:
+        if source_pdf is None or not source_pdf.is_file():raise ValueError("Provide exact current public source PDF via --source-pdf; no fake or stale issue")
+        dimensions=preview_pdf(source_pdf,pagepath)
+    pdf_first=pdf_first_block(pdf,pagepath.name,*dimensions,name)
+    body='<!doctype html><html lang="ko"><head>'+meta(ogtitle,desc,url,img,config.get("public_teaser",False))+'<link rel="stylesheet" href="../style.css?v=3"><script defer src="../share.js?v=1"></script></head><body style="--theme:'+config["color"]+'">'
+    body+=wrap_head(config["brand"])+f'<main class="frame"><article class="issue">{pdf_first}<header class="issue-head" id="news"><p class="eyebrow">{esc(name)} · DAILY BRIEFING</p><time class="date" datetime="{hyph}">{dtlabel} 발행</time><h1>{esc(x["question"] or x["items"][0]["title"])}</h1><p class="lead">{esc(x["lead"] or config["label"])}</p><div class="actions">{prompt_share(url,ogtitle)}<a class="button" href="{date}.jpg" download>이미지 저장</a></div><p class="status" aria-live="polite" role="status"></p></header>'
     body+='<section class="section"><p class="eyebrow">30초 핵심 요약</p><h2>오늘의 핵심 '+str(min(3,len(x["items"])))+'</h2><div class="stories">'+''.join(story(z,i+1) for i,z in enumerate(x["items"][:3]))+'</div></section>'
     if len(x["items"])>3:body+=f'<section class="section"><p class="eyebrow">3분 더 읽기</p><h2>이어 읽을 {len(x["items"])-3}개 소식</h2>'+''.join(story(z,i+4,False) for i,z in enumerate(x["items"][3:]))+'</section>'
-    body+='<section class="section conclusion"><h2>더 읽고, 함께 생각하기</h2><p>'+esc("공개 기사와 공식 자료를 바탕으로 독자용으로 편집했습니다." if config.get("public_teaser") else "자료의 전체 내용과 이전 호도 확인할 수 있습니다.")+'</p><div class="actions">'+link(contact,config["cta"],"button primary")+link(full,"전체 리포트 보기","button")+link(pdf,"PDF 저장","button")+link("index.html","지난 호","button")+'</div></section><footer class="footer">'+esc(config["brand"])+f' | {dtlabel} 발행 · 각 기사 출처 표시 · 외부 링크는 원문으로 이어집니다.</footer></article></main></body></html>'
+    body+='<section class="section conclusion"><h2>더 읽고, 함께 생각하기</h2><p>'+esc("공개 기사와 공식 자료를 바탕으로 독자용으로 편집했습니다." if config.get("public_teaser") else "자료의 전체 내용과 이전 호도 확인할 수 있습니다.")+'</p><div class="actions">'+link(contact,config["cta"],"button primary")+link(full,"전체 리포트 보기","button")+link(pdf,"PDF 원문 보기","button")+link("index.html","지난 호","button")+'</div></section><footer class="footer">'+esc(config["brand"])+f' | {dtlabel} 발행 · 각 기사 출처 표시 · 외부 링크는 원문으로 이어집니다.</footer></article></main></body></html>'
     (p/f"{date}.html").write_text(body,encoding="utf8")
     manifest=p/"manifest.json"
     prev=json.loads(manifest.read_text()) if manifest.exists() else []
@@ -146,6 +171,6 @@ def hub(root):
     doc+='</div><p class="note">비공개 웹진의 내용, 썸네일, 날짜별 주소와 내부 자료는 이 목록에서 공개되지 않습니다.</p><p><a class="button" href="../daily.html">전체 시니어라이프 비즈니스 체크</a></p></main><script defer src="hub.js?v=1"></script></body></html>' 
     (root/"briefings/index.html").write_text(doc)
 if __name__=="__main__":
-    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--private-output",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("--root",type=Path,default=Path("."));parser.add_argument("--project");parser.add_argument("--input",type=Path);parser.add_argument("--private-output",type=Path);parser.add_argument("--source-pdf",type=Path);parser.add_argument("--hub",action="store_true");a=parser.parse_args()
     if a.hub:hub(a.root)
-    else:print(json.dumps(render(a.root,a.project,json.loads(a.input.read_text()),a.private_output),ensure_ascii=False))
+    else:print(json.dumps(render(a.root,a.project,json.loads(a.input.read_text()),a.private_output,a.source_pdf),ensure_ascii=False))
