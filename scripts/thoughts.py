@@ -38,7 +38,7 @@ def replace_block(src, body):
 def verify_media(a):
     num = a["id"]
     imgs = []
-    for key in ["cover", "summary"] + (["concept"] if a.get("conceptAlt") else []):
+    for key in (["cover"] if a.get("directSingleImage") is True else ["cover", "summary"]) + (["concept"] if a.get("conceptAlt") else []):
         name = f"thoughts/{num}/{key}.webp"
         with Image.open(name) as im:
             if im.format != "WEBP":
@@ -111,7 +111,8 @@ def panel(a, alone=False):
 <img src="{src}" alt="{alt}" loading="{loading}" decoding="async">
 <span>{label}<span>크게 보기 {icon('zoom')}</span></span></a>"""
 
-    section_class = ' class="th-original"' if original else ''
+    single = a.get("directSingleImage") is True and not original
+    section_class = ' class="th-original"' if original else ' class="th-single-image"' if single else ''
     channel = ('<span class="th-original-channel">시니어라이프비즈니스 원저작</span>' if original else
                f'<a class="th-channel" href="{BRUNCH}" target="_blank" rel="noopener noreferrer">브런치 {icon("out")}</a>')
     original_link = ('' if original else
@@ -123,7 +124,7 @@ def panel(a, alone=False):
         return (f'<figure class="th-original-figure {extra}">{art(role,label)}'
                 f'<a class="th-direct-download" href="{download}" download="최학희의_단상_{num}_{role}.png">{label} PNG 저장</a></figure>')
     longform = ""
-    visual_block = art('cover','썸네일') + "\n" + art('summary','한 장 요약')
+    visual_block = art('cover','브런치 원본 이미지') if single else art('cover','썸네일') + "\n" + art('summary','한 장 요약')
     if original:
         parts = []
         for i, section in enumerate(a.get("sections", [])):
@@ -216,7 +217,7 @@ def permalink(a, index):
         "datePublished": a["date"],
         "inLanguage": "ko",
         "author": {"@type": "Person", "name": "최학희", "url": HOME},
-        "image": [cover, cover.replace("cover.webp", "summary.webp")],
+        "image": [cover] if a.get("directSingleImage") is True else [cover, cover.replace("cover.webp", "summary.webp")],
         "url": url,
     }
     if a.get("source") == "original":
@@ -247,7 +248,7 @@ def permalink(a, index):
 <link rel="stylesheet" href="institutional.css?v=20261212-1">
 <link rel="stylesheet" href="daily-entry.css?v=20261218">
 <link rel="stylesheet" href="daily.css?v=20261218">
-<link rel="stylesheet" href="thoughts.css?v=20261226-original">
+<link rel="stylesheet" href="thoughts.css?v=20261228-brunch">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261226-original"></script>
 <script defer src="thoughts.js?v=20261226-original"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
@@ -302,7 +303,7 @@ def read_originals():
 
 
 def version_assets(src):
-    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261227-sns", src)
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261228-brunch", src)
 
 
 def build(ids):
@@ -314,7 +315,7 @@ def build(ids):
         if type(key) is not int or (key != 2251 and key < 2254) or key in lookup:
             raise ValueError("Check selected Brunch ID or duplicate " + str(key))
         if date.fromisoformat(a["date"]) < date(2026, 12, 17) or not all(
-            a.get(k, "").strip() for k in FIELDS
+            a.get(k, "").strip() for k in (("title", "summaryTitle", "coverAlt") if a.get("directSingleImage") is True else FIELDS)
         ):
             raise ValueError("Missing attribution, title or image information")
         if not valid_body(a):
@@ -342,7 +343,7 @@ def build(ids):
         verify_media(lookup[key])
         output[f"thought-{key}.html"] = permalink(lookup[key], index)
         # A standalone original belongs on its own day's dated issue as well as the rolling hub.
-        if lookup[key].get("source") == "original":
+        if lookup[key].get("source") == "original" or lookup[key].get("directSingleImage") is True:
             issue = Path("daily-" + lookup[key]["date"].replace("-","") + ".html")
             if issue.exists():
                 same_day = [a for a in articles + originals if a["date"] <= lookup[key]["date"]]

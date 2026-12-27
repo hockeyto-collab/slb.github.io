@@ -209,3 +209,9 @@
  #thoughts.th-original .th-wide-art{margin:10px auto 16px}
  #thoughts.th-original .th-original-subsection{margin-top:25px}
 }
+
+/* Manually requested Brunch essay with just one verified source image. */
+#thoughts.th-single-image .th-visuals{grid-template-columns:minmax(0,1fr);max-width:560px;width:100%;justify-self:center;align-self:start}
+#thoughts.th-single-image .th-art img{aspect-ratio:auto;max-height:none;object-fit:contain}
+#thoughts.th-single-image .th-text p{white-space:pre-line}
+.th-page #thoughts.th-single-image .th-body{max-width:940px;margin-inline:auto}
