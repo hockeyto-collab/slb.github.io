@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20261228",
+      "title": "복지관이 관계를 만드는 동네 거점으로",
+      "summary": "서울 19개 우수사례 중 8건 관계회복, 12월 23일 공유회",
+      "source": "서울특별시",
+      "category": "한국·지역사회",
+      "url": "https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=472923",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "6개월 만남이 세대 공동 팟캐스트로",
+      "summary": "애들레이드 은퇴마을과 중학교, 인터뷰 6편 녹음",
+      "source": "남호주 Seniors Card",
+      "category": "호주·유산",
+      "url": "https://seniorscard.sa.gov.au/weekendplus/news/bringing-generations-together-this-christmas",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "버려진 자원에 시니어의 새 역할을 더하다",
+      "summary": "나주 시니어클럽·지역난방공사 새활용 사업 대상",
+      "source": "아시아경제",
+      "category": "한국·자기다움",
+      "url": "https://view.asiae.co.kr/article/2026122414423855074",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "시니어가 쓴 동화책이 어린이집으로",
+      "summary": "계룡 복지관 수강생 30명 중 두 창작반 16명 작품 완성",
+      "source": "연합뉴스",
+      "category": "한국·유산",
+      "url": "https://www.yna.co.kr/view/AKR20261222084500063",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "게임 초보도 동네의 새로운 취미를 발견",
+      "summary": "도쿄 시니어 교류대회 무료 e스포츠 교실, 3회 안내",
+      "source": "TOKYO縁ジョイ",
+      "category": "일본·취향",
+      "url": "https://www.senior-enjoy.com/esports_school/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "스마트폰은 이웃에게 배우고, 정원은 함께 만든다",
+      "summary": "L'Inter-Actif 동호회, 시니어 사용자 디지털 상호도움",
+      "source": "L'Inter-Actif",
+      "category": "프랑스·라이프스타일",
+      "url": "https://linter-actif.fr/evenement/categorie/agenda/jour/2026-12-24/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "사진을 오래 찍어온 사람이 동네 선생님이 된다",
+      "summary": "AIC Silver Snapshots, 숙련 시니어 봉사자가 월 1회 진행",
+      "source": "AIC",
+      "category": "싱가포르·취향",
+      "url": "https://www.aic.sg/Age-Well/Learning-and-Volunteerism/Volunteering-Opportunities/Hobby-based-Volunteering",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "어르신의 요리 기술과 청년의 영상 제작이 만난다",
+      "summary": "심예 협회, 요리·SNS·지역사회 공동 창작 사업",
+      "source": "심예 지역돌봄협회",
+      "category": "대만·자기다움",
+      "url": "https://shin-yi.org/plan.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "온라인 모임에 들어가는 법도 동네에서 배운다",
+      "summary": "토론토 12월 19일 화상회의 학습·개별 멘토 안내",
+      "source": "Connected Canadians",
+      "category": "캐나다·어울림",
+      "url": "https://www.connectedcanadians.ca/events/2026/9/24/music-and-technology-swf4p-nm4cl-ysmbd-mmxfw-mag97",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "내가 찍은 동네의 풍경이 공공기록으로",
+      "summary": "은평 구산동도서관마을, 주민 기록 결과전 12.8~27",
+      "source": "은평구공공도서관",
+      "category": "한국·지역사회",
+      "url": "https://eplib.or.kr/intro/program/eventLectureDetail.do?lectureIdx=241350&searchStatus=OPEN",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261228"
+    },
+    {
       "date": "20261227",
       "title": "산책길에 들르는 동네 거실, 고노미",
       "summary": "이치하라시 주민단체, 월 1회 자유 교류와 수어 모임",
