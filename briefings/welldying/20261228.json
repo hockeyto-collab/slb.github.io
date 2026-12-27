@@ -1,0 +1,108 @@
+{
+  "public_editorial": true,
+  "date": "20261228",
+  "question": "부모님이 집에서 지내려면 어떤 도움이 먼저 필요할까?",
+  "lead": "오늘 부모님이 가장 힘들어하는 일 하나를 듣고, 원하는 도움과 맡을 사람을 함께 정하자.",
+  "items": [
+    {
+      "title": "연명의료 중단 의향과 의향서 작성 경험",
+      "summary": "전국 18~79세 1,500명 조사에서 74.8%가 연명의료 중단 의향을 밝혔다.",
+      "detail": "이렇게 답한 사람 중 사전연명의료의향서를 써 본 비율은 18.7%였다.",
+      "insight": "활용 제안 · 본인이 어떤 돌봄을 원하는지부터 듣자.",
+      "source": "한국 · 보건복지부",
+      "date": "2026-12-24",
+      "category": "국내외 정책·연구",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795352&pWise=mSub&pWiseSub=C1"
+    },
+    {
+      "title": "퇴원 뒤 최대 3개월 머무는 고창 ‘온기나눔터’",
+      "summary": "전북 고창군이 퇴원 뒤 바로 집에 가기 어려운 어르신 등을 위해 ‘온기나눔터’를 열었다.",
+      "detail": "최대 3개월 머물며 식사 지원과 병원 동행 등을 받을 수 있다.",
+      "insight": "활용 제안 · 퇴원 상담 때 거주지의 단기 돌봄 선택지를 확인하자.",
+      "source": "한국 · 뉴스1",
+      "date": "2026-12-24",
+      "category": "비즈니스·현장",
+      "url": "https://www.fnnews.com/news/202612241427470809"
+    },
+    {
+      "title": "“요즘 계단 오르내리기는 어떠세요?”",
+      "summary": "방문돌봄 업체 비지팅엔젤스는 부모에게 계단 이용이나 매주 번거로운 집안일에 대해 물어보라고 권했다.",
+      "detail": "도움을 거절하면 다른 날 다시 이야기하라고 했다.",
+      "insight": "활용 제안 · 부모가 바라는 도움 한 가지를 직접 고르게 하자.",
+      "source": "영국 · 비지팅엔젤스",
+      "date": "2026-12-26",
+      "category": "가족·생활",
+      "url": "https://www.visiting-angels.co.uk/kirklees-calderdale/signs-parent-needs-help-at-home/"
+    },
+    {
+      "title": "쓰레기봉투를 찾아가지 않은 이웃의 안부",
+      "summary": "서천군은 22일 통합돌봄 사례를 공유했다.",
+      "detail": "종량제봉투를 받아 가지 않은 가구의 생활 여건을 살펴 돌봄이 필요한 주민을 찾았다.",
+      "insight": "활용 제안 · 신청하러 오기 어려운 이웃을 어떻게 만날지 논의하자.",
+      "source": "한국 · 충청타임즈",
+      "date": "2026-12-27",
+      "category": "국내외 정책·연구",
+      "url": "https://www.cctimes.kr/news/articleView.html?idxno=944196"
+    },
+    {
+      "title": "시가 소개한 업체도 상담료 확인부터",
+      "summary": "권리옹호센터가 상속·장례 등 상담 내용에 맞춰 시에 등록한 민간업체를 소개한다.",
+      "detail": "업체에 따라 상담부터 비용이 들 수 있다고 안내한다.",
+      "insight": "활용 제안 · 연계 기관의 첫 상담 비용을 안내하자.",
+      "source": "일본 · 가스가이시",
+      "date": "2026-12-24",
+      "category": "국내외 정책·연구",
+      "url": "https://www.city.kasugai.lg.jp/kenko/senior/kourei/1022096/index.html"
+    },
+    {
+      "title": "생전 준비와 사별 후 행정 안내를 한곳에서",
+      "summary": "시청은 생전 준비 상담을 예약제로 회당 60분 진행한다.",
+      "detail": "유족에게는 사망 후 필요한 행정 절차별 담당 창구를 알려 준다.",
+      "insight": "활용 제안 · 상담 후 실제로 방문할 창구도 함께 적자.",
+      "source": "일본 · 다치카와시",
+      "date": "2026-12-22",
+      "category": "국내외 정책·연구",
+      "url": "https://www.city.tachikawa.lg.jp/scene/1001536.html"
+    },
+    {
+      "title": "트리 수거로 호스피스 돌봄 기금 마련",
+      "summary": "로크로프트 호스피스는 2027년 1월 6~8일 남데번 일부 지역에서 천연 트리를 수거해 재활용할 예정이다.",
+      "detail": "권장 기부액은 17파운드다.",
+      "insight": "활용 제안 · 지역 주민이 일상에서 참여할 기부 방법을 찾아보자.",
+      "source": "영국 · 아이비브리지 투데이",
+      "date": "2026-12-26",
+      "category": "비즈니스·현장",
+      "url": "https://www.ivybridge-today.co.uk/news/rowcrofthospicechristmastreecollection-1201663"
+    },
+    {
+      "title": "교원라이프 직영 장례식장 7곳에서 9곳으로",
+      "summary": "교원라이프의 직영 장례식장은 연초 7곳에서 9곳으로 늘었다.",
+      "detail": "2027년에는 추가 인수를 추진하고 해양추모 서비스 수요도 살필 계획이다.",
+      "insight": "활용 제안 · 현재 이용 가능한 서비스와 예정된 서비스를 구분하자.",
+      "source": "한국 · 시대신문",
+      "date": "2026-12-27",
+      "category": "비즈니스·현장",
+      "url": "https://www.sidae.com/article/2026122710491689823"
+    },
+    {
+      "title": "유품 정리, 형제끼리 먼저 나눌 세 가지",
+      "summary": "부모의 유품을 정리할 때 할 일과 비용, 남겨 둘 물건을 한 목록에 적는 방법을 소개했다.",
+      "detail": "형제자매가 함께 보며 분담을 정한다.",
+      "insight": "활용 제안 · 결정을 미룰 물건도 따로 표시하자.",
+      "source": "일본 · 하나시아이테넷",
+      "date": "2026-12-27",
+      "category": "가족·생활",
+      "url": "https://hanashiaite.net/columns/ihin-seiri-tsurai/"
+    },
+    {
+      "title": "해지할 구독과 남길 사진을 따로 기록",
+      "summary": "온라인 금융·구독 서비스 이용 내역을 정리하고 쓰지 않는 서비스는 해지하라고 제안했다.",
+      "detail": "사후에 해지할 서비스와 가족에게 남길 사진도 구분해 적는다.",
+      "insight": "활용 제안 · 가족에게 목록을 어디에 보관했는지 알려 두자.",
+      "source": "일본 · 에세 온라인",
+      "date": "2026-12-23",
+      "category": "가족·생활",
+      "url": "https://esse-online.jp/articles/-/39541?page=2"
+    }
+  ]
+}
