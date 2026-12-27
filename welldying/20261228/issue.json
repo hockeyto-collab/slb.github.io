@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28",
+  "question": "부모님이 집에서 지내려면 어떤 도움이 먼저 필요할까?",
+  "lead": "오늘 부모님이 가장 힘들어하는 일 하나를 듣고, 원하는 도움과 맡을 사람을 함께 정하자.",
+  "items": [
+    {
+      "title": "연명의료 중단 의향과 의향서 작성 경험",
+      "source": "한국 · 보건복지부 12.24",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795352&pWise=mSub&pWiseSub=C1",
+      "note": "전국 18~79세 1,500명 조사에서 74.8%가 연명의료 중단 의향을 밝혔다. 이렇게 답한 사람 중 사전연명의료의향서를 써 본 비율은 18.7%였다."
+    },
+    {
+      "title": "쓰레기봉투를 찾아가지 않은 이웃의 안부",
+      "source": "한국 · 충청타임즈 12.27",
+      "url": "https://www.cctimes.kr/news/articleView.html?idxno=944196"
+    },
+    {
+      "title": "시가 소개한 업체도 상담료 확인부터",
+      "source": "일본 · 가스가이시 12.24 갱신",
+      "url": "https://www.city.kasugai.lg.jp/kenko/senior/kourei/1022096/index.html"
+    },
+    {
+      "title": "생전 준비와 사별 후 행정 안내를 한곳에서",
+      "source": "일본 · 다치카와시 12.22 갱신",
+      "url": "https://www.city.tachikawa.lg.jp/scene/1001536.html"
+    },
+    {
+      "title": "퇴원 뒤 최대 3개월 머무는 고창 ‘온기나눔터’",
+      "source": "한국 · 뉴스1 12.24",
+      "url": "https://www.fnnews.com/news/202612241427470809",
+      "note": "전북 고창군이 퇴원 뒤 바로 집에 가기 어려운 어르신 등을 위해 ‘온기나눔터’를 열었다. 최대 3개월 머물며 식사 지원과 병원 동행 등을 받을 수 있다."
+    },
+    {
+      "title": "트리 수거로 호스피스 돌봄 기금 마련",
+      "source": "영국 · 아이비브리지 투데이 12.26",
+      "url": "https://www.ivybridge-today.co.uk/news/rowcrofthospicechristmastreecollection-1201663"
+    },
+    {
+      "title": "교원라이프 직영 장례식장 7곳에서 9곳으로",
+      "source": "한국 · 시대신문 12.27",
+      "url": "https://www.sidae.com/article/2026122710491689823"
+    },
+    {
+      "title": "“요즘 계단 오르내리기는 어떠세요?”",
+      "source": "영국 · 비지팅엔젤스 12.26",
+      "url": "https://www.visiting-angels.co.uk/kirklees-calderdale/signs-parent-needs-help-at-home/",
+      "note": "방문돌봄 업체 비지팅엔젤스는 부모에게 계단 이용이나 매주 번거로운 집안일에 대해 물어보라고 권했다. 도움을 거절하면 다른 날 다시 이야기하라고 했다."
+    },
+    {
+      "title": "유품 정리, 형제끼리 먼저 나눌 세 가지",
+      "source": "일본 · 하나시아이테넷 12.27 갱신",
+      "url": "https://hanashiaite.net/columns/ihin-seiri-tsurai/"
+    },
+    {
+      "title": "해지할 구독과 남길 사진을 따로 기록",
+      "source": "일본 · 에세 온라인 12.23",
+      "url": "https://esse-online.jp/articles/-/39541?page=2"
+    }
+  ]
+}
