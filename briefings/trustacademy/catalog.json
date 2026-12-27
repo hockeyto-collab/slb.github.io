@@ -2,6 +2,33 @@
   "project": "trustacademy",
   "entries": [
     {
+      "date": "20261228",
+      "title": "요리를 돕는 비용과 카레 재료비는 다르다",
+      "summary": "호주 자립생활 지원에서 요리 연습과 식재료비는 구분된다.",
+      "source": "호주 NDIS",
+      "category": "글로벌 트렌드",
+      "url": "https://www.ndis.gov.au/providers/home-and-living-providers/support-live-independently/guide-providing-supported-independent-living-sil?trk=article-ssr-frontend-pulse_little-text-block",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=8"
+    },
+    {
+      "date": "20261228",
+      "title": "생활비가 제때 나왔는지 누가 살필까",
+      "summary": "복지신탁에서 생활비 지급을 점검하는 역할을 살핀다.",
+      "source": "법무법인 여온",
+      "category": "비즈니스 트렌드",
+      "url": "https://www.yeoon.co.kr/column/163/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=8"
+    },
+    {
+      "date": "20261228",
+      "title": "체험홈 이용료가 무료여도 장보기 값은 든다",
+      "summary": "별내동 체험홈은 개인 생활비와 생필품비를 입주자가 낸다.",
+      "source": "남양주다산장애인자립생활센터",
+      "category": "라이프스타일",
+      "url": "https://www.ndscil.or.kr/notice/?bmode=view&idx=176129908",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=8"
+    },
+    {
       "date": "20261227",
       "title": "새 대표에게 필요한 돈은 취임 뒤에도 든다",
       "summary": "일본 도쿄는 승계 뒤 기술 도입과 판로 개척에 드는 비용 일부를 지원한다.",
