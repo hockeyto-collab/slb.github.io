@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20261228",
+      "title": "침상 커튼을 닫으면 복도에서 안 보이나",
+      "summary": "춘천시가 62곳에서 개선점 25건을 찾았다. 내년엔 주야간보호 41곳을 살핀다.",
+      "source": "연합뉴스",
+      "category": "사생활·낙상 예방",
+      "url": "https://www.yna.co.kr/view/AKR20261227032300062",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "저녁 7시 반, 대피 인원은 누가 세나",
+      "summary": "브라질 포르투벨루 요양시설에서 25일 저녁 불이 나 현장에서 13명 사망 확인.",
+      "source": "YTN",
+      "category": "화재·야간 대응",
+      "url": "https://m.ytn.co.kr/news_view.amp.php?param=0104_202612261238599197",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "치매전담실 정원 20명 늘면, 차량은 충분할까",
+      "summary": "대구시는 주야간보호 한 곳의 치매전담실 정원을 24명에서 44명으로 늘릴 계획이다.",
+      "source": "영앤케어 장기요양신문",
+      "category": "시설 투자·가동률",
+      "url": "https://news.yncare.net/a/20261227-09d319/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "세탁을 맡긴 시간, 돌봄 자리는 누가 지켰나",
+      "summary": "위생원 배치 기준을 어겨 요양보호사가 세탁에 투입된 기관의 부당청구가 적발됐다.",
+      "source": "연합뉴스",
+      "category": "배치·급여 청구",
+      "url": "https://www.yna.co.kr/view/AKR20261209059500530?section=society%2Fwelfare-labor",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "병원 사망비 공개, 요양병원도 대상일까",
+      "summary": "내년 1월 말 상급종합병원·종합병원 214곳의 표준화 사망비 공개 예정.",
+      "source": "데일리메디",
+      "category": "평가·의료 연계",
+      "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943922",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "비급여 안내문, 효과를 어떻게 설명하나",
+      "summary": "권고하지 않은 의료기술의 고시 변경·삭제 절차 마련. 보험 연계는 검토 중이다.",
+      "source": "뉴스1",
+      "category": "비급여·보호자 상담",
+      "url": "https://www.news1.kr/bio/welfare-medical/6398295",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "일본 돌봄 인력, 발표일과 조사일의 차이",
+      "summary": "일본 개호직원은 2025년 10월 기준 약 215만 2천 명으로 전년보다 늘었다.",
+      "source": "후생노동성",
+      "category": "해외 인력·채용",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "방문요양에서 주야간보호로 넓힌 생협",
+      "summary": "고양파주 한살림이 방문요양에 이어 22일 주야간보호센터 개소식을 열었다.",
+      "source": "스페셜타임스",
+      "category": "사업 확장·지역 연계",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502048",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "식재료와 조리 비용, 가족이 보는 숫자",
+      "summary": "호주 정부의 기관 검색 서비스는 음식·조리 비용과 민원 개선 내역도 보여준다.",
+      "source": "호주 보건부",
+      "category": "급식·경영 공개",
+      "url": "https://www.health.gov.au/topics/aged-care/providing-aged-care-services/reporting/publishing-of-finance-and-operations-information",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "청소년 손님을 맞은 요양원의 댄스파티",
+      "summary": "청소년들이 손수 만든 선물을 가져오자 요양원은 음악과 춤, 뷔페로 맞았다.",
+      "source": "브릭스워스 의회",
+      "category": "여가·세대 교류",
+      "url": "https://www.brixworthparishcouncil.gov.uk/2026/12/a-wonderful-christmas-visit-to-pytchley-care-home-%F0%9F%8E%84/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261228"
+    },
+    {
       "date": "20261227",
       "title": "월요일 첫차, 언덕길은 누가 확인하나",
       "summary": "27일 오후부터 28일 아침까지 중부지방에 많은 눈이 오는 곳이 있겠다.",
