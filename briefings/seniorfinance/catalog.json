@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20261228",
+      "title": "퇴직금 받은 날부터 60일, 이미 뗀 세금은",
+      "summary": "퇴직금 수령 후 60일 안에 연금계좌에 넣으면 과세를 미룰 수 있다.",
+      "source": "국세청",
+      "category": "퇴직소득",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7882&mi=6446",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "퇴직 후 첫 지역건보료, 두 달은 언제부터",
+      "summary": "임의계속가입 신청은 첫 지역보험료 납부기한에서 두 달이 지나기 전까지다.",
+      "source": "법제처",
+      "category": "건강보험",
+      "url": "https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=1063&itrfldNo=2&itritmNo=1&itrrlNo=3#page=2",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "월 15만 원 저축이라더니 종신보험이었다",
+      "summary": "무료 컨설팅을 내세워 저축처럼 설명한 종신보험 판매 사례가 공개됐다.",
+      "source": "뉴스1",
+      "category": "보험 민원",
+      "url": "https://www.fnnews.com/news/202612271201121819",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "서울 장애인 특별공급 알림, 31일까지 연장",
+      "summary": "기존 이용자가 새해에도 계속 안내받으려면 연내 연장 신청이 필요하다.",
+      "source": "서울시",
+      "category": "주거 정보",
+      "url": "https://news.seoul.go.kr/welfare/archives/585352?listPage=1",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "12월에 구직급여가 끝난다면 1월 15일까지",
+      "summary": "실업크레딧 신청 기한은 구직급여 종료일이 속한 달의 다음 달 15일이다.",
+      "source": "국민연금공단",
+      "category": "국민연금",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0097M0.do",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "알뜰폰 가입 때 들은 연금 약속, 청구서는",
+      "summary": "방미통위가 동의 없는 부가서비스 가입에 과징금을 의결했다.",
+      "source": "이데일리",
+      "category": "통신비",
+      "url": "https://tv.edaily.co.kr/News/NewsRead?Kind=257&NewsId=01935206645681800",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "겨울 도시가스 요금, 기본료도 줄어들까",
+      "summary": "12월부터 3월까지 취약계층 감면 한도가 오르며 사용료에서 차감한다.",
+      "source": "경기도",
+      "category": "난방비",
+      "url": "https://gnews.gg.go.kr/news/news_detail.do?number=202612110828011807C052&s_code=C400",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "주택연금 받다 이사하면 매달 받는 돈은",
+      "summary": "담보주택을 바꾸면 두 집의 담보가치 차이로 월지급금이 달라질 수 있다.",
+      "source": "한국주택금융공사",
+      "category": "주택연금",
+      "url": "https://www.hf.go.kr/cms/etcResourceDown.do?key=%24cms%24EwBmBYGkHsCcFMCGA7A+gCWgW3qgCvMgM4CW0aAisgIKqjACsI4AjAwHQAOAJgGZA&site=%24cms%24NYeyA#page=101",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "의료급여 수급자, 66세부터 검진 항목 확대",
+      "summary": "2027년 확정 예산에 66세 이상 의료급여 수급자의 검진 5개 항목이 추가됐다.",
+      "source": "보건복지부",
+      "category": "건강검진",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977274&pWise=main&pWiseMain=A5",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "영국 겨울연료비가 통장에 안 들어왔다면",
+      "summary": "영국 정부는 내년 1월 27일까지 안내장이나 입금이 없으면 문의하도록 안내한다.",
+      "source": "영국 정부",
+      "category": "해외 급여",
+      "url": "https://www.gov.uk/winter-fuel-payment/when-youll-get-paid",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261228"
+    },
+    {
       "date": "20261227",
       "title": "생계비계좌에 280만 원이 들어온다면",
       "summary": "1월부터 한도 초과분을 관리계좌로 받을 수 있다. 초과분을 못 받으면 전액이 반환된다.",
