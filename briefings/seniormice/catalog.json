@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20261228",
+      "title": "산청 곶감축제, 주부 경연 접수 시작",
+      "summary": "1월 14~17일 산청곶감유통센터. 주부 가요 경연은 오늘부터 접수 예정.",
+      "source": "컬처GB",
+      "category": "참여형 축제",
+      "url": "https://www.culturegb.com/news/view.php?idx=2941",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "미네소타 고령서비스 전시, 온라인 후속 교육",
+      "summary": "2월 10~11일 현장 행사와 3월 2~4일 추가 온라인 교육을 각각 운영.",
+      "source": "LeadingAge MN",
+      "category": "하이브리드",
+      "url": "https://www.leadingagemn.org/events/institute-expo/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "부산 실버복합문화센터, 체험과 교육 한곳에",
+      "summary": "시범운영 후 1월 본격 운영 계획. 문화교육과 스마트 체험·체육 공간.",
+      "source": "뉴스1",
+      "category": "문화 거점",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6393979",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "수성빛예술제, 주민 제작 작품으로 전시",
+      "summary": "지역 학생·청년 작가 작품과 도슨트 투어를 소개. 1월 3일까지.",
+      "source": "수성문화재단",
+      "category": "주민참여",
+      "url": "https://sscf.or.kr/pages/sub.htm?mode=view&mv_data=aWR4PTg5MTImY29kZT1wcmVzcyZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1uZXcxNjI4NTk0MzY0%7C%7C",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "벡스코 가구박람회, 생활환경 비교",
+      "summary": "가구·입주 인테리어·생활가전 전시. 사전등록 시 입장 무료.",
+      "source": "퍼넥스",
+      "category": "리빙 전시",
+      "url": "https://furnex.kr/?region=%EB%B6%80%EC%82%B0",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "유에코, 1월 기업 교육행사 일정",
+      "summary": "1월 9일 원데이 세미나와 15일 석세스 아카데미 개최 예정.",
+      "source": "UECO",
+      "category": "기업회의",
+      "url": "https://ueco.or.kr/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "포항 호미곶, 신년 체험형 축전",
+      "summary": "12월 31일~1월 1일, 지역 공연·떡국 체험 등을 안내.",
+      "source": "한국관광공사",
+      "category": "지역관광",
+      "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=102702",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "서울 리빙디자인페어, 제품과 공간 연결",
+      "summary": "코엑스 2월 23~27일. 가구·욕실·공예 등 생활 제품 전시.",
+      "source": "코엑스",
+      "category": "리빙 전시",
+      "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C32%ED%9A%8C-%EC%84%9C%EC%9A%B8%EB%A6%AC%EB%B9%99%EB%94%94%EC%9E%90%EC%9D%B8%ED%8E%98%EC%96%B4/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "캔자스 요양경영 컨퍼런스, 교육시간 인증",
+      "summary": "1월 20~21일, 시설 관리자 교육과 공급업체 전시를 결합.",
+      "source": "KACE",
+      "category": "전문 교육",
+      "url": "https://www.kaceks.org/event-6745537",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
+      "date": "20261228",
+      "title": "또따또가, 원도심 예술인 기록 전시",
+      "summary": "17년 아카이브 전시. 1월 14일까지 평일 관람 안내.",
+      "source": "부산문화재단",
+      "category": "원도심 문화",
+      "url": "https://bscf.or.kr/view.do?no=1060&srchCn=%EC%9E%85%EC%A3%BC%EC%9E%91%EA%B0%80",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261228"
+    },
+    {
       "date": "20261227",
       "title": "도쿄 Re라이프페스, 두 사람의 참여 설계",
       "summary": "2월 22~23일 도쿄 국제포럼. 무대 추첨 1월 31일까지.",
