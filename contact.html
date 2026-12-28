@@ -126,6 +126,78 @@
 </div>
 <span>명함을 누르면 크게 볼 수 있습니다.</span><a class="card-download" download="최학희_공식명함.jpg" href="assets/choi-hockey-business-card.jpg?v=20261216-vercel">명함 다운로드</a></figcaption></figure>
 </div></section>
+<section class="wrap slb-profile-download" id="profile-download" aria-labelledby="profile-download-title" data-nosnippet>
+  <details class="slb-profile-details" open>
+    <summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><strong id="profile-download-title">최학희 프로필 PDF</strong><span class="slb-profile-format">A4 · 1장</span></summary>
+    <p>교육·강연·자문 기관 제출용. 비밀번호를 입력하면 공유용 PDF를 내려받을 수 있습니다.</p>
+    <form id="slb-profile-form" novalidate>
+      <label for="slb-profile-password">비밀번호</label>
+      <div class="slb-profile-controls">
+        <input id="slb-profile-password" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" required placeholder="비밀번호 입력">
+        <button id="slb-profile-submit" type="submit" disabled>PDF 다운로드</button>
+      </div>
+      <p id="slb-profile-status" role="status" aria-live="polite"></p>
+      <a id="slb-profile-save" hidden download="최학희_교육자문_프로필.pdf">PDF 다시 다운로드</a>
+      <noscript>이 기능은 JavaScript가 필요합니다.</noscript>
+    </form>
+  </details>
+</section>
+<style>
+.slb-profile-download{margin:24px auto 36px;scroll-margin-top:110px;max-width:1170px}
+.slb-profile-details{border-top:1px solid #d6e0ea;border-bottom:1px solid #d6e0ea;padding:16px 0 18px;color:#24354e}
+.slb-profile-details summary{display:flex;align-items:center;gap:9px;list-style:none;cursor:pointer;color:#223659;font-size:1.13rem}
+.slb-profile-details summary::-webkit-details-marker{display:none}
+.slb-profile-details summary svg{width:21px;height:21px;flex:none;color:#376685}
+.slb-profile-format{margin-left:auto;color:#5b6d83;font-size:.85rem;font-weight:500;white-space:nowrap}
+.slb-profile-details p{margin:8px 0 12px;font-size:.96rem;line-height:1.6;color:#53667a}
+#slb-profile-form{max-width:480px}
+#slb-profile-form label{font-size:.88rem;font-weight:600;display:block;margin:4px 0 6px}
+.slb-profile-controls{display:flex;gap:8px;align-items:stretch}
+#slb-profile-password{min-width:0;flex:1;font:inherit;padding:10px 12px;border:1px solid #b8c6d4;border-radius:8px;background:#fff;color:#182d48;font-size:16px;min-height:46px}
+#slb-profile-submit{font:inherit;font-weight:650;white-space:nowrap;padding:10px 15px;min-height:46px;background:#243c68;color:white;border:0;border-radius:8px;cursor:pointer}
+#slb-profile-submit:disabled{opacity:.55;cursor:default}
+#slb-profile-status:empty{display:none}
+#slb-profile-save{font-size:1rem;color:#185e8c;font-weight:650}
+#slb-profile-save[hidden]{display:none}
+@media(max-width:380px){.slb-profile-controls{flex-wrap:wrap}#slb-profile-submit{width:100%}}
+</style>
+<script>
+(function(){
+  'use strict';
+  const form=document.getElementById('slb-profile-form'), password=document.getElementById('slb-profile-password'), button=document.getElementById('slb-profile-submit'), status=document.getElementById('slb-profile-status'), save=document.getElementById('slb-profile-save');
+  let objectURL=null;
+  if(!window.isSecureContext||!window.crypto||!crypto.subtle){
+    status.textContent='보안 연결(HTTPS)에서 다시 열어 주세요.';return;
+  }
+  button.disabled=false;
+  function clearDownload(){if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null;}save.hidden=true;save.removeAttribute('href');}
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    if(button.disabled)return;
+    const value=password.value;
+    if(!value){status.textContent='비밀번호를 입력해 주세요.';password.focus();return;}
+    clearDownload(); button.disabled=true; status.textContent='확인 중입니다.';
+    try{
+      const response=await fetch('assets/education-profile-20261228.bin',{cache:'no-store',credentials:'same-origin'});
+      if(!response.ok)throw new Error('파일을 가져오지 못했습니다.');
+      const data=new Uint8Array(await response.arrayBuffer());
+      if(data.length<45)throw new Error('파일을 확인할 수 없습니다.');
+      const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(value),'PBKDF2',false,['deriveKey']);
+      const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.slice(0,16),iterations:600000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['decrypt']);
+      let bytes;
+      try{bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(16,28)},key,data.slice(28));}
+      catch(error){status.textContent='비밀번호를 다시 확인해 주세요.';password.select();return;}
+      objectURL=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+      save.href=objectURL;save.hidden=false;password.value='';
+      status.textContent='비밀번호 확인 완료. 다운로드가 시작되지 않으면 아래 링크를 눌러 주세요.';
+      save.click();
+    }catch(error){status.textContent='PDF를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';}
+    finally{button.disabled=false;}
+  });
+  window.addEventListener('pagehide',clearDownload);
+})();
+</script>
+
 <script>
 (function(){
   const field = document.getElementById('slb-subjects');
