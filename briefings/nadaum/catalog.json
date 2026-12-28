@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20261229",
+      "title": "24년간 동네를 돌본 어르신들의 자발적 모임",
+      "summary": "강서 방화3동 어르신연합회, 평균 75.5세·회원 80여 명",
+      "source": "한국일보",
+      "category": "지역사회",
+      "url": "https://www.hankookilbo.com/news/article/A2026122809520001486",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "산책과 사진에서 자율모임을 시작한다",
+      "summary": "시부야구 60세 전후 이상 주민, 무료 6회·정원 20명",
+      "source": "시부야구 공식 홈페이지",
+      "category": "취향",
+      "url": "https://www.city.shibuya.tokyo.jp/kenko/koreisha-seikatsu/kayoinoba/page_00038.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "극장이 매주 시니어 창작 교실을 연다",
+      "summary": "아스토르 예술센터, 전문 작가와 무료 창작·재료 제공",
+      "source": "Astor Theatre & Arts Centre",
+      "category": "라이프스타일",
+      "url": "https://astortheatre.ca/event/seniors-creating-an-astor-academy-program/2026-12-22/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "취미 친구 찾기, 대면과 온라인을 함께",
+      "summary": "이키이키 마르쉐 50~70대 대상 회비 1,500엔 안내",
+      "source": "이키이키 마르쉐",
+      "category": "어울림",
+      "url": "https://ikiikimarche.jp/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "농인 작가 여섯 명의 개성이 미술관에서 만난다",
+      "summary": "서대문농아인복지관 전시 12.21~31, 22일 개막식",
+      "source": "서울복지신문",
+      "category": "자기다움",
+      "url": "https://www.swnews.kr/news/articleView.html?idxno=94270",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "익숙한 동화를 세대가 함께 다시 만든다",
+      "summary": "수원 광교노인복지관, 60세 이상과 청년·지역주민 모집",
+      "source": "광교노인복지관 모집 공고·링커리어",
+      "category": "유산",
+      "url": "https://linkareer.com/activity/373795",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "그림과 바느질, 평범한 하루가 전시 작품으로",
+      "summary": "타이베이 신이커뮤니티대학 12.3~31 생활 주제 전시",
+      "source": "타이베이시 신이구 공소",
+      "category": "자기다움",
+      "url": "https://xydo.gov.taipei/News_Content.aspx?n=BE7919BBA4F97819&s=F4FAD8DC9DFF4744&sms=9C2AE325E5CE80D9",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "그림을 좋아하는 이웃이 창작 활동을 돕는다",
+      "summary": "SPARKS@Bukit Canberra, 매월 첫 금요일 2시간 미술",
+      "source": "싱가포르 인민협회 PA",
+      "category": "어울림",
+      "url": "https://www.pa.gov.sg/explore-our-spaces/community-clubs/sparks-bukit-canberra/art-jamming/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "연말 공백에 다시 모일 수 있는 동네 식탁",
+      "summary": "맨체스터 50+ 모임, 12.28·30 무료 식사와 교류",
+      "source": "Inspired Taskforce",
+      "category": "지역사회",
+      "url": "https://www.inspiredtaskforce.co.uk/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "반려견 산책도 동네 관계의 접점으로",
+      "summary": "비치워스 주민 거점, 이웃 봉사자와 산책 지원 연결",
+      "source": "Quercus Beechworth",
+      "category": "라이프스타일",
+      "url": "https://quercusbeechworth.org.au/activities-at-quercus/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261229"
+    },
+    {
       "date": "20261228",
       "title": "복지관이 관계를 만드는 동네 거점으로",
       "summary": "서울 19개 우수사례 중 8건 관계회복, 12월 23일 공유회",
