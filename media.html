@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="section-mast.css?v=20261222-slb">
 <link rel="stylesheet" href="slb-editorial.css?v=20261223-1">
 <link rel="stylesheet" href="book-recognition.css?v=20261225-2"/>
+<style>@media(max-width:790px){#insnews-draft-04 .insnews-status{grid-area:date}}</style>
 </head><body class="institutional page-media"><a class="skip-link" href="#main-content">본문 바로가기</a><header class="site-header"><div class="wrap site-nav"><a class="brand" href="index.html">시니어라이프비즈니스<small>SENIOR LIFE BUSINESS</small></a><nav aria-label="주 메뉴" class="navlinks"><a href="index.html">홈</a><a href="education.html">교육</a><a href="consulting.html">컨설팅</a><a href="lecture.html">강연</a><a class="daily-nav" href="daily.html">데일리 리서치</a><a href="index.html#senior-projects">프로젝트</a><a href="publication.html">연구</a><a href="magazine.html">리서치 매거진</a><a aria-current="page" href="media.html">언론·기고</a><a href="contact.html">문의하기</a></nav><a class="inquiry-shortcut" href="contact.html">문의하기</a><details class="mobile-menu"><summary>메뉴<svg width="19" height="18" viewBox="0 0 20 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 5h18M1 13h18"/></svg></summary><nav aria-label="모바일 메뉴"><a href="profile.html">최학희 프로필</a><a href="index.html">홈</a><a href="education.html">교육</a><a href="consulting.html">컨설팅</a><a href="lecture.html">강연</a><a class="daily-nav" href="daily.html">데일리 리서치</a><a href="index.html#senior-projects" onclick="this.closest('details').open=false">프로젝트</a><a href="publication.html">연구</a><a href="magazine.html">리서치 매거진</a><a aria-current="page" href="media.html">언론·기고</a><a href="contact.html">문의하기</a></nav></details></div></header><main id="main-content"><section class="hero simple press-hero slb-mast"><div class="wrap hero-inner"><div class="hero-copy">
 <p class="slb-mast-top">최학희의 활동 기록</p>
 <h1>언론·기고</h1>
@@ -64,6 +65,14 @@
         <span class="column-read">원문 보기<span class="visually-hidden"> (새 창)</span></span>
       </a>
     </li>
+    <li id="insnews-draft-04" data-draft-issue="4" data-nosnippet>
+      <a href="insnews-04.html">
+        <span class="column-number">4회</span>
+        <span class="column-title">2027년 신년 칼럼</span>
+        <span style="color:#805418;background:#fff5df;padding:2px 10px;border-radius:1em;font-size:.87rem;font-weight:650;white-space:nowrap;justify-self:start" class="insnews-status">작성 중</span>
+        <span class="column-read" style="white-space:nowrap"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="vertical-align:-.13em"><rect x="4.5" y="10.5" width="15" height="11" rx="2"/><path d="M7.5 10.5V7a4.5 4.5 0 0 1 9 0v3.5M12 15v2"/></svg> 원고 보기<span class="visually-hidden"> (비밀번호 필요)</span></span>
+      </a>
+    </li>
   </ol>
 </article>
 <!-- insnews:end -->
@@ -78,6 +87,10 @@
   function update() {
     let count = 0;
     for (const entry of entries) {
+      if (entry.hasAttribute('data-draft-issue')) {
+        entry.hidden = year.value !== 'all' || (kind !== '전체' && kind !== '기고·칼럼');
+        continue;
+      }
       entry.hidden = (kind !== '전체' && entry.dataset.kind !== kind) ||
         (year.value !== 'all' && entry.dataset.year !== year.value);
       if (!entry.hidden) count++;
