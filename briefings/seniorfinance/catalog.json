@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20261229",
+      "title": "신용점수 올리려면 상품권 사진을 보내라?",
+      "summary": "피해금으로 상품권을 사 보낸 사건에서 법원이 방조 고의를 인정했다.",
+      "source": "서울북부지법",
+      "category": "대출 사기",
+      "url": "https://slbukbu.scourt.go.kr/dcboard/new/DcNewsViewAction.work?cbub_code=000213&gubun=44&pageIndex=1&searchWord=&seqnum=28967",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "여러 계좌가 위험하면 은행에 전화해도 될까",
+      "summary": "거래 금융회사 고객센터나 영업점에서 지급정지를 요청할 수 있다.",
+      "source": "금융위원회",
+      "category": "지급정지",
+      "url": "https://www.fsc.go.kr/no010101/80327",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "국민연금 9년 10개월, 두 달이 모자란다면",
+      "summary": "60세 도달로 반환일시금을 받으면 재가입할 수 없다.",
+      "source": "국민연금공단",
+      "category": "국민연금",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0079M0.do?menuId=MN24001123",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "올해 치석제거 급여, 언제 다시 계산할까",
+      "summary": "후속 처치 없이 끝나는 전악 치석제거는 만 19세 이상에게 매년 1회 급여가 적용된다.",
+      "source": "건강보험공단",
+      "category": "건강보험",
+      "url": "https://www.nhis.or.kr/static/html/wbma/c/wbmac0218.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "환갑에 재취업했다면 근로계약 날짜부터",
+      "summary": "계약 체결일에 60세 이상이면 대상 중소기업에서 3년간 소득세 70% 감면이 가능하다.",
+      "source": "국세청",
+      "category": "근로소득",
+      "url": "https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239023",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "연말정산 자료, 회사 등록 뒤 내 동의는",
+      "summary": "간소화 일괄제공을 이용하면 회사는 1월 14일까지 명단을 올리고 근로자는 19일까지 동의한다.",
+      "source": "국세청",
+      "category": "연말정산",
+      "url": "https://b.nts.go.kr/gimhae/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356941",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "1월 보금자리론 동결, 대출 계획을 세울 때",
+      "summary": "내년 1월 아낌e 보금자리론은 우대 전 10년 만기 연 5.00%, 50년 만기 연 5.30%다.",
+      "source": "한국주택금융공사",
+      "category": "주택대출",
+      "url": "https://corp.hf.go.kr/ko/sub05/KO5_0201_01S.do?articleNo=601044&mode=view",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "소상공인 융자 4조 5,500억 원은 공급 계획",
+      "summary": "중기부가 밝힌 2027년 정책자금 공급 계획은 융자사업 예산 2조 5,700억 원과 구분된다.",
+      "source": "충북지방중기청",
+      "category": "사업자금",
+      "url": "https://www.mss.go.kr/site/chungbuk/ex/bbs/View.do?bcIdx=1073671&cbIdx=180",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "서초구 버스비 첫 환급, 어느 계좌로 올까",
+      "summary": "65세 이상 서초구 신청자의 서울 시내·마을버스 이용료를 분기 최대 6만 원까지 돌려준다.",
+      "source": "서초구",
+      "category": "교통비",
+      "url": "https://www.seocho.go.kr/site/seocho/04/10403100700002026091509.jsp",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
+      "date": "20261229",
+      "title": "캐나다 공적연금, 1월부터 2.7% 인상",
+      "summary": "캐나다는 2026년에 지급한 CPP 급여를 물가 변동에 따라 2027년 1월부터 2.7% 올린다.",
+      "source": "캐나다 정부",
+      "category": "해외 연금",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits/consumer-price-index.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261229"
+    },
+    {
       "date": "20261228",
       "title": "퇴직금 받은 날부터 60일, 이미 뗀 세금은",
       "summary": "퇴직금 수령 후 60일 안에 연금계좌에 넣으면 과세를 미룰 수 있다.",
