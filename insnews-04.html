@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OOsyTxrFUis/d7RypFDykIxDdjfqHH0JTT5cefv2+UM='; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xdsxZUwQvO4D7XRHgVpHkNnnpnFLBklqW5u6oH0h5IE='; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>같은 나이라도, 노후 준비의 순서는 달라야 한다 · 4회 작성 중 | 최학희의 금융경제 이야기</title>
 <style>
 *{box-sizing:border-box}
@@ -113,10 +113,10 @@ form.addEventListener('submit',async event=>{
   button.textContent='확인 중…';
   statusText.textContent='';
   try{
-    const res=await fetch('assets/insnews-04-8e58395ac397.bin',{cache:'no-store',credentials:'omit'});
+    const res=await fetch('assets/insnews-04-fc38fc6704cc.bin',{cache:'no-store',credentials:'omit'});
     if(!res.ok)throw Error();
     const bytes=new Uint8Array(await res.arrayBuffer());
-    if(bytes.length!==61092)throw Error();
+    if(bytes.length!==58479)throw Error();
     const raw=await crypto.subtle.importKey('raw',password,'PBKDF2',false,['deriveKey']);
     const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes.slice(0,16),iterations:1200000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['decrypt']);
     const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},key,bytes.slice(28));
