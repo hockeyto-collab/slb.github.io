@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20261229",
+      "title": "오사카, 집으로 오는 비용은 별도",
+      "summary": "현장 요원을 부르려면 기본료에 월 330엔과 건당 출동료를 더한다.",
+      "source": "오사카시",
+      "category": "주거·긴급통보",
+      "url": "https://www.city.osaka.lg.jp/fukushi/page/0000006497.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "서울 AI 안부전화, 대화 못 마친 130건",
+      "summary": "서울시 실증에서 AI 안부전화 498건 중 368건이 대화를 마쳤다.",
+      "source": "뉴시스",
+      "category": "스마트홈·AI",
+      "url": "https://www.newsis.com/view/NISX20261228_0003925610",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "강남 자율주행택시, 누가 요금을 내나",
+      "summary": "티머니GO로 부르면 티머니모빌리티가 해당 구간 요금을 부담한다.",
+      "source": "뉴시스",
+      "category": "이동·제휴",
+      "url": "https://www.newsis.com/view/NISX20261228_0003926466",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "긴급 알람 이용료를 업체에 직접",
+      "summary": "힐링던 구의 12월 17일 결정을 전한 18일 갱신 보도다.",
+      "source": "Uxbridge News",
+      "category": "원격돌봄·계약",
+      "url": "https://uxbridgenews.co.uk/hillingdon-telecare-outside-provider-charges/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "AI 안경 체험, 전화와 앱으로 접수",
+      "summary": "실로암시각장애인복지관은 등록 시각장애인 대상 AI 안경과 점자정보단말기 한소네7 체험 교육을 공지했다.",
+      "source": "실로암복지관",
+      "category": "접근성·교육",
+      "url": "https://web.kbuwel.or.kr/home/notice/437887",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "보행 로봇 체험자가 시연 지원자로",
+      "summary": "글로비즈는 11월 28일 현장 경험이 있는 돌봄 교육 수강생을 대상으로 보행 보조 로봇 WIM S 체험회를 열었다.",
+      "source": "글로비즈",
+      "category": "로봇·외출",
+      "url": "https://prtimes.jp/main/html/rd/p/000000026.000179361.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "숙소 검색과 결제 승인을 구분",
+      "summary": "개인정보보호위원회가 28일 발간한 AI 에이전트 안내서에 관한 보도다.",
+      "source": "뉴시스",
+      "category": "AI·여행",
+      "url": "https://nwww.newsis.com/view/NISX20261228_0003925296",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "디지털 금융 옆에 쉬운 설명 창구",
+      "summary": "새마을금고는 고령 고객 등이 쉬운 말로 반복 설명을 들을 수 있는 MG해피안심창구를 78개 금고에서 운영하고 있다.",
+      "source": "이데일리",
+      "category": "금융 접근성",
+      "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02027046645683112",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "이송 병원 추천 AI에 6억8천만원",
+      "summary": "경기도소방재난본부는 병원 수용 실패 사례와 구급 기록을 학습하고 교통정보 등을 반영하는 구급상황관리 플랫폼의 가동을 발표했다.",
+      "source": "뉴시스",
+      "category": "응급 이송",
+      "url": "https://www.newsis.com/view/NISX20261228_0003926074",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
+      "date": "20261229",
+      "title": "침대 이탈 경보와 실제 낙상",
+      "summary": "대만 한 병원의 2020년 4월~2024년 3월 입원 5,504건을 분석한 후향 연구다.",
+      "source": "JMIR",
+      "category": "안전·연구",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171574/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261229.html"
+    },
+    {
       "date": "20261228",
       "title": "손목에 차는 건강 기기, 한 달 뒤엔?",
       "summary": "화웨이의 손목형 기기가 선판매 5일 만에 올린 구매액이다.",
