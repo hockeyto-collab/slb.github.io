@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20261230",
+      "title": "말은 느리게, 버튼은 더 빨리?",
+      "summary": "국내 엠블루 이용자 한 명은 천천히 누를 때 다른 글자가 찍힌다고 했다.",
+      "source": "벤처스퀘어",
+      "category": "저시력·AI 단말기",
+      "url": "https://www.venturesquare.net/1140561/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "보청기를 끼고 운동교실에 가는 이유",
+      "summary": "교토시는 보청기 구매와 조정에 더해 착용 후 지역 활동 참여도 확인한다.",
+      "source": "교토시",
+      "category": "청각·공공 지원",
+      "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000353311.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "경로당 20곳, 수업은 누가 켤까",
+      "summary": "무안군은 양방향 화상 경로당 20곳과 전용 스튜디오 1곳을 구축했다.",
+      "source": "연합뉴스",
+      "category": "여가·화상 교육",
+      "url": "https://www.yna.co.kr/view/AKR20261229150900054?section=local%2Fall",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "영상 수어 통역은 짧은 민원에",
+      "summary": "시청과 보건센터 등에서 직원이 태블릿을 준비해 영상 수어 통역을 연결한다.",
+      "source": "히가시야마토시",
+      "category": "수어·민원",
+      "url": "https://www.city.higashiyamato.lg.jp/kenkofukushi/shogaisha/1012270.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "인터넷 없이 대화를 글자로",
+      "summary": "포켓토크는 음성을 화면에 글자로 띄우는 캐치의 일본 선판매를 2027년 2월 17일 시작한다고 발표했다.",
+      "source": "포켓토크",
+      "category": "음성 자막·기기 가격",
+      "url": "https://prtimes.jp/main/html/rd/p/000000140.000108954.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "옷 안에 입는 무릎 보조 로봇",
+      "summary": "삼성전자는 CES 2027 C랩 전시 계획에서 리보디스의 리보스텝을 소개했다.",
+      "source": "삼성전자",
+      "category": "로봇·이동",
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%97%90-c%EB%9E%A9-%EC%A0%84%EC%8B%9C%EA%B4%80-%EB%A7%88%EB%A0%A8-c%EB%9E%A9-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%EA%B8%80%EB%A1%9C",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "교통 앱 설문, QR 밖의 목소리는?",
+      "summary": "전남광주통합특별시는 예약과 결제 등을 연결할 교통 플랫폼 올타를 설계하면서 12월 30일부터 2027년 1월 12일까지 19문항 설문을 진행한다고 밝혔다.",
+      "source": "뉴시스",
+      "category": "통합 교통·조사",
+      "url": "https://www.newsis.com/view/NISX20261229_0003927906",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "부산 배움터, 교육과 체험은 따로",
+      "summary": "부산시는 2026년 AI디지털배움터 교육 참여 인원을 9만6,688명, 체험 인원을 7만7,208명으로 발표했다.",
+      "source": "연합뉴스",
+      "category": "디지털 교육",
+      "url": "https://www.yna.co.kr/view/AKR20261229021000051?section=industry%2Ftechnology-science",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "보청기 센서가 잘못 읽은 동작",
+      "summary": "미국 스탠퍼드대 등이 참여한 연구는 낙상 위험 선별에서 양성인 59~100세를 대상으로 각 50명 규모의 두 실험을 했다.",
+      "source": "미국청각학저널",
+      "category": "청각·원격 평가",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148038/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
+      "date": "20261230",
+      "title": "자막 있는 영화, 내 시간에도 볼까",
+      "summary": "12월 29일 기고는 9월 영화관 접근성 판결을 계기로 화면해설과 자막, 수신기기가 관람에 어떤 역할을 하는지 짚었다.",
+      "source": "프레시안",
+      "category": "문화·관람 접근성",
+      "url": "https://www.pressian.com/pages/articles/2026122816371959887",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261230.html"
+    },
+    {
       "date": "20261229",
       "title": "오사카, 집으로 오는 비용은 별도",
       "summary": "현장 요원을 부르려면 기본료에 월 330엔과 건당 출동료를 더한다.",
