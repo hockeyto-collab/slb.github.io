@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20261230",
+      "title": "70세 이상 봉사자가 90대 이웃의 식탁을 지킨다",
+      "summary": "신베이 반신지역협회, 조리 봉사자 모두 70세 이상",
+      "source": "연합보·경제일보",
+      "category": "지역사회",
+      "url": "https://money.udn.com/money/amp/story/5648/9965276",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "배운 기술을 동네에서 실제 역할로 바꾼다",
+      "summary": "아산 나온(ON), 복지회관 봉사·지역작가 아트마켓",
+      "source": "아산데일리",
+      "category": "자기다움",
+      "url": "https://asandaily.kr/View.aspx?No=4377889",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "병원의 추천이 지역 봉사활동으로 이어진다",
+      "summary": "휴매나재단 350만 달러 지원, 65+ 1,300명 연결 목표",
+      "source": "Aspen Institute",
+      "category": "어울림",
+      "url": "https://www.aspeninstitute.org/blog-posts/humana-foundation-grants-3-5-million-for-aspen-institute-programs-advancing-social-prescription/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "아파트 공동 공간에서 주민이 동네 거실을 운영한다",
+      "summary": "도쿄 모두의 살롱, 주민 단체와 전문가가 역할 분담",
+      "source": "도쿄도 주택정책본부",
+      "category": "지역사회",
+      "url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/toei_jutaku/kanri/tokyo_salon/jokyo",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "동네 주민끼리 피클볼을 즐기는 반년 회원권",
+      "summary": "퐁골 커뮤니티클럽, 6개월 S$12·지역 주민 전용",
+      "source": "onePA·퐁골 CC SCEC",
+      "category": "취향",
+      "url": "https://www.onepa.gov.sg/events/punggol-scec-pickleball-senior-ig-membership-1-jan-30-june-2027-e92038845",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "유통기업이 생활 지원에서 디지털·문화 체험으로 확장",
+      "summary": "GS리테일, 4개 복지관과 350명·5천만 원 상당 지원",
+      "source": "로이슈",
+      "category": "라이프스타일",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612290834422275204ead0791_12",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "한 해 동안 익힌 취향을 직접 무대에서 보여준다",
+      "summary": "고흥군노인복지관 송년행사, 지역 어르신 등 300여 명",
+      "source": "빅데이터뉴스",
+      "category": "자기다움",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612291708129429e91b94b033_23",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "빈집을 고쳐 누구나 들르는 동네 모임 공간으로",
+      "summary": "시기시 Reiwa 살롱, 평일 운영·시니어 봉사 모집",
+      "source": "시기시 공식 홈페이지",
+      "category": "지역사회",
+      "url": "https://www.city.shiki.lg.jp/soshiki/12/2320.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "극장 작업실에 55+ 주민이 수리와 만들기를 하러 온다",
+      "summary": "런던 로더하이드 셰드, 기술 전문가·예술가의 지원",
+      "source": "Time & Talents",
+      "category": "취향",
+      "url": "https://www.timeandtalents.org.uk/event/rotherhithe-shed-monday-session-2/2026-12-21/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "환경단체가 원로의 경험을 시민 학습으로 잇는다",
+      "summary": "밴쿠버 SPEC, 원로 학습모임 발표·세대 대화 운영자 모집",
+      "source": "SPEC",
+      "category": "유산",
+      "url": "https://spec.bc.ca/volunteer/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261230"
+    },
+    {
       "date": "20261229",
       "title": "24년간 동네를 돌본 어르신들의 자발적 모임",
       "summary": "강서 방화3동 어르신연합회, 평균 75.5세·회원 80여 명",
