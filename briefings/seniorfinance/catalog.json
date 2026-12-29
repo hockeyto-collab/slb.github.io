@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20261230",
+      "title": "오늘 저녁 복지 전산 작업, 방문 신청은 계속",
+      "summary": "전산 작업 기간에도 업무시간에 방문 상담과 신청이 가능하다.",
+      "source": "보건복지부",
+      "category": "복지 신청",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795750&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "두 직장 월 보수 합쳐 80만 원 이상이면?",
+      "summary": "두 곳의 월 보수를 합쳐 기준을 채우면 본인이 신청할 수 있다.",
+      "source": "고용노동부",
+      "category": "고용보험",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&pWise=main&pWiseMain=T2_2&pWiseMinistry=ministryNews&repCode=A00001",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "새해 진료비, 지역 가산분만 본인부담 면제",
+      "summary": "1월부터 장관이 고시한 지역 가산분은 환자가 부담하지 않는다.",
+      "source": "보건복지부",
+      "category": "건강보험",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795773&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "놓친 국세 환급금, 쓰던 은행 앱에서 조회",
+      "summary": "일부 은행 앱에서 미수령 국세를 조회할 수 있다. 지방세 확대는 내년 3월 계획이다.",
+      "source": "행정안전부",
+      "category": "환급금",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132156",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "부모님이 돌려받은 병원비, 누가 정정할까",
+      "summary": "본인부담상한제 사후환급금은 의료비를 실제로 낸 해의 공제 대상에서 뺀다.",
+      "source": "CBC뉴스",
+      "category": "연말정산",
+      "url": "https://cbci.co.kr/news/articleView.html?idxno=639657",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "퇴원 뒤 통합돌봄, 온라인 신청은 언제부터",
+      "summary": "정부는 2027년까지 통합돌봄 온라인 신청을 도입할 계획이다.",
+      "source": "보건복지부",
+      "category": "돌봄비",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795811&pWise=mSub&pWiseSub=C2",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "일하는 동안 노령연금 절반만 미룰 수 있다",
+      "summary": "노령연금 수급자는 지급개시연령부터 최대 5년 범위에서 일부 지급을 미룰 수 있다.",
+      "source": "국민연금공단",
+      "category": "국민연금",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "식대 비과세 월 25만 원, 법 개정이 필요하다",
+      "summary": "식사를 제공받지 않는 근로자의 비과세 한도를 월 20만 원에서 25만 원으로 높이는 방안이다.",
+      "source": "청와대",
+      "category": "근로소득",
+      "url": "https://www.president.go.kr/briefings/e3YYRLY0",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "영국, 자진신고 세금 한 번에 내기 어렵다면",
+      "summary": "영국 자진신고 납부 기한은 1월 31일이다. 요건을 충족하면 분납을 신청할 수 있다.",
+      "source": "영국 국세청",
+      "category": "납부 기한",
+      "url": "https://www.gov.uk/government/news/thousands-wrap-up-their-tax-returns-over-christmas",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "미국 메디케어 B, 월 보험료와 연 공제액",
+      "summary": "1월부터 파트 B 표준 보험료는 월 209.40달러, 연간 공제액은 292달러다.",
+      "source": "미국 CMS",
+      "category": "의료비",
+      "url": "https://www.cms.gov/files/document/mm14683-medicare-deductible-coinsurance-premium-rates-cy-2027-update.pdf",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261230"
+    },
+    {
       "date": "20261229",
       "title": "신용점수 올리려면 상품권 사진을 보내라?",
       "summary": "피해금으로 상품권을 사 보낸 사건에서 법원이 방조 고의를 인정했다.",
