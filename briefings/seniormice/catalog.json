@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20261230",
+      "title": "상하이 AID, 부스 판매 69% 넘어",
+      "summary": "6월 10~12일 예정. 부스 판매 69% 초과, 5% 조기 할인 12월 31일 종료.",
+      "source": "상하이 은발경제사",
+      "category": "해외 / 시니어 산업전시",
+      "url": "https://shaid.org.cn/%E6%97%A9%E9%B8%9F%E4%BC%98%E6%83%A0%E5%8D%B3%E5%B0%86%E6%88%AA%E6%AD%A2%EF%BD%9C2027%E4%B8%8A%E6%B5%B7%E8%80%81%E5%8D%9A%E4%BC%9A%EF%BC%8C%E6%8A%93%E7%B4%A7%E4%B8%8A%E8%BD%A6%EF%BC%81%E9%93%B6.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "부산 777번, 관광과 저상버스 결합",
+      "summary": "태종대~신해운대역 관광 노선. 전기 저상버스 8대와 캐리어 공간 계획.",
+      "source": "부산일보",
+      "category": "부산 / 관광·교통 접근성",
+      "url": "https://www.busan.com/view/section/view.php?code=2026122808545713676",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "홍콩 ASE, 45+ 생활경험으로 재편",
+      "summary": "5월 15~17일 홍콩 컨벤션센터 1C. 45세 이상을 겨냥한 전시 안내.",
+      "source": "Asia Senior Expo",
+      "category": "해외 / 액티브시니어 전시",
+      "url": "https://www.asiaseniorexpo.com.hk/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "경북, 세계경주포럼과 지역 유산 연계",
+      "summary": "10월 포럼 28개국 연인원 2,500여 명. 상설사무국·체험 콘텐츠 추진.",
+      "source": "경상북도",
+      "category": "경북 / 문화유산·체류 관광",
+      "url": "https://www.gb.go.kr/page/10107/10004.do?boardNo=1370021",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "서울 겨울축제, 전통놀이 건강 챌린지",
+      "summary": "광화문광장 1월 2~10일 행사 안내. 전통놀이 참여 신청은 1월 9일까지.",
+      "source": "서울특별시",
+      "category": "서울 / 참여형 지역축제",
+      "url": "https://news.seoul.go.kr/culture/archives/535603",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "울산 암각화, 시민 미술로 재해석",
+      "summary": "G-ART 국제미술대전 13개 분야 공모. 12월 29일 수상 소식 보도.",
+      "source": "G-ART 미술포럼",
+      "category": "울산 / 참여형 문화전시",
+      "url": "https://gart.imweb.me/27",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "창원, 대학 평생교육 성과공유회",
+      "summary": "12월 22일 창원컨벤션센터 3전시장에 공동 성과공유회 일정 등재.",
+      "source": "창원컨벤션센터",
+      "category": "경남 / 평생교육 전시",
+      "url": "https://www.ceco.co.kr/bbx/board.php?bx_table=01_01&wr_id=16209",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "대구 제야행사, 시민 귀가까지 관리",
+      "summary": "12월 31일 국채보상운동공원 행사. 도시철도 연장·버스 우회 계획.",
+      "source": "연합뉴스",
+      "category": "대구 / 대규모 행사 운영",
+      "url": "https://www.yna.co.kr/view/AKR20261227018900053?section=local/daegu-gyeongbuk/index",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "도쿄 AGen, 세 학문 분야 공동회의",
+      "summary": "3월 31일~4월 4일 도쿄·온라인. 노년학·심리·교육 교차 참가.",
+      "source": "IAFOR",
+      "category": "해외 / 하이브리드 국제회의",
+      "url": "https://agen.iafor.org/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "거제, 흥남철수 기억을 지역 행사로",
+      "summary": "12월 25일 흥남철수 76주년 기념 행사 공식 일정 안내.",
+      "source": "경남축제다모아",
+      "category": "경남 / 역사·기억 관광",
+      "url": "https://festa.gyeongnam.go.kr/index.do?siteCd=302",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261230"
+    },
+    {
       "date": "20261229",
       "title": "하이난 건강산업전, 관광·생활·돌봄 한곳에",
       "summary": "하이커우 12월 25~27일 일정. 개막 보도에 400개 이상 브랜드 소개.",
