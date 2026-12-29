@@ -2,6 +2,33 @@
   "project": "trustacademy",
   "entries": [
     {
+      "date": "20261230",
+      "title": "유언장에 적은 상속인과 장례를 맡을 사람",
+      "summary": "일본의 사후사무 위임계약은 장례와 집 정리 등을 미리 맡긴다.",
+      "source": "일본 사인포스트",
+      "category": "글로벌 트렌드",
+      "url": "https://sign-post.biz/column/shigojimu-about/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=10"
+    },
+    {
+      "date": "20261230",
+      "title": "보험금을 받기까지 어떤 절차가 남을까",
+      "summary": "신탁금 지급일과 장례 첫날 비용을 치를 날을 비교한다.",
+      "source": "미즈호신탁은행",
+      "category": "비즈니스 트렌드",
+      "url": "https://www.mizuho-tb.co.jp/succession/seiho_omoi_todokeru/index.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=10"
+    },
+    {
+      "date": "20261230",
+      "title": "고맙다는 말을 직접 듣는 자리",
+      "summary": "고양시 카페에서 어머니가 아들의 헌사를 직접 들었다.",
+      "source": "조선일보",
+      "category": "라이프스타일",
+      "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/C7PJKUI4TRF2XN4HEO7NT63M6A/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=10"
+    },
+    {
       "date": "20261229",
       "title": "집의 주인과 거주할 사람을 나누는 일본",
       "summary": "일본에서는 배우자가 소유권 없이도 거주권을 얻을 수 있다.",
