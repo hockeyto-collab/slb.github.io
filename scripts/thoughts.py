@@ -38,7 +38,7 @@ def replace_block(src, body):
 def verify_media(a):
     num = a["id"]
     imgs = []
-    for key in (["cover"] if a.get("directSingleImage") is True else ["cover", "summary"]) + (["concept"] if a.get("conceptAlt") else []):
+    for key in (["cover"] if (a.get("directSingleImage") is True or a.get("onePageOriginal") is True) else ["cover", "summary"]) + (["concept"] if a.get("conceptAlt") else []):
         name = f"thoughts/{num}/{key}.webp"
         with Image.open(name) as im:
             if im.format != "WEBP":
@@ -112,7 +112,8 @@ def panel(a, alone=False):
 <span>{label}<span>크게 보기 {icon('zoom')}</span></span></a>"""
 
     single = a.get("directSingleImage") is True and not original
-    section_class = ' class="th-original"' if original else ' class="th-single-image"' if single else ''
+    one_page = original and a.get("onePageOriginal") is True
+    section_class = ' class="th-original th-single-image"' if one_page else ' class="th-original"' if original else ' class="th-single-image"' if single else ''
     channel = ('<span class="th-original-channel">시니어라이프비즈니스 원저작</span>' if original else
                f'<a class="th-channel" href="{BRUNCH}" target="_blank" rel="noopener noreferrer">브런치 {icon("out")}</a>')
     original_link = ('' if original else
@@ -124,8 +125,10 @@ def panel(a, alone=False):
         return (f'<figure class="th-original-figure {extra}">{art(role,label)}'
                 f'<a class="th-direct-download" href="{download}" download="최학희의_단상_{num}_{role}.png">{label} PNG 저장</a></figure>')
     longform = ""
-    visual_block = art('cover','브런치 원본 이미지') if single else art('cover','썸네일') + "\n" + art('summary','한 장 요약')
-    if original:
+    visual_block = '' if one_page else art('cover','브런치 원본 이미지') if single else art('cover','썸네일') + "\n" + art('summary','한 장 요약')
+    if one_page:
+        visual_block = original_art('cover', '한 장 개념도', 'th-cover-art')
+    elif original:
         parts = []
         for i, section in enumerate(a.get("sections", [])):
             heading_level = "h2" if alone else "h4"
@@ -217,7 +220,7 @@ def permalink(a, index):
         "datePublished": a["date"],
         "inLanguage": "ko",
         "author": {"@type": "Person", "name": "최학희", "url": HOME},
-        "image": [cover] if a.get("directSingleImage") is True else [cover, cover.replace("cover.webp", "summary.webp")],
+        "image": [cover] if (a.get("directSingleImage") is True or a.get("onePageOriginal") is True) else [cover, cover.replace("cover.webp", "summary.webp")],
         "url": url,
     }
     if a.get("source") == "original":
@@ -285,14 +288,14 @@ def read_originals():
         if a.get("source") != "original" or key.rsplit("-",1)[1] != a["date"].replace("-",""):
             raise ValueError("Check original source and date")
         if date.fromisoformat(a["date"]) < date(2026, 12, 17) or not all(
-            a.get(k, "").strip() for k in FIELDS + ("signature",)
+            a.get(k, "").strip() for k in (("title", "summaryTitle", "coverAlt", "signature") if a.get("onePageOriginal") is True else FIELDS + ("signature",))
         ) or not valid_body(a):
             raise ValueError("Missing original attribution, title, illustrations or body")
-        if not a.get("sections") or not all(
+        if a.get("onePageOriginal") is not True and (not a.get("sections") or not all(
             isinstance(x.get("heading"), str) and x["heading"].strip() and
             x.get("paragraphs") and all(isinstance(p, str) and p.strip() for p in x["paragraphs"])
             for x in a["sections"]
-        ):
+        )):
             raise ValueError("Check original sections")
         for source in a.get("sources", []):
             url = urlsplit(source.get("url",""))
