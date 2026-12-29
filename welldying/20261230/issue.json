@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "question": "부모님 집을 어떻게 할지 묻기 전에, 어디서 지내고 싶은지 물었나?",
+  "lead": "부모님이 원하는 생활 한 가지를 듣고, 그 생활을 이어 가는 데 필요한 도움을 함께 적어 보자.",
+  "items": [
+    {
+      "title": "집에서 맞는 임종, 2027년 시범사업 추진",
+      "source": "한국 · 라포르시안 12.29",
+      "url": "https://www.rapportian.com/news/articleView.html?idxno=244219",
+      "note": "보건복지부는 2027년 재가임종 시범사업을 시작할 계획이다. 생애 말기 환자가 살던 집에서 지낼 수 있도록 의료·요양·돌봄을 연결한다."
+    },
+    {
+      "title": "양양군, 화장장려금 신청 기간 연장 예고",
+      "source": "한국 · 전국매일신문 12.29",
+      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327092"
+    },
+    {
+      "title": "안부 연락이 끊겼을 때의 대응도 미리 교육",
+      "source": "한국 · 남동뉴스 12.29",
+      "url": "https://www.namdongnews.co.kr/news/articleView.html?idxno=96572"
+    },
+    {
+      "title": "부모 돌봄으로 일을 쉴 때 생기는 비용",
+      "source": "미국 · 위스콘신 공영라디오 12.29",
+      "url": "https://www.wpr.org/news/unpaid-caregiving-aging-parents-toll-primarily-on-women"
+    },
+    {
+      "title": "장례 사전 상담과 긴급 이송 안내를 따로",
+      "source": "일본 · 장례 전문지 소켄 12.28",
+      "url": "https://souken.info/nenmatsu-nenshi-funeral-information-2026/",
+      "note": "소켄은 장례업체 5곳의 연말연시 안내 사례를 소개했다. 사전 상담과 구분해 긴급 연락처, 이송 가능 시간, 화장장 휴무일을 알리라고 제안했다."
+    },
+    {
+      "title": "호스피스 5년을 돌아보며 재택 돌봄 논의",
+      "source": "한국 · 서울일보 12.29",
+      "url": "https://www.seoulilbo.com/news/articleView.html?idxno=874713"
+    },
+    {
+      "title": "가족을 돌보는 청소년과 함께한 외식",
+      "source": "한국 · 비즈트리뷴 12.29",
+      "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365287"
+    },
+    {
+      "title": "부모님과 나누고 싶은 이야기, 집과 돌봄",
+      "source": "일본 · 넥스윌 12.29",
+      "url": "https://prtimes.com/main/html/rd/p/000000094.000082769.html",
+      "note": "일본 40~50대 600명 중 부모와 연말연시 대화를 원하는 298명에게 물었다. 132명은 부모님 집의 활용을, 85명은 돌봄과 거주 희망을 확인하고 싶다고 답했다."
+    },
+    {
+      "title": "컴퓨터로 쓴 유언장에 이름만 손으로 썼다면",
+      "source": "한국 · 뉴시스 12.29",
+      "url": "https://www.newsis.com/view/NISX20261228_0003925670"
+    },
+    {
+      "title": "부모님 댁 정리, 남길 물건부터 묻기",
+      "source": "일본 · 스텐톳테 12.26",
+      "url": "https://stentotte.co.jp/column/kisei-jikka/"
+    }
+  ]
+}
