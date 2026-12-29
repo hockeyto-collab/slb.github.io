@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20261230",
+      "title": "월 50시간에 80만원, 고용보험은?",
+      "summary": "1월부터 고용보험 가입 기준이 월 60시간에서 월 보수 80만원으로 바뀐다.",
+      "source": "고용노동부",
+      "category": "인력·급여",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795800&pWise=main&pWiseMain=T2_2&pWiseMinistry=ministryNews&repCode=A00001",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "내일 눈비, 저녁 교대 길부터 확인",
+      "summary": "31일 전국에 눈비 예보. 강원 내륙·산지와 충북 북부는 눈 2~7cm 예상.",
+      "source": "연합뉴스",
+      "category": "안전·교대",
+      "url": "https://www.yna.co.kr/view/AKR20261229025600530",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "지역 가산, 환자가 더 내는 금액은?",
+      "summary": "1월부터 고시된 지역 가산분만 본인부담 면제. 기본 급여 부담은 종전과 같다.",
+      "source": "보건복지부",
+      "category": "수가·수납",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795773&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "요양보호사 한시가산, 내년에도 이어진다",
+      "summary": "노인요양시설 요양보호사 한시가산 기한을 2027년 말까지 1년 연장한다.",
+      "source": "이편한시스템",
+      "category": "가동률·인건비",
+      "url": "https://www.ejboo.com/notice2/36",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "주야간보호와 방문간호를 함께 찾는 가족",
+      "summary": "정부는 통합재가서비스 기관을 2030년까지 1,400곳으로 늘릴 계획이다.",
+      "source": "보건복지부",
+      "category": "경영·지역 연계",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978941",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "토요일에 퇴원하면 일요일 식사는?",
+      "summary": "경기도는 1월부터 월~토 연간 최대 120식의 맞춤 배달을 시범 운영한다.",
+      "source": "경기도",
+      "category": "퇴원·식사",
+      "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&keyword=&number=72398&page=1&period_1=&period_2=&search=0&subject_Code=BO01",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "호흡기 감염 보고 305건, 환자 수일까",
+      "summary": "잉글랜드 51주차 돌봄시설의 305건은 감염 사건 수다. 환자 수와 다르다.",
+      "source": "영국 보건안보청",
+      "category": "감염·보고",
+      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season/national-flu-and-covid-19-surveillance-report-24-december-2026-week-52",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "TV가 밤새 켜져 있으면 누가 확인할까",
+      "summary": "일본에서 가전제품 전력 사용 변화를 알리는 기기의 실증 참여 시설을 모집했다.",
+      "source": "쇼난국제아카데미",
+      "category": "기술·사생활",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000190620.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "조리식 도입 뒤 남는 설거지 시간",
+      "summary": "일본 급식업체가 냉동 조리식과 재가열 기기·식기·운영 지원을 묶어 출시했다.",
+      "source": "글로벌키친",
+      "category": "급식·원가",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000168476.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
+      "date": "20261230",
+      "title": "메뉴판을 옆자리에서 읽어 보셨나요?",
+      "summary": "일본 치매 체험 전시에 보는 각도에 따라 글자가 달라지는 메뉴판이 등장했다.",
+      "source": "이슈플러스디자인",
+      "category": "여가·가족 참여",
+      "url": "https://prtimes.jp/main/html/rd/p/000000125.000020948.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261230"
+    },
+    {
       "date": "20261229",
       "title": "안부전화 498건, 대화를 마친 건 368건",
       "summary": "서울시 재가 돌봄 실증에서 AI 안부전화의 대화 완료율은 73.9%였다.",
