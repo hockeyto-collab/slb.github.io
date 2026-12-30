@@ -69,10 +69,10 @@ def stamp(a):
     )
 
 
-def teaser(a):
-    return f"""<a class="th-home" href="daily.html#thoughts"><span class="wrap th-home-row">
+def teaser(a, label="최학희의 단상"):
+    return f"""<a class="th-home" href="thought-{a['id']}.html"><span class="wrap th-home-row">
 <img src="thoughts/{a['id']}/cover.webp" width="64" height="64" alt="">
-<span class="th-home-kicker">최학희의 단상</span>
+<span class="th-home-kicker">{h(label)}</span>
 <strong>{h(a['title'])}</strong>
 <span class="th-home-lede">{h(a['summaryTitle'])}</span>
 <span class="th-home-go">단상 읽기 {icon('right')}</span>
@@ -332,7 +332,10 @@ def build(ids):
         lookup[a["id"]] = a
     latest = max(articles + originals, key=lambda x: (
         x["date"], x.get("source") == "original", str(x["id"])))
-    index = version_assets(replace_block(read("index.html"), teaser(latest)))
+    # Keep the personal original and the latest Brunch post separate on the home page.
+    newest_original = max(originals, key=lambda x: (x["date"], x["id"])) if originals else None
+    teasers = ([teaser(newest_original)] if newest_original else []) + ([teaser(articles[0], "브런치 최신 단상")] if articles else [])
+    index = version_assets(replace_block(read("index.html"), "\n".join(teasers)))
     output = {
         archive: json.dumps(articles, ensure_ascii=False, indent=2) + "\n",
         "index.html": index,

@@ -15,3 +15,30 @@
 .slb-today .today-mark{gap:8px}.slb-today time{padding-left:8px}
 .slb-today .today-mark,.slb-today .today-go,.slb-today time{font-size:13px}
 }
+
+/* Personal writing leads the homepage; keep daily/research markers independent. */
+.institutional.page-home .slb-dashboard-news.slb-home-thoughts{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid #183b66;border-bottom:1px solid #d6dfe7;background:#f7f9fb}
+.institutional.page-home .slb-dashboard-news.slb-home-thoughts .th-home{grid-column:auto;border:0;border-radius:0;background:transparent;min-height:92px}
+.institutional.page-home .slb-dashboard-news.slb-home-thoughts .th-home+.th-home{border-left:1px solid #d6dfe7}
+.institutional.page-home .slb-home-thoughts .th-home .th-home-row{grid-template-columns:64px minmax(0,1fr) auto;gap:3px 12px;padding:12px 15px}
+.institutional.page-home .slb-home-thoughts .th-home img{width:64px;height:64px;border-radius:5px}
+.institutional.page-home .slb-home-thoughts .th-home-kicker{font-size:13px;color:#204d76}
+.institutional.page-home .slb-home-thoughts .th-home strong{font-size:17px;line-height:1.35}
+.institutional.page-home .slb-home-thoughts .th-home-lede{display:block;font-size:13px;line-height:1.4;color:#52657b}
+.institutional.page-home .slb-home-thoughts .th-home:is(:hover,:focus-visible){background:#edf3f8}
+.institutional.page-home .slb-home-thoughts .th-home:focus-visible{outline:2px solid #204d76;outline-offset:-2px}
+.institutional.page-home .slb-dashboard-latest .slb-dashboard-news{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.institutional.page-home .slb-dashboard-latest .slb-today{grid-column:1/-1;border:0;border-bottom:1px solid #d6dfe7;background:#f3f7f7;min-width:0}
+.institutional.page-home .slb-dashboard-latest .slb-today:is(:hover,:focus-visible){background:#e8f3f0}
+.institutional.page-home .slb-dashboard-latest .slb-project-entry{grid-column:auto}
+@media(max-width:760px){
+  .institutional.page-home .slb-dashboard-news.slb-home-thoughts{grid-template-columns:minmax(0,1fr)}
+  .institutional.page-home .slb-dashboard-news.slb-home-thoughts .th-home{min-height:0}
+  .institutional.page-home .slb-dashboard-news.slb-home-thoughts .th-home+.th-home{border-left:0;border-top:1px solid #d6dfe7}
+  .institutional.page-home .slb-home-thoughts .th-home .th-home-row{grid-template-columns:52px minmax(0,1fr) auto;gap:2px 9px;padding:9px 10px}
+  .institutional.page-home .slb-home-thoughts .th-home img{width:52px;height:52px}
+  .institutional.page-home .slb-home-thoughts .th-home-kicker{font-size:12px}
+  .institutional.page-home .slb-home-thoughts .th-home strong{font-size:15px}
+  .institutional.page-home .slb-home-thoughts .th-home-lede{font-size:12px}
+  .institutional.page-home .slb-dashboard-latest .slb-dashboard-news{grid-template-columns:minmax(0,1fr)}
+}
