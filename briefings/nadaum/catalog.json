@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20261231",
+      "title": "동네 복지관에서 내 사연이 라디오 방송이 된다",
+      "summary": "판교노인종합복지관, 주 3회 보이는 라디오·회원 사연 접수",
+      "source": "판교노인종합복지관",
+      "category": "유산",
+      "url": "https://www.pangyonoin.or.kr/story/calendar_view.html?day=28&id_position_move=calSelId&month=12&today=Mon&year=2026",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "동네 카페가 주민 모임을 위한 거점이 된다",
+      "summary": "미야마시 미칸카페 제3회, 참가비 무료·1인 1주문",
+      "source": "미야마시 공식 홈페이지",
+      "category": "지역사회",
+      "url": "https://www.city.miyama.lg.jp/s025/kenko/070/20261013134815.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "청년과 55세 이상 주민이 함께 고른 노래를 합창한다",
+      "summary": "Voices Together, 7회 연습 일정·교통권 지원·1월 발표 예정",
+      "source": "Next Generation Arts",
+      "category": "어울림",
+      "url": "https://nextgenerationarts.squarespace.com/voices-together",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "스마트폰 사용이 막히면 동네 테크카페로 간다",
+      "summary": "그린벨트시 Senior Tech Café, 11월 13명·기술 문제 19건",
+      "source": "그린벨트시 업무보고",
+      "category": "라이프스타일",
+      "url": "https://www.greenbeltmd.gov/DocumentCenter/View/8156/12042026-Weekly-Report-PDF#page=11",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "97세 주민도 연말 음악회의 무대에 올랐다",
+      "summary": "장성군노인복지관 12월 29일 첫 작은 음악회",
+      "source": "아시아경제",
+      "category": "자기다움",
+      "url": "https://view.asiae.co.kr/article/2026122922444735721",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "병원에서도 일상의 물건이 음악과 그림의 소재가 된다",
+      "summary": "뉴엄병원 6주 창작 프로그램, 매주 약 10명 참여 기회",
+      "source": "Vital Arts",
+      "category": "자기다움",
+      "url": "https://www.vitalarts.org.uk/participation/creativepathways/musicalstilllife",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "12세부터 노년까지, 동네에서 서예를 함께 배운다",
+      "summary": "우들랜즈 주민 네트워크 서예 모임, 매주 월요일 저녁",
+      "source": "onePA·우들랜즈 주민 네트워크",
+      "category": "취향",
+      "url": "https://www.onepa.gov.sg/events/woodlands-zone-4-chinese-calligraphy-interest-group-74596976",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "치매 진단 이후에도 미술관에서 창작을 이어간다",
+      "summary": "QUT 윌리엄 로빈슨 갤러리, 무료 창작·요청 시 이동 지원",
+      "source": "QUT William Robinson Gallery",
+      "category": "취향",
+      "url": "https://www.wrgallery.qut.edu.au/whats-on/events-folder/talk-and-make",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "오프라인 취향을 찾는 디지털 동네 게시판",
+      "summary": "당근 시니어 온, 강좌·창업·문화행사·중고 나눔 정보",
+      "source": "당근 카페 공개 페이지",
+      "category": "라이프스타일",
+      "url": "https://cafe.daangn.com/5060-yeogachwim",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "나무를 깎으며 15년 넘게 모인 이웃들",
+      "summary": "밸리 시니어센터 목조각 모임, 약 22명 회원·일부 15년 이상 활동",
+      "source": "코위찬 지역 커뮤니티",
+      "category": "유산",
+      "url": "https://northcowichansafety.ca/senior-resources/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20261231"
+    },
+    {
       "date": "20261230",
       "title": "70세 이상 봉사자가 90대 이웃의 식탁을 지킨다",
       "summary": "신베이 반신지역협회, 조리 봉사자 모두 70세 이상",
