@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20261231",
+      "title": "연금저축과 IRP, 오늘 몇 시에 마감할까?",
+      "summary": "올해 세액공제 대상 납입은 오늘까지다. 같은 증권사도 계좌별로 마감이 다를 수 있다.",
+      "source": "동아일보",
+      "category": "연금계좌",
+      "url": "https://www.donga.com/news/Economy/article/all/20261214/135198560/1",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "자녀 소득 때문에 포기한 희귀질환 의료비",
+      "summary": "1월부터 799개 질환에 부양의무자 기준을 없앤다. 환자 가구 기준은 남는다.",
+      "source": "정책브리핑",
+      "category": "의료비",
+      "url": "https://www.korea.kr/news/reporterView.do?newsId=148977852&pWise=main&pWiseMain=H1&pageIndex=1",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "간호·간병료 수가 9% 인상, 내가 낼 돈은?",
+      "summary": "새해 통합병동 간호·간병료 수가가 9% 오른다. 내 입원비 전체의 인상률과는 다르다.",
+      "source": "보건복지부",
+      "category": "간병비",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "보험 교체 권유, 기존 보장부터 대조한다",
+      "summary": "1월 1일 보험 판매수수료 분급제가 시작된다. 2027~28년에는 4년 분급을 적용한다.",
+      "source": "금융위원회",
+      "category": "보험",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796030&pWiseMinistry=ministryNews&repCode=C00003&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "단시간 근로, 최저임금 월 환산액 읽는 법",
+      "summary": "새해 최저시급은 1만 700원이다. 월 223만 6,300원은 월 209시간 기준이다.",
+      "source": "고용노동부",
+      "category": "근로소득",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156773394&pWise=mSub&pWiseSub=C4",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "2009년생 자녀의 첫 국민연금 한 달",
+      "summary": "2027년부터 만 18세가 되는 청년은 첫 한 달 보험료 지원을 신청할 수 있다.",
+      "source": "문체부",
+      "category": "국민연금",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978968&pWise=main&pWiseMain=L3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "월세 공제 한도 1,400만 원은 추진안",
+      "summary": "정부가 월세 세액공제 대상 한도를 연 1천만 원에서 1,400만 원으로 높이는 안을 내놨다.",
+      "source": "재정경제부",
+      "category": "월세",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978974&pWise=sub&pWiseSub=R3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "주택연금 정산 때 집값이 모자라면?",
+      "summary": "집을 팔아 대출을 갚고 부족한 돈은 특별한 사정이 없으면 상속인에게 청구하지 않는다.",
+      "source": "주택금융공사",
+      "category": "주택연금",
+      "url": "https://www.hf.go.kr/cms/etcResourceDown.do?key=%24cms%24EwBmBYGkHsCcFMCGA7A+gCWgW3qgCvMgM4CW0aAisgIKqjACsI4AjAwHQAOAJgGZA&site=%24cms%24NYeyA",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "캐나다 노령보장연금, 1분기 0.4% 인상",
+      "summary": "캐나다 노령보장연금(OAS)은 2027년 1~3월에 전 분기보다 0.4% 오른다.",
+      "source": "캐나다 정부",
+      "category": "해외 연금",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "무료 연금 점검 뒤 당일 이체를 재촉한다면",
+      "summary": "영국 감독기관은 무료 연금 검토 제안과 서명을 재촉하는 영업을 사기 위험 신호로 든다.",
+      "source": "영국 연금감독청",
+      "category": "사기 예방",
+      "url": "https://www.thepensionsregulator.gov.uk/pension-scams",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20261231"
+    },
+    {
       "date": "20261230",
       "title": "오늘 저녁 복지 전산 작업, 방문 신청은 계속",
       "summary": "전산 작업 기간에도 업무시간에 방문 상담과 신청이 가능하다.",
