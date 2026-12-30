@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20261231",
+      "title": "멜버른, 노후의 선택을 돕는 무료 전시",
+      "summary": "3월 12~13일. 70개 이상 기업 예정, 금융·돌봄·디지털 안전 강연.",
+      "source": "Ageing Well Expo",
+      "category": "해외 · 시니어 산업전시",
+      "url": "https://www.ageingwellexpo.com.au/melbourne/about",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "함양 곶감축제, 체험과 재방문 연계",
+      "summary": "1월 8~10일 150여 부스 계획. 농가 15곳 시식 스탬프, 쉼터 운영.",
+      "source": "쿠키뉴스",
+      "category": "경남 · 지역체험·소비",
+      "url": "https://www.kukinews.com/article/view/kuk202612300015",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "고성공룡박물관, 6개 전시실 새 단장",
+      "summary": "1월 12일 재개관. 실감영상·체험·도서관·전망 공간을 결합한다.",
+      "source": "경남신문",
+      "category": "경남 · 세대공동 체험",
+      "url": "https://www.knnews.co.kr/m2/mView.php?gubun=news&idxno=1558733",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "핀란드 NKG, 학술회의와 문화 체류",
+      "summary": "6월 16~18일. 발표 초록 1월 17일 마감, 조기등록 550유로(일반).",
+      "source": "위베스퀼레대",
+      "category": "해외 · 국제 노년학회의",
+      "url": "https://www.jyu.fi/en/events/28th-nordic-congress-of-gerontology-nkg",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "싱가포르, 건강·여행·금융 한자리",
+      "summary": "5월 13~16일 Singapore EXPO 무료 입장 안내. 생활상품과 여행·금융 전시.",
+      "source": "Seniors Fair SG",
+      "category": "해외 · 시니어 소비전시",
+      "url": "https://seniorsfair.sg/about",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "부산 MICE, AI 포럼과 재직자 교육",
+      "summary": "12월 11일 벡스코 행사 안내. AI 전략 포럼, 콘텐츠 공모, 실무교육 구성.",
+      "source": "부산관광마이스진흥회",
+      "category": "부산 · MICE 실무교육",
+      "url": "https://www.btma.or.kr/default/news/news01.php?com_board_basic=read_form&com_board_id=1&com_board_idx=134&sub=01",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "울산대 평생교육, 한국화 작품 전시",
+      "summary": "12월 30일~1월 4일 울산문화예술회관 제4전시장. 수묵담채·산수화.",
+      "source": "울산문화예술회관",
+      "category": "울산 · 평생교육·전시",
+      "url": "https://ulsan.go.kr/ucac/art/page.do?cmd=2&mnu_code=mnu001003&per_sn=458&res_cate=ResCateCD_002",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "대구 건축박람회에서 주거개선 비교",
+      "summary": "1월 7~10일 EXCO. 건축자재·창호·안전·냉난방·스마트홈 등 전시.",
+      "source": "동아전람",
+      "category": "대구 · 주거·공간 전시",
+      "url": "https://dong-afairs.co.kr/sub_introduction/fair2.php",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "안동 하회마을, 전통놀이와 새해 체험",
+      "summary": "1월 1일 하회마을 화산·하회장터. 풍물공연·기원제·별신굿 탈놀이 예정.",
+      "source": "한국일보",
+      "category": "경북 · 전통문화 관광",
+      "url": "https://www.hankookilbo.com/news/article/A2026123013130004989",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "서울 명절 선물전, 바이어와 소비자 연결",
+      "summary": "12월 27~29일 SETEC. 건강상품·농특산물·생활용품 전시, 가구전 동시 개최.",
+      "source": "SETEC",
+      "category": "서울 · B2B·생활용품 유통",
+      "url": "https://setec.or.kr/front/schedule/view.do?sIdx=2296",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20261231"
+    },
+    {
       "date": "20261230",
       "title": "상하이 AID, 부스 판매 69% 넘어",
       "summary": "6월 10~12일 예정. 부스 판매 69% 초과, 5% 조기 할인 12월 31일 종료.",
