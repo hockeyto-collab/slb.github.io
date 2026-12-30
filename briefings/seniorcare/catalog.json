@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20261231",
+      "title": "66세 이상 의료급여 검진에 5개 항목 추가",
+      "summary": "1월 1일부터 흉부방사선·소변·혈액·혈압·구강 검사를 추가한다.",
+      "source": "보건복지부",
+      "category": "건강검진·보호자",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "간호·간병료 9% 인상, 어느 병동일까",
+      "summary": "내년 9% 인상 대상은 급성기 병원 통합병동의 간호·간병료다.",
+      "source": "보건복지부",
+      "category": "수가·전원 상담",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "기본급 권고액, 우리 급여표와 맞을까",
+      "summary": "사회복지시설 기본급 권고기준은 3.9% 오른다. 실제 보수는 시설별로 다르다.",
+      "source": "보건복지부",
+      "category": "인건비·채용",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978812",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "소방 자체점검 보고, 정부24에서 찾는다",
+      "summary": "12월 30일부터 정부24에서 자체점검 보고 등 소방민원 18종을 찾을 수 있다.",
+      "source": "행정안전부",
+      "category": "소방·행정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795762",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "퇴원 후 집에서 먹는 식사, 누가 살피나",
+      "summary": "정부가 2027년 가정 내 식생활을 지원할 방문영양 시범사업을 추진한다.",
+      "source": "보건복지부",
+      "category": "통합돌봄·퇴원",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795829",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "배회감지기 경보 뒤, 누가 전화를 받나",
+      "summary": "서울 강서구는 위험 신호가 오면 관제센터가 본인과 보호자에게 연락한다.",
+      "source": "뉴시스",
+      "category": "안전기술·가족",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929785",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "월세보다 이사비가 입주를 늦춘다면",
+      "summary": "오사카 한 고령자 주택이 신규 입주자의 이사비와 가재도구 처분비를 부담한다.",
+      "source": "오오조라",
+      "category": "입주·가동률",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000194697.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "같은 240g 새해 죽, 열량은 다르다",
+      "summary": "업체 기준 칠초죽 240g은 기존 164kcal, 신제품 약 290kcal다.",
+      "source": "시닥스푸드서비스",
+      "category": "영양·행사식",
+      "url": "https://prtimes.jp/main/html/rd/p/000000018.000180760.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "돌봄 가족의 퇴근 뒤, 남는 집안일은",
+      "summary": "일본 정부가 세제개편안에 가사 지원비 공제를 담았다. 2028년 도입 구상이다.",
+      "source": "개호뉴스 Joint",
+      "category": "가족돌봄·고용",
+      "url": "https://www.joint-kaigo.com/articles/51597/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
+      "date": "20261231",
+      "title": "다시 한번 아침 장터에 서고 싶다",
+      "summary": "일본 고령자 주택 직원들이 입주자와 함께 아침 장터 복귀를 준비했다.",
+      "source": "골드에이지",
+      "category": "여가·관계",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000098305.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20261231"
+    },
+    {
       "date": "20261230",
       "title": "월 50시간에 80만원, 고용보험은?",
       "summary": "1월부터 고용보험 가입 기준이 월 60시간에서 월 보수 80만원으로 바뀐다.",
