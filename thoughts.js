@@ -1,9 +1,103 @@
 /* Enhance the server-rendered essay. Text, artwork links and original source work without JavaScript. */
-(() => {
+(async () => {
   'use strict';
   const $ = selector => document.querySelector(selector);
-  const feature = $('#thoughts');
-  if (!feature) return;
+  let feature = $('#thoughts');
+  const home = $('.slb-home-thoughts .th-home');
+  if (!feature && !home) return;
+
+  // A newly approved article might be published by another editor before the
+  // static views are rebuilt. Use the same public editorial indexes, never
+  // the news/research suggestions, to reconcile the two entry points.
+  const compare = (a, b) => b.date.localeCompare(a.date) ||
+    Number(/^\d+$/.test(String(b.id))) - Number(/^\d+$/.test(String(a.id))) ||
+    (Number(b.id) - Number(a.id) || String(b.id).localeCompare(String(a.id)));
+  async function readIndex(path) {
+    try {
+      const response = await fetch(path, {cache:'no-cache'});
+      const items = response.ok ? await response.json() : null;
+      return Array.isArray(items) ? items : null;
+    } catch { return null; }
+  }
+  const indices = await Promise.all([
+    readIndex('thoughts/archive.json'), readIndex('thoughts/originals.json')
+  ]);
+  const approved = indices.every(Array.isArray) ? [...indices[0], ...indices[1]].filter(item =>
+    item && /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
+    typeof item.title === 'string' && typeof item.summaryTitle === 'string' &&
+    (typeof item.id === 'number' && Number.isInteger(item.id) && item.id > 0 ||
+      typeof item.id === 'string' && /^[a-z][a-z0-9-]*-\d{8}$/.test(item.id) &&
+      item.source === 'original' && item.id.endsWith(item.date.replace(/-/g, '')))
+  ).sort(compare) : [];
+  const latest = approved[0];
+  const newerThan = (candidate, id, date) => candidate && candidate.date >= (date || '') &&
+    String(candidate.id) !== String(id) && (!date || compare(candidate, {id, date}) < 0);
+  if (home) {
+    const time = home.querySelector('time'), title = home.querySelector('strong');
+    const lede = home.querySelector('.th-home-lede'), image = home.querySelector('img');
+    const id = home.getAttribute('href')?.match(/thought-([^/]+)\.html$/)?.[1] ||
+      image?.getAttribute('src')?.match(/thoughts\/([^/]+)\/cover\.webp$/)?.[1];
+    if (time && title && lede && image && newerThan(latest, id, time.dateTime)) {
+      // The original approved page must exist before presenting a new link.
+      try {
+        const response = await fetch('thought-' + latest.id + '.html', {cache:'no-cache'});
+        const doc = response.ok ? new DOMParser().parseFromString(await response.text(), 'text/html') : null;
+        if (doc?.querySelector('#thoughts')?.dataset.id === String(latest.id)) {
+          home.href = 'thought-' + latest.id + '.html';
+          time.dateTime = latest.date;
+          time.textContent = latest.date.replace(/-/g, '. ');
+          title.textContent = latest.title;
+          lede.textContent = latest.summaryTitle;
+          image.src = 'thoughts/' + latest.id + '/cover.webp';
+        }
+      } catch { /* Keep the working static card. */ }
+    }
+    if (!feature) return;
+  }
+
+  const rolling = !document.body.classList.contains('th-page') && /(?:^|\/)daily\.html$/.test(location.pathname);
+  if (rolling && newerThan(latest, feature.dataset.id, feature.querySelector('.th-meta time')?.dateTime)) {
+    try {
+      const response = await fetch('thought-' + latest.id + '.html', {cache:'no-cache'});
+      const doc = response.ok ? new DOMParser().parseFromString(await response.text(), 'text/html') : null;
+      const next = doc?.querySelector('#thoughts');
+      if (next?.dataset.id === String(latest.id) && next.querySelector('.th-title') &&
+          next.querySelector('.th-actions') && next.querySelector('#th-archive')) {
+        // Adapt the published full article to a research feature, retaining its
+        // original media, source links, and share dialog.
+        const title = next.querySelector('.th-title');
+        const h3 = doc.createElement('h3'), link = doc.createElement('a');
+        h3.className = 'th-title'; link.href = 'thought-' + latest.id + '.html';
+        link.textContent = latest.title; h3.append(link); title.replaceWith(h3);
+        const heading = next.querySelector('#th-heading');
+        if (heading?.tagName !== 'H2') {
+          const h2 = doc.createElement('h2'); h2.id = 'th-heading';
+          h2.append(...heading.childNodes); heading.replaceWith(h2);
+        }
+        next.querySelector('.th-original-channel, .th-channel')?.remove();
+        const full = doc.createElement('a');
+        full.className = 'th-permalink'; full.href = 'thought-' + latest.id + '.html';
+        full.textContent = '단상 전문 페이지';
+        next.querySelector('.th-actions').prepend(full);
+        next.querySelector('#th-archive-title').textContent = '전체 단상';
+        if (next.querySelector('.th-essay .th-text')?.children.length > 1) {
+          const text = next.querySelector('.th-essay .th-text');
+          const detail = doc.createElement('details'), summary = doc.createElement('summary');
+          const rest = doc.createElement('div');
+          detail.className = 'th-full'; summary.textContent = '단상 전문 펼쳐보기';
+          rest.className = 'th-text';
+          while (text.children.length > 1) rest.append(text.children[1]);
+          text.classList.add('th-preview');
+          detail.append(summary, rest); text.after(detail);
+          const signature = next.querySelector('.th-essay .th-by');
+          if (signature) detail.append(signature);
+        }
+        const replacement = document.importNode(next, true);
+        feature.replaceWith(replacement);
+        feature = replacement;
+      }
+    } catch { /* Keep the working static feature and archive. */ }
+  }
 
   function setupDialog(dialog) {
     if (!dialog || typeof dialog.showModal !== 'function') return null;
@@ -182,14 +276,8 @@
     archive.hidden = false;
     if (location.hash === '#thought-research') $('#thought-research')?.scrollIntoView();
   }
-  async function readIndex(path) {
-    try {
-      const response = await fetch(path, {cache:'no-cache'});
-      const items = response.ok ? await response.json() : [];
-      return Array.isArray(items) ? items : [];
-    } catch {
-      return []; // Keep the other collection usable if one request fails.
-    }
-  }
-  Promise.all([readIndex('thoughts/archive.json'), readIndex('thoughts/research.json'), readIndex('thoughts/originals.json'), readIndex('thoughts/sns.json')]).then(bindArchive);
+  const [research, sns] = await Promise.all([
+    readIndex('thoughts/research.json'), readIndex('thoughts/sns.json')
+  ]);
+  bindArchive([indices[0] || [], research || [], indices[1] || [], sns || []]);
 })();

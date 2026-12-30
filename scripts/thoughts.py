@@ -11,7 +11,6 @@ from datetime import date
 from html import escape as h
 from pathlib import Path
 from urllib.parse import urlsplit
-from PIL import Image, ImageChops
 
 HOME = "https://seniorlifebusiness.vercel.app/"
 ORIGIN = HOME
@@ -36,6 +35,7 @@ def replace_block(src, body):
 
 
 def verify_media(a):
+    from PIL import Image, ImageChops
     num = a["id"]
     imgs = []
     for key in (["cover"] if (a.get("directSingleImage") is True or a.get("onePageOriginal") is True) else ["cover", "summary"]) + (["concept"] if a.get("conceptAlt") else []):
@@ -75,12 +75,12 @@ def latest_order(a):
 
 
 def teaser(a):
-    return f"""<a class="th-home" href="daily.html#thoughts"><span class="wrap th-home-row">
+    return f"""<a class="th-home" href="thought-{a['id']}.html"><span class="wrap th-home-row">
 <img src="thoughts/{a['id']}/cover.webp" width="64" height="64" alt="">
 <span class="th-home-kicker">최학희의 단상 {stamp(a)}</span>
 <strong>{h(a['title'])}</strong>
 <span class="th-home-lede">{h(a['summaryTitle'])}</span>
-<span class="th-home-go">전체 단상 보기 {icon('right')}</span>
+<span class="th-home-go">단상 전문 보기 {icon('right')}</span>
 </span></a>"""
 
 def paragraph_html(paragraphs):
@@ -131,7 +131,7 @@ def panel(a, alone=False):
     longform = ""
     visual_block = '' if one_page else art('cover','브런치 원본 이미지') if single else art('cover','썸네일') + "\n" + art('summary','한 장 요약')
     if one_page:
-        visual_block = original_art('cover', '한 장 개념도', 'th-cover-art')
+        visual_block = original_art('cover', a.get('coverLabel', '한 장 개념도'), 'th-cover-art')
     elif original:
         parts = []
         for i, section in enumerate(a.get("sections", [])):
@@ -201,6 +201,7 @@ def panel(a, alone=False):
 
 
 def permalink(a, index):
+    from PIL import Image
     header = re.search(r'<header class="site-header">.*?</header>', index, re.S)[0]
     header = header.replace(' aria-current="page"', "").replace(
         'class="daily-nav"', 'class="daily-nav" aria-current="page"'
@@ -255,7 +256,7 @@ def permalink(a, index):
 <link rel="stylesheet" href="institutional.css?v=20261212-1">
 <link rel="stylesheet" href="daily-entry.css?v=20261218">
 <link rel="stylesheet" href="daily.css?v=20261218">
-<link rel="stylesheet" href="thoughts.css?v=20261230-unified">
+<link rel="stylesheet" href="thoughts.css?v=20261230-sync">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261226-original"></script>
 <script defer src="thoughts.js?v=20261226-original"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
@@ -310,7 +311,42 @@ def read_originals():
 
 
 def version_assets(src):
-    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261230-unified", src)
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261230-sync", src)
+
+
+def approved_thoughts():
+    return json.loads(read("thoughts/archive.json")) + read_originals()
+
+
+def latest_thought(articles=None, as_of=None):
+    articles = approved_thoughts() if articles is None else articles
+    candidates = [a for a in articles if as_of is None or a["date"] <= as_of]
+    return max(candidates, key=latest_order) if candidates else None
+
+
+def sync_views(articles=None):
+    """Reconcile the homepage, rolling research, current dated issue and future template."""
+    articles = approved_thoughts() if articles is None else articles
+    latest = latest_thought(articles)
+    if latest is None:
+        raise ValueError("No approved thoughts")
+    index = version_assets(replace_block(read("index.html"), teaser(latest)))
+    if 'src="thoughts.js?' not in index:
+        index = index.replace('</head>', '<script defer src="thoughts.js?v=20261230-sync"></script>\n</head>', 1)
+    daily = version_assets(replace_block(read("daily.html"), panel(latest)))
+    output = {
+        "index.html": index,
+        "daily.html": daily,
+        "scripts/daily.template.html": version_assets(replace_block(
+            read("scripts/daily.template.html"), panel(latest).replace("$", "$$"))),
+    }
+    edition = re.search(r'<main[^>]*data-edition="(\d{4}-\d{2}-\d{2})"', daily)
+    if edition:
+        issue = Path("daily-" + edition[1].replace("-", "") + ".html")
+        dated_latest = latest_thought(articles, edition[1])
+        if issue.exists() and dated_latest:
+            output[str(issue)] = version_assets(replace_block(read(issue), panel(dated_latest)))
+    return output
 
 
 def build(ids):
@@ -334,27 +370,18 @@ def build(ids):
         if a["id"] in lookup:
             raise ValueError("Duplicate original " + a["id"])
         lookup[a["id"]] = a
-    latest = max(articles + originals, key=latest_order)
-    index = version_assets(replace_block(read("index.html"), teaser(latest)))
-    output = {
-        archive: json.dumps(articles, ensure_ascii=False, indent=2) + "\n",
-        "index.html": index,
-    }
-    block = panel(latest)
-    output["daily.html"] = version_assets(replace_block(read("daily.html"), block))
-    # Keep a static copy in the daily template. Its morning build needs no new dependencies.
-    template = "scripts/daily.template.html"
-    output[template] = version_assets(replace_block(read(template), block.replace("$", "$$")))
+    latest = latest_thought(articles + originals)
+    output = sync_views(articles + originals)
+    output[archive] = json.dumps(articles, ensure_ascii=False, indent=2) + "\n"
+    index = output["index.html"]
     for key in ids:
         verify_media(lookup[key])
         output[f"thought-{key}.html"] = permalink(lookup[key], index)
         # A standalone original belongs on its own day's dated issue as well as the rolling hub.
-        if lookup[key].get("source") == "original" or lookup[key].get("directSingleImage") is True:
-            issue = Path("daily-" + lookup[key]["date"].replace("-","") + ".html")
-            if issue.exists():
-                same_day = [a for a in articles + originals if a["date"] <= lookup[key]["date"]]
-                dated_latest = max(same_day, key=latest_order)
-                output[str(issue)] = version_assets(replace_block(read(issue), panel(dated_latest)))
+        issue = Path("daily-" + lookup[key]["date"].replace("-","") + ".html")
+        if issue.exists():
+            dated_latest = latest_thought(articles + originals, lookup[key]["date"])
+            output[str(issue)] = version_assets(replace_block(read(issue), panel(dated_latest)))
     sitemap = read("sitemap.xml")
     ids_to_list = articles + originals
     ids_to_replace = "|".join(re.escape(str(a["id"])) for a in ids_to_list)
@@ -374,6 +401,11 @@ def build(ids):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        raise SystemExit("Provide a Brunch post ID or an original slug")
-    build([int(arg) if arg.isdigit() else arg for arg in sys.argv[1:]])
+    if sys.argv[1:] == ["--sync-only"]:
+        for name, content in sync_views().items():
+            Path(name).write_text(content, encoding="utf-8")
+        print("Latest thought synchronized:", latest_thought()["title"])
+    else:
+        if len(sys.argv) < 2:
+            raise SystemExit("Provide a Brunch post ID, original slug or --sync-only")
+        build([int(arg) if arg.isdigit() else arg for arg in sys.argv[1:]])

@@ -7,6 +7,7 @@ from html import escape as esc
 from urllib.parse import urlsplit
 import json, re, sys
 from string import Template
+from thoughts import approved_thoughts, latest_thought, panel, teaser, replace_block, version_assets
 
 home = 'https://seniorlifebusiness.vercel.app/'
 base = home
@@ -58,6 +59,8 @@ editions.sort(key=lambda a:a['date'],reverse=True)
 latest=editions[0]['date']==iso
 slug='daily-'+code+'.html'
 index=Path('index.html').read_text()
+approved=approved_thoughts()
+latest_essay=latest_thought(approved)
 header=re.search('<header class="site-header">.*?</header>',index,re.S)[0].replace(' aria-current="page"','').replace('class="daily-nav"','class="daily-nav" aria-current="page"')
 footer=re.search('<footer class="site-footer">.*?</footer>',index,re.S)[0]
 require('daily.html' in header,'Missing daily navigation')
@@ -93,6 +96,9 @@ def render(is_latest):
         picks='\n'.join(picks),rows='\n'.join(rows),filters=filters,books=books,
         latest='' if is_latest else '<a class="dt-latest" href="daily.html">최신호 보기 '+icon('arrow')+'</a>',
         **{k:icon(k) for k in icons})
+    essay=latest_essay if is_latest else latest_thought(approved, iso)
+    if essay:
+        html=version_assets(replace_block(html, panel(essay)))
     save(target,html)
 if latest:
     def update(match):
@@ -103,6 +109,10 @@ if latest:
     index,count=re.subn('<!--daily:start-->.*?<!--daily:end-->',update,index,flags=re.S)
     require(count==1,'Missing homepage marker')
     render(True)
+    if latest_essay:
+        index=version_assets(replace_block(index,teaser(latest_essay)))
+        if 'src="thoughts.js?' not in index:
+            index=index.replace('</head>', '<script defer src="thoughts.js?v=20261230-sync"></script>\n</head>', 1)
     save('index.html',index)
 render(False)
 sitemap=Path('sitemap.xml').read_text()
