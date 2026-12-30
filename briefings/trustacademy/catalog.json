@@ -2,6 +2,33 @@
   "project": "trustacademy",
   "entries": [
     {
+      "date": "20261231",
+      "title": "문화재를 지키고 싶다면 어디로 갈까",
+      "summary": "교토의 문화재 보존단체와 은행이 기부 상담을 연결한다.",
+      "source": "일본 교토은행",
+      "category": "글로벌 트렌드",
+      "url": "https://www.kyotobank.co.jp/news/2026/1210_02.pdf",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=11"
+    },
+    {
+      "date": "20261231",
+      "title": "기부신탁 협약과 내 계약 사이",
+      "summary": "기관 간 협약과 개인이 정할 지급 조건을 구분한다.",
+      "source": "H감염질환재단",
+      "category": "비즈니스 트렌드",
+      "url": "https://www.hcdf.or.kr/notice-detail.html?id=359b6724-b381-4eae-8023-0b50d366778d",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=11"
+    },
+    {
+      "date": "20261231",
+      "title": "이름을 남기지 않고도 27년을 이어 온 기부",
+      "summary": "전주의 익명 기부가 27년째 이어졌다.",
+      "source": "연합뉴스",
+      "category": "라이프스타일",
+      "url": "https://www.yna.co.kr/view/AKR20261230085500055?section=local%2Fjeonbuk%2Findex",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=11"
+    },
+    {
       "date": "20261230",
       "title": "유언장에 적은 상속인과 장례를 맡을 사람",
       "summary": "일본의 사후사무 위임계약은 장례와 집 정리 등을 미리 맡긴다.",
