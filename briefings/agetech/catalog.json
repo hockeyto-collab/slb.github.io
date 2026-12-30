@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20261231",
+      "title": "카드는 31일까지, 상담은 28일까지",
+      "summary": "이코마시 기프트카드는 계산대에서 잔액을 볼 수 없어 고객이 먼저 확인해야 한다.",
+      "source": "이코마시",
+      "category": "생활 결제·고객 지원",
+      "url": "https://www.city.ikoma.lg.jp/0000040250.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "울산, 카드 발급 뒤에 남은 한 단계",
+      "summary": "울산 동구는 새로 70세가 되는 주민의 교통카드 등록을 1월 4일부터 돕는다.",
+      "source": "뉴시스",
+      "category": "이동·교통비 환급",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929838",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "시스템 작업 중에도 되는 일은?",
+      "summary": "연도 전환 중에도 일부 수급자 증명서는 온라인과 무인발급기에서 발급한다.",
+      "source": "보건복지부",
+      "category": "복지·시스템 전환",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795750&pWiseMinistry=ministryNews&repCode=A00012&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "AI가 환불을 요청한 뒤에는",
+      "summary": "채널코퍼레이션은 개인용 AI 비서 모모를 중심으로 9개사와 협력을 추진한다고 발표했다.",
+      "source": "이데일리",
+      "category": "AI·제휴",
+      "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04831446645683768",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "키오스크 경험자도 불편했다",
+      "summary": "문화체육관광부의 공공디자인 계획에는 키오스크 표준디자인 개발이 담겼다.",
+      "source": "파이낸셜뉴스",
+      "category": "접근성·공공 디자인",
+      "url": "https://busan.fnnews.com/news/202612300525067145",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "무인 주차에도 현장 감독이 필요",
+      "summary": "국토교통부가 발표한 실증 특례에는 김포공항 로봇 주차가 포함됐다.",
+      "source": "연합뉴스",
+      "category": "로봇·공항 이동",
+      "url": "https://www.yna.co.kr/view/AKR20261230062000003?section=industry%2Ftechnology-science",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "사진을 보며 AI와 기억 나누기",
+      "summary": "국립민속박물관은 12월 29일 파주에 기억을 나누는 전시·체험 공간을 열었다.",
+      "source": "뉴시스",
+      "category": "여가·AI 기록",
+      "url": "https://files.newsis.com/view/NISX20261230_0003928969",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "월 300엔 안부 앱, 무료로 전환",
+      "summary": "일본 MGK는 부모 한 명당 월 300엔이던 스마트폰 안부 서비스를 무료로 바꿨다고 밝혔다.",
+      "source": "MGK",
+      "category": "재택·안부 확인",
+      "url": "https://prtimes.jp/main/html/rd/p/000000003.000188383.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "집 전화 바꿀 때 낙상 경보도 확인",
+      "summary": "영국 셰프리스 지역 의회는 유선전화의 디지털 전환을 앞두고 기존 전화선에 의존하는 주민과 개인 경보장치 이용자에게 통신사 확인을 권했다.",
+      "source": "셰프리스 의회",
+      "category": "주거·통신",
+      "url": "https://sheprethparishcouncil.gov.uk/digital-switchover-landline-switch-off/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
+      "date": "20261231",
+      "title": "구강 평가 뒤 치료까지 갔을까",
+      "summary": "학술지 Gerodontology에 실린 문헌 검토는 고령자 원격 구강 평가 관련 연구 39건을 분석했다.",
+      "source": "노인치의학저널",
+      "category": "원격 건강·연구",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146625/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20261231.html"
+    },
+    {
       "date": "20261230",
       "title": "말은 느리게, 버튼은 더 빨리?",
       "summary": "국내 엠블루 이용자 한 명은 천천히 누를 때 다른 글자가 찍힌다고 했다.",
