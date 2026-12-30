@@ -69,15 +69,19 @@ def stamp(a):
     )
 
 
-def teaser(a, label="최학희의 단상"):
-    return f"""<a class="th-home" href="thought-{a['id']}.html"><span class="wrap th-home-row">
+def latest_order(a):
+    # Same-day Brunch entries use their publication sequence; originals remain in the list.
+    return (a["date"], isinstance(a["id"], int), a["id"] if isinstance(a["id"], int) else str(a["id"]))
+
+
+def teaser(a):
+    return f"""<a class="th-home" href="daily.html#thoughts"><span class="wrap th-home-row">
 <img src="thoughts/{a['id']}/cover.webp" width="64" height="64" alt="">
-<span class="th-home-kicker">{h(label)}</span>
+<span class="th-home-kicker">최학희의 단상 {stamp(a)}</span>
 <strong>{h(a['title'])}</strong>
 <span class="th-home-lede">{h(a['summaryTitle'])}</span>
-<span class="th-home-go">단상 읽기 {icon('right')}</span>
+<span class="th-home-go">전체 단상 보기 {icon('right')}</span>
 </span></a>"""
-
 
 def paragraph_html(paragraphs):
     return "\n".join("<p>" + h(x) + "</p>" for x in paragraphs)
@@ -159,7 +163,7 @@ def panel(a, alone=False):
  <div class="th-heading">
  <{section_tag} id="th-heading">{icon("pen")}최학희의 단상</{section_tag}>
  <span>초고령사회 전환 전략</span>
- {channel}
+ {channel if alone else ""}
  </div>
  <article class="th-body">
   <div class="th-essay">
@@ -178,7 +182,7 @@ def panel(a, alone=False):
   </div>
  </article>
  <section id="th-archive" aria-labelledby="th-archive-title" hidden>
-  <div class="th-index-head"><h3 id="th-archive-title">다른 단상</h3><input id="th-query" type="search" placeholder="단상 제목·주제·날짜 검색" aria-label="단상 제목·주제·날짜 검색"></div>
+  <div class="th-index-head"><h3 id="th-archive-title">전체 단상</h3><input id="th-query" type="search" placeholder="단상 제목·주제·날짜 검색" aria-label="단상 제목·주제·날짜 검색"></div>
   <span class="visually-hidden" id="th-count" role="status"></span><div id="th-list"></div><button type="button" id="th-more" hidden>더 보기</button>
  </section>
 </div>
@@ -251,7 +255,7 @@ def permalink(a, index):
 <link rel="stylesheet" href="institutional.css?v=20261212-1">
 <link rel="stylesheet" href="daily-entry.css?v=20261218">
 <link rel="stylesheet" href="daily.css?v=20261218">
-<link rel="stylesheet" href="thoughts.css?v=20261228-brunch">
+<link rel="stylesheet" href="thoughts.css?v=20261230-unified">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261226-original"></script>
 <script defer src="thoughts.js?v=20261226-original"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
@@ -306,7 +310,7 @@ def read_originals():
 
 
 def version_assets(src):
-    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261228-brunch", src)
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261230-unified", src)
 
 
 def build(ids):
@@ -330,12 +334,8 @@ def build(ids):
         if a["id"] in lookup:
             raise ValueError("Duplicate original " + a["id"])
         lookup[a["id"]] = a
-    latest = max(articles + originals, key=lambda x: (
-        x["date"], x.get("source") == "original", str(x["id"])))
-    # Keep the personal original and the latest Brunch post separate on the home page.
-    newest_original = max(originals, key=lambda x: (x["date"], x["id"])) if originals else None
-    teasers = ([teaser(newest_original)] if newest_original else []) + ([teaser(articles[0], "브런치 최신 단상")] if articles else [])
-    index = version_assets(replace_block(read("index.html"), "\n".join(teasers)))
+    latest = max(articles + originals, key=latest_order)
+    index = version_assets(replace_block(read("index.html"), teaser(latest)))
     output = {
         archive: json.dumps(articles, ensure_ascii=False, indent=2) + "\n",
         "index.html": index,
@@ -353,7 +353,7 @@ def build(ids):
             issue = Path("daily-" + lookup[key]["date"].replace("-","") + ".html")
             if issue.exists():
                 same_day = [a for a in articles + originals if a["date"] <= lookup[key]["date"]]
-                dated_latest = max(same_day, key=lambda x: (x["date"], x.get("source") == "original", str(x["id"])))
+                dated_latest = max(same_day, key=latest_order)
                 output[str(issue)] = version_assets(replace_block(read(issue), panel(dated_latest)))
     sitemap = read("sitemap.xml")
     ids_to_list = articles + originals

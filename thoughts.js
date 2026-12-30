@@ -123,13 +123,13 @@
       seen.add(String(item.id));
       const tags = Array.isArray(item.tags) ? item.tags : [];
       const thumbnail = report ? slug[2] + '-' + slug[1] + '/share.jpg' : item.id + '/cover.webp';
-      const kind = social ? 'SNS 단상' : report ? '한 장 리서치' : original ? '원저작' : '';
+      const kind = social ? 'SNS 단상' : report ? '한 장 리서치' : '';
       others.push({...item, thumbnail, kind, report, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
     }
-    others.sort((a,b) => b.date.localeCompare(a.date));
+    others.sort((a,b) => b.date.localeCompare(a.date) || Number(/^\d+$/.test(String(b.id))) - Number(/^\d+$/.test(String(a.id))) || (Number(b.id) - Number(a.id) || String(b.id).localeCompare(String(a.id))));
     if (!others.length) return;
     const input = $('#th-query'), list = $('#th-list'), more = $('#th-more'), count = $('#th-count');
-    const batch = 5;
+    const batch = 15;
     let limit = batch;
     const firstReport = others.findIndex(item => item.report);
     if (location.hash === '#thought-research') limit = Math.max(limit, firstReport + 1);

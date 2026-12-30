@@ -215,3 +215,6 @@
 #thoughts.th-single-image .th-art img{aspect-ratio:auto;max-height:none;object-fit:contain}
 #thoughts.th-single-image .th-text p{white-space:pre-line}
 .th-page #thoughts.th-single-image .th-body{max-width:940px;margin-inline:auto}
+
+/* One chronological list for all authored reflections. */
+#th-list{grid-template-columns:minmax(0,1fr);gap:0}

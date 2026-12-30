@@ -11,11 +11,11 @@
   function refresh() {
     clearTimeout(clock);
     const now = Date.now();
-    const open = now >= start && now < end;
-    const closed = now >= end;
+    const closed = card.hasAttribute("data-pnu27-closed") || now >= end;
+    const open = !closed && now >= start && now < end;
     if (teaser) card.hidden = closed;
     card.classList.toggle('pnu27-open', open);
-    if (when) when.textContent = open ? '1월 6일 신청 마감' : '12월 24일 10시 접수 시작';
+    if (when) when.textContent = closed ? '모집 마감' : open ? '1월 6일 신청 마감' : '12월 24일 10시 접수 시작';
     if (university) {
       university.hidden = closed;
       university.firstChild.textContent = open ? '교육원 수강신청 ' : '교육원 강좌 보기 ';
@@ -31,7 +31,7 @@
   const share = card.querySelector('[data-pnu27-share]');
   if (!share) return;
   const url = 'https://seniorlifebusiness.vercel.app/lifecare-2027.html';
-  const title = '토요일 네 번, 내 첫 돌봄 앱 | 부산대 무료 교육';
+  const title = '토요일 네 번, 내 첫 돌봄 앱 | 부산대 교육과정 · 모집 마감';
   share.setAttribute('aria-live','polite');
   share.textContent = navigator.share ? '교육 공유하기' : '공유 링크 복사';
   share.addEventListener('click', async event => {

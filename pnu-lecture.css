@@ -55,3 +55,6 @@
 @media(max-width:359px){
   #pnu-lecture .pnu-lecture-access{grid-template-columns:1fr}
 }
+
+#pnu-lecture .pnu-lecture-status{color:#52657b;font-size:13px;margin-top:5px}
+#pnu-lecture .pnu-lecture-info{position:relative;z-index:1;display:inline-block;margin-top:5px;color:#204d76;font-size:14px;min-height:36px;line-height:36px;text-decoration:underline;text-underline-offset:3px}
