@@ -42,3 +42,48 @@
   .institutional.page-home .slb-home-thoughts .th-home-go{font-size:0;gap:0}
   .institutional.page-home .slb-dashboard-latest .slb-dashboard-news{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Research and the daily trend are adjacent, with a single clear webzine entry. */
+.institutional.page-home .slb-dashboard-latest .slb-research-webzine{
+  grid-column:1/-1;display:grid;grid-template-columns:40px minmax(0,1fr) auto;
+  align-items:center;gap:12px;min-width:0;min-height:64px;box-sizing:border-box;
+  padding:12px 20px;background:#f4f7fa;border-bottom:1px solid #d6dfe7;
+  text-decoration:none;color:#183450
+}
+.slb-research-webzine .slb-research-webzine-icon{
+  display:grid;place-items:center;width:40px;height:40px;border-radius:7px;
+  background:#e4edf4;color:#204d76
+}
+.slb-research-webzine .slb-research-webzine-icon svg{width:26px;height:26px}
+.slb-research-webzine .slb-research-webzine-text{
+  min-width:0;display:flex;flex-direction:column;gap:3px;line-height:1.35
+}
+.slb-research-webzine .slb-research-webzine-text strong{
+  color:#183450;font-size:clamp(16px,1.55vw,19px);font-weight:750;
+  letter-spacing:-.03em;word-break:keep-all
+}
+.slb-research-webzine .slb-research-webzine-text>span{
+  color:#52677b;font-size:13px;letter-spacing:-.02em;word-break:keep-all
+}
+.slb-research-webzine .slb-research-webzine-action{
+  display:flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;
+  border-radius:6px;background:#204d76;color:white;font-size:14px;
+  font-weight:700;white-space:nowrap
+}
+.institutional.page-home .slb-dashboard-latest .slb-research-webzine:is(:hover,:focus-visible){
+  background:#eaf1f7
+}
+.institutional.page-home .slb-dashboard-latest .slb-research-webzine:focus-visible{
+  outline:2px solid #204d76;outline-offset:-2px
+}
+@media(max-width:480px){
+  .institutional.page-home .slb-dashboard-latest .slb-research-webzine{
+    grid-template-columns:34px minmax(0,1fr) auto;gap:8px;padding:10px 11px
+  }
+  .slb-research-webzine .slb-research-webzine-icon{width:34px;height:34px}
+  .slb-research-webzine .slb-research-webzine-icon svg{width:22px;height:22px}
+  .slb-research-webzine .slb-research-webzine-text strong{font-size:15px}
+  .slb-research-webzine .slb-research-webzine-text>span{font-size:11.5px}
+  .slb-research-webzine .slb-research-webzine-action{min-height:36px;padding:0 8px;gap:3px;font-size:12px}
+  .slb-research-webzine .slb-research-webzine-action svg{width:13px;height:13px}
+}
