@@ -178,7 +178,9 @@
     if(!value){status.textContent='비밀번호를 입력해 주세요.';password.focus();return;}
     clearDownload(); button.disabled=true; status.textContent='확인 중입니다.';
     try{
-      const response=await fetch('assets/education-profile-20261228.bin',{cache:'no-store',credentials:'same-origin'});
+      const response=await fetch('https://senior-projects.hockeychoi.chatgpt.site/api/slb-document',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({document:'profile',password:value}),cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+      if(response.status===401){status.textContent='비밀번호를 다시 확인해 주세요.';password.select();return;}
+      if(response.status===429){status.textContent='시도 횟수가 많습니다. 15분 후 다시 시도해 주세요.';return;}
       if(!response.ok)throw new Error('파일을 가져오지 못했습니다.');
       const data=new Uint8Array(await response.arrayBuffer());
       if(data.length<45)throw new Error('파일을 확인할 수 없습니다.');

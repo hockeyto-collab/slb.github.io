@@ -1,0 +1,3 @@
+# This repository publishes public pages only. Sensitive document assets belong in the authenticated server, not here (including encrypted copies).
+/assets/insnews-04-*.bin
+/assets/education-profile-*.bin

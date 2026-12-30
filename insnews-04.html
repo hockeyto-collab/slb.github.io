@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-x8uCRQnEsIwtSOkF6+hUA8ksBpwdxTgnx8naFPW37Ik='; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kRvcGxT+xCEzA9o2IRY/W68DZIEykIjrP/zw/pFmK6c='; style-src 'unsafe-inline'; connect-src 'self' https://senior-projects.hockeychoi.chatgpt.site; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>같은 나이라도, 노후 준비 순서는 달라야 한다 · 4회 작성 중 | 최학희의 금융경제 이야기</title>
 <style>
 *{box-sizing:border-box}
@@ -116,8 +116,8 @@ form.addEventListener('submit',async event=>{
   button.textContent='확인 중…';
   statusText.textContent='';
   try{
-    const res=await fetch('assets/insnews-04-1695b8472b6d.bin',{cache:'no-store',credentials:'omit'});
-    if(!res.ok)throw Error();
+    const res=await fetch('https://senior-projects.hockeychoi.chatgpt.site/api/slb-document',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({document:'column',password:new TextDecoder().decode(password)}),cache:'no-store',credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'});
+    if(!res.ok){const err=new Error();err.name=res.status===401?'OperationError':res.status===429?'RateLimitError':'NetworkError';throw err;}
     const bytes=new Uint8Array(await res.arrayBuffer());
     if(bytes.length!==136334)throw Error();
     const raw=await crypto.subtle.importKey('raw',password,'PBKDF2',false,['deriveKey']);
@@ -150,7 +150,7 @@ form.addEventListener('submit',async event=>{
     window.scrollTo(0,0);
   }catch(err){
     if(id!==pending)return;
-    statusText.textContent=err.name==='OperationError'?'비밀번호를 다시 확인해 주세요.':'원고를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+    statusText.textContent=err.name==='OperationError'?'비밀번호를 다시 확인해 주세요.':err.name==='RateLimitError'?'시도 횟수가 많습니다. 15분 후 다시 시도해 주세요.':'원고를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
     input.setAttribute('aria-invalid','true');
     input.focus();
   }finally{
