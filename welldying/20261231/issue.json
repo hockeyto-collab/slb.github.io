@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "question": "혼자 사는 부모님과 연락이 끊기면, 누가 먼저 찾아갈까?",
+  "lead": "부모님과 상의해 다시 전화할 시간과, 그래도 연락이 안 될 때 찾아가 줄 사람을 정해 두자.",
+  "items": [
+    {
+      "title": "고독사 현장, 누가 먼저 발견했나",
+      "source": "한국 · 뉴시스 12.30",
+      "url": "https://www.newsis.com/view/NISX20261230_0003928779",
+      "note": "보건복지부가 집계한 2025년 고독사 사망자는 4,011명이다. 최초 발견·신고자가 임대인·경비원 등인 경우가 1,708명(42.6%)으로 가장 많았다."
+    },
+    {
+      "title": "서귀포, 중장년 1인 가구에 안부 우편 도입 계획",
+      "source": "한국 · 뉴스프리존 12.30",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726530"
+    },
+    {
+      "title": "완화의료학회가 제시한 치료 평가 기준",
+      "source": "한국 · 뉴시스 12.29",
+      "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261229_0003928326"
+    },
+    {
+      "title": "퇴원 뒤 집에서도 진료를 이어 가도록",
+      "source": "한국 · 한국일보 12.30",
+      "url": "https://www.hankookilbo.com/news/article/amp/A2026123017300000651"
+    },
+    {
+      "title": "식품꾸러미를 전하며 식사와 건강도 확인",
+      "source": "한국 · 전라일보 12.30",
+      "url": "https://www.jeollailbo.com/news/articleView.html?idxno=821271",
+      "note": "진안군 마령면은 3~12월에 18가구를 총 60회 방문했다. 건강과 식사 상태, 주거 여건을 살피고 통합돌봄 3건과 사례관리 2건을 연결했다."
+    },
+    {
+      "title": "빈소 없이도 가족이 추모할 시간 마련",
+      "source": "한국 · 머니투데이 12.30",
+      "url": "https://www.mt.co.kr/future/2026/12/30/2026123014324784946"
+    },
+    {
+      "title": "완주 공설 장사시설, 난간과 조명 보강",
+      "source": "한국 · 뉴시스 12.30",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929454"
+    },
+    {
+      "title": "요양시설 입소 뒤에도 이어진 모자의 산책",
+      "source": "중국 · Think Global Health 12.30",
+      "url": "https://www.thinkglobalhealth.org/article/labor-and-love-navigating-traditional-caregiving-under-chinas-new-long-term-care-insurance-system",
+      "note": "중국의 한 아들은 중증 치매가 있는 84세 어머니를 요양시설에서 주 3~4회 만났다. 그는 입소 후 어머니와 대화하고 산책하는 데 더 집중할 수 있었다고 말했다."
+    },
+    {
+      "title": "멀리 사는 자녀를 대신해 진료실까지 동행",
+      "source": "한국 · 경남일보 12.30",
+      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652633"
+    },
+    {
+      "title": "철거 전 부모님 집에 얽힌 추억을 영상으로",
+      "source": "일본 · 다이코산업 12.30",
+      "url": "https://www.atpress.ne.jp/news/661789"
+    }
+  ]
+}
