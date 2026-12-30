@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FlE1jXLzvsPc8MWrH+e+gq2NyzZPJzZDSotO4ZBIH28='; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
-<title>같은 나이라도, 노후 준비의 순서는 달라야 한다 · 4회 작성 중 | 최학희의 금융경제 이야기</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-x8uCRQnEsIwtSOkF6+hUA8ksBpwdxTgnx8naFPW37Ik='; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>같은 나이라도, 노후 준비 순서는 달라야 한다 · 4회 작성 중 | 최학희의 금융경제 이야기</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#102c40;--sea:#09675f;--edge:#d3e0df;--muted:#506873}
@@ -60,7 +60,7 @@ article .signature{padding-top:1.25em;border-top:1px solid var(--edge);margin-to
 <div class="intro">
 <div class="kicker">한국보험신문 · 4회 <span class="badge">작성 중</span></div>
 <p class="series-name">최학희의 금융경제 이야기</p>
-<h1 id="heading">같은 나이라도, 노후 준비의 순서는 달라야 한다</h1>
+<h1 id="heading">같은 나이라도, 노후 준비 순서는 달라야 한다</h1>
 </div>
 <form id="open" autocomplete="off">
 <label for="secret">원고를 보려면 비밀번호를 입력해 주세요.</label>
@@ -71,7 +71,7 @@ article .signature{padding-top:1.25em;border-top:1px solid var(--edge);margin-to
 </form>
 </section>
 <section id="reader" aria-label="비공개 원고" hidden>
-<div class="actions"><span class="badge">작성 중</span><a class="btn" id="download">워드 원고 받기</a><button id="lock" type="button">다시 잠그기</button></div>
+<div class="actions"><span class="badge">최종 원고 · 비공개</span><a class="btn" id="original">한글 원본 받기</a><a class="btn" id="download">워드 원고 받기</a><button id="lock" type="button">다시 잠그기</button></div>
 <article id="article" data-nosnippet></article>
 </section>
 </main>
@@ -79,12 +79,15 @@ article .signature{padding-top:1.25em;border-top:1px solid var(--edge);margin-to
 'use strict';
 const el = id => document.getElementById(id);
 const form=el('open'), gate=el('gate'), reader=el('reader'), input=el('secret'), button=el('submit');
-const statusText=el('status'), article=el('article'), download=el('download');
-let pending=0, docUrl='';
+const statusText=el('status'), article=el('article'), download=el('download'), original=el('original');
+let pending=0, docUrl='', originalUrl='';
 function clearReader(){
   pending++;
   if(docUrl) URL.revokeObjectURL(docUrl);
-  docUrl='';
+  if(originalUrl) URL.revokeObjectURL(originalUrl);
+  docUrl=''; originalUrl='';
+  original.removeAttribute('href');
+  original.removeAttribute('download');
   download.removeAttribute('href');
   download.removeAttribute('download');
   article.replaceChildren();
@@ -113,10 +116,10 @@ form.addEventListener('submit',async event=>{
   button.textContent='확인 중…';
   statusText.textContent='';
   try{
-    const res=await fetch('assets/insnews-04-d0c62d2cd80a.bin',{cache:'no-store',credentials:'omit'});
+    const res=await fetch('assets/insnews-04-1695b8472b6d.bin',{cache:'no-store',credentials:'omit'});
     if(!res.ok)throw Error();
     const bytes=new Uint8Array(await res.arrayBuffer());
-    if(bytes.length!==58664)throw Error();
+    if(bytes.length!==136334)throw Error();
     const raw=await crypto.subtle.importKey('raw',password,'PBKDF2',false,['deriveKey']);
     const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes.slice(0,16),iterations:1200000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['decrypt']);
     const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},key,bytes.slice(28));
@@ -135,6 +138,10 @@ form.addEventListener('submit',async event=>{
     docUrl=URL.createObjectURL(new Blob([file],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}));
     download.href=docUrl;
     download.download=doc.filename;
+    const hwpx=Uint8Array.from(atob(doc.original),ch=>ch.charCodeAt(0));
+    originalUrl=URL.createObjectURL(new Blob([hwpx],{type:'application/hwp+zip'}));
+    original.href=originalUrl;
+    original.download=doc.originalFilename;
     article.replaceChildren(fragment);
     gate.hidden=true;reader.hidden=false;
     const title=article.querySelector('h1');
