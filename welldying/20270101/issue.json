@@ -1,0 +1,60 @@
+{
+  "date": "2027-01-01",
+  "question": "새해 첫날, 그리운 사람을 어떻게 기억하고 싶나요?",
+  "lead": "“오늘 그분 이야기를 해도 괜찮을까요?”라고 먼저 묻고, 상대가 원하면 함께한 기억을 하나씩 나눠 보자.",
+  "items": [
+    {
+      "title": "복지관을 오가며 웰다잉을 가르치는 사회복지사",
+      "source": "한국 · 더팩트 2026.12.31",
+      "url": "https://www.tabview.co.kr/views/view.php?ct=27001&num=260066",
+      "note": "전국 노인복지관 50곳이 3년간 웰다잉 교육에 참여했다. 2026년에는 전문·심화 교육을 마친 사회복지사가 다른 복지관에서도 강의했다."
+    },
+    {
+      "title": "재택 임종 준비, 퇴원 전에 넘겨야 할 정보",
+      "source": "한국 · 뉴시스 2026.12.31",
+      "url": "https://www.newsis.com/view/NISX20261230_0003930129"
+    },
+    {
+      "title": "강화군, 퇴원 후 머물 임시 주택 2실 운영 계획",
+      "source": "한국 · 복지투데이 2026.12.31",
+      "url": "https://www.bokjitoday.com/news/articleView.html?idxno=21214"
+    },
+    {
+      "title": "서귀포시, 퇴원 후 세탁과 이·미용까지",
+      "source": "한국 · 뉴스프리존 2026.12.31",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726737"
+    },
+    {
+      "title": "공영장례에서 상주를 맡은 시민",
+      "source": "한국 · 연합뉴스(김천일보) 2026.12.31",
+      "url": "https://www.gcilbo.kr/news/articleView.html?idxno=101362",
+      "note": "12월 31일 서울시립승화원 공영장례에 시민 봉사자 4명이 함께했다. 한 봉사자가 상주를 맡아 고인을 배웅하는 글을 읽었다."
+    },
+    {
+      "title": "장례식장과 금고가 정한 가족 지원 범위",
+      "source": "한국 · 이코노미스트 2026.12.31",
+      "url": "https://www02.economist.co.kr/article/view/ecn202612310036"
+    },
+    {
+      "title": "여주, 방문진료 68건 의뢰·연계",
+      "source": "한국 · 수도권지역뉴스 2026.12.31",
+      "url": "https://www.mp-news.com/news/articleView.html?idxno=77809"
+    },
+    {
+      "title": "사별 3개월 뒤에 들은 말, “아직도?”",
+      "source": "미국 · Psychology Today 2026.12.30",
+      "url": "https://www.psychologytoday.com/us/blog/psychology-in-the-real-world/202612/you-dont-have-to-get-over-your-grief-ever",
+      "note": "한 여성이 사별 3개월 뒤 세상을 떠난 형제가 그립다고 하자 동료가 “아직도?”라고 물었다. 필자는 시간이 지나도 이야기를 들어 주자고 권했다."
+    },
+    {
+      "title": "후손 없는 이웃을 기억한 마을 사람들",
+      "source": "한국 · 뉴스미터 2026.12.31",
+      "url": "https://newsmeter.co.kr/article/1010928"
+    },
+    {
+      "title": "공식 일정 · 집과 디지털 유품 정리 수업",
+      "source": "일본 · 하쓰카이치시 2026.12.11",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/site/kujimasc/141694.html"
+    }
+  ]
+}
