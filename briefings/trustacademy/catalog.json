@@ -2,6 +2,33 @@
   "project": "trustacademy",
   "entries": [
     {
+      "date": "20270101",
+      "title": "위임장을 쓰기 전에 은행에 물을 일",
+      "summary": "거래 은행에 대리 신청에 필요한 서류를 먼저 묻는다.",
+      "source": "일본 사인포스트",
+      "category": "글로벌 트렌드",
+      "url": "https://sign-post.biz/column/zaisan-kanri/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=12"
+    },
+    {
+      "date": "20270101",
+      "title": "공공후견인을 거친 계약과 직접 맺은 계약",
+      "summary": "공단 시범사업에서 본인이 지출 용도를 정한 사례를 살펴본다.",
+      "source": "대구MBC",
+      "category": "비즈니스 트렌드",
+      "url": "https://dgmbc.com/NewsArticle/881495",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=12"
+    },
+    {
+      "date": "20270101",
+      "title": "혼자 화장실에 가는 연습, 네 번이면 얼마일까",
+      "summary": "본인부담률 15%라면 방문 네 번에 4만 2천 원이다.",
+      "source": "보건복지부",
+      "category": "라이프스타일",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792515",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=12"
+    },
+    {
       "date": "20261231",
       "title": "문화재를 지키고 싶다면 어디로 갈까",
       "summary": "교토의 문화재 보존단체와 은행이 기부 상담을 연결한다.",
