@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20270101",
+      "title": "반려로봇 제니, 첫 배송은 4월 목표",
+      "summary": "사전 주문·대기자가 2만 5천 명을 넘었다. 결제 인원은 공개하지 않았다.",
+      "source": "톰봇",
+      "category": "반려로봇·선주문",
+      "url": "https://markets.financialcontent.com/wedbush/article/bizwire-2026-12-30-innovation-award-honoree-tombot-prepares-first-customer-shipments-of-jennie",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "강서구, 배회감지기에 24시간 관제",
+      "summary": "강서구가 2021년부터 배부한 수량이다. 새 관제 서비스는 취약층부터 적용한다.",
+      "source": "뉴시스",
+      "category": "위치 기기·관제",
+      "url": "https://www.newsis.com/view/NISX20261230_0003929785",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "자녀 명의로 계약하면 지원 제외",
+      "summary": "가족이 대신 계약하면 지원받을 수 없다. 대상 어르신 본인 명의가 필요하다.",
+      "source": "이치노미야시",
+      "category": "스마트홈·계약",
+      "url": "https://www.city.ichinomiya.aichi.jp/fukushi/kounenfukushi/kourei/1000146/1010613/1066339.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "파주로, 무료 운행 중 정원 14명",
+      "summary": "파주시는 12월 30일부터 자율주행버스 주간 운행을 시작한다고 밝혔다.",
+      "source": "파주시",
+      "category": "이동·자율주행",
+      "url": "https://www.paju.go.kr/news/user/BD_newsView.do?newsSeq=1189&q_ctgCd=1001",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "걸음 수와 보상을 한 앱에",
+      "summary": "파주시는 1월부터 워크온에서 진행하던 걷기 도전을 경기지역화폐 앱으로 옮긴다고 발표했다.",
+      "source": "파주시",
+      "category": "건강·지역화폐",
+      "url": "https://www.paju.go.kr/news/user/BD_newsView.do?newsSeq=1191&q_ctgCd=1001",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "AI가 결제를 준비해도 승인은 본인",
+      "summary": "금융위원회의 12월 30일 실증 방안에 따르면 은행과 카드사 등 16개사가 금융결제원과 기술을 검증 중이다.",
+      "source": "조선비즈",
+      "category": "금융·AI",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/31/G4YDSMBTG5SGGOBZMRQTSMDGMI/?outputType=native",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "로봇 이용 가정에 찾아간 매니저",
+      "summary": "미스터마인드의 지역 매니저들은 연말에 돌봄로봇 이용 가정을 방문해 손편지와 간식을 전달하고 생활과 건강 상태를 살폈다.",
+      "source": "벤처스퀘어",
+      "category": "AI 돌봄·방문",
+      "url": "https://www.venturesquare.net/1141133/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "부산, 어르신 사연을 영상으로",
+      "summary": "부산시는 사연을 보낸 115명 가운데 30편을 골라 노트 800부를 제작하고 선정자 중 4명의 인터뷰를 영상으로 남겼다.",
+      "source": "연합뉴스",
+      "category": "여가·영상 기록",
+      "url": "https://www.yna.co.kr/view/AKR20261231020400051?section=local%2Fbusan%2Findex",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "이웃도 실내 온도를 볼 수 있다면",
+      "summary": "일본 하나코는 12월 1일부터 가족이 승인한 이웃이나 케어매니저에게 움직임과 실내 온도 기록을 공유하는 기능을 제공한다고 전문지가 29일 전했다.",
+      "source": "시니어라이프총연",
+      "category": "주거·정보 공유",
+      "url": "https://seniorlife-soken.com/archives/74706",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "가족과 유급 인력이 함께 돌볼 때",
+      "summary": "미국 지역 거주 노인 1,599명의 돌봄 제공자 2,420명을 분석한 단면 연구다.",
+      "source": "JAMDA",
+      "category": "가족·유료 돌봄",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205048/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270101.html"
+    },
+    {
       "date": "20261231",
       "title": "카드는 31일까지, 상담은 28일까지",
       "summary": "이코마시 기프트카드는 계산대에서 잔액을 볼 수 없어 고객이 먼저 확인해야 한다.",
