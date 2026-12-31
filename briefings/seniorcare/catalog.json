@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20270101",
+      "title": "인천 체감 영하 20도, 어디서 내릴까",
+      "summary": "인천은 오늘 최저 체감온도 영하 20도 안팎이 예상된다. 빙판길에 주의한다.",
+      "source": "뉴시스",
+      "category": "안전·송영",
+      "url": "https://www.newsis.com/view/NISX20261231_0003931796",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "새해 첫 근무, 시급 1만 700원 적용",
+      "summary": "최저임금은 시급 1만 700원, 월 209시간 기준 223만 6,300원이다.",
+      "source": "경향신문",
+      "category": "인건비·급여",
+      "url": "https://www.khan.co.kr/article/202612312023005",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "다발계통위축 등 77개 질환에 산정특례",
+      "summary": "1월 1일부터 희귀질환 77개가 새로 지정돼 전체 대상은 1,465개다.",
+      "source": "뉴시스",
+      "category": "건강보험·진료비",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930722",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "외래 301회째부터 달라지는 본인부담",
+      "summary": "연간 외래 300회 초과분은 원칙상 90% 부담이다. 일부 진료는 제외된다.",
+      "source": "뉴시스",
+      "category": "건강보험·비용",
+      "url": "https://www.newsis.com/view/NISX20261230_0003930216",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "반차 청구, 6월 10일 전후가 다르다",
+      "summary": "6월 10일부터 적용 사업장 직원은 연차 중 연 5일까지 반차를 청구할 수 있다.",
+      "source": "뉴시스",
+      "category": "인력·근무표",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930639",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "화성시 인지교구, 집에서도 이어지는 놀이",
+      "summary": "화성시가 경도인지장애 진단 후 치매안심센터에 신규 등록한 시민에게 교구를 준다.",
+      "source": "뉴시스",
+      "category": "인지활동·가족",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930772",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "미국 200가구 단지의 입주율 변화",
+      "summary": "미국 신시내티권 한 단지의 입주율이 80% 초반에서 90% 중반까지 올랐다.",
+      "source": "시니어하우징뉴스",
+      "category": "가동률·수익",
+      "url": "https://seniorhousingnews.com/2026/12/29/senior-living-dealbook-90-unit-community-sells-for-22m-zigler-closes-three-financings/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "센서 설치 후 기록 시간도 줄었나",
+      "summary": "일본은 관찰 장치·기록 프로그램·통신기기 동시 도입률 20%를 목표로 뒀다.",
+      "source": "개호뉴스 Joint",
+      "category": "기술·생산성",
+      "url": "https://www.joint-kaigo.com/articles/51055/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "가족이 묻는 ‘부드럽게’의 기준",
+      "summary": "일본 500명 조사에서 음식을 얼마나 부드럽게 해야 할지가 가장 큰 걱정이었다.",
+      "source": "넥서그룹·단",
+      "category": "식사·보호자",
+      "url": "https://prtimes.jp/main/html/rd/p/000003808.000044800.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "자전거 동호회가 요양원에 온 날",
+      "summary": "영국 요양원이 자전거 동호회를 초대했다. 입주자는 회원들과 여행 추억을 나눴다.",
+      "source": "케어UK",
+      "category": "여가·관계",
+      "url": "https://www.careuk.com/news/2026/12/bromsgrove-care-home-resident%E2%80%99s-cycling-wish-fulfilled",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270101"
+    },
+    {
       "date": "20261231",
       "title": "66세 이상 의료급여 검진에 5개 항목 추가",
       "summary": "1월 1일부터 흉부방사선·소변·혈액·혈압·구강 검사를 추가한다.",
