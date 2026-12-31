@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20270101",
+      "title": "기초연금 월 38만 원, 언제부터 받을까",
+      "summary": "4월부터 소득 하위 30% 어르신의 기초연금이 월 최대 38만 원으로 오른다.",
+      "source": "정책브리핑",
+      "category": "기초연금",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056&pWise=main&pWiseMain=R2",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "생활비가 급할 때, 긴급복지 30만 원 선지급",
+      "summary": "1월부터 긴급복지 대상 중 즉시 지원이 필요한 가구에 현장 확인 후 30만 원을 먼저 준다.",
+      "source": "머니투데이",
+      "category": "긴급복지",
+      "url": "https://www.mt.co.kr/policy/2026/12/31/2026123019494577351",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "국민연금 기준소득월액 90만 원도 지원될까",
+      "summary": "지역가입자 지원 기준이 기준소득월액 100만 원 미만으로 넓어진다. 월 최대 4만 9950원이다.",
+      "source": "보건복지부",
+      "category": "국민연금",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "재배송비 4천 원 결제창, 실제 청구는 2천 달러",
+      "summary": "금감원이 택배나 범칙금 문자를 빙자해 카드 정보를 빼내는 수법을 경고했다.",
+      "source": "금융감독원",
+      "category": "사기 예방",
+      "url": "https://image.kebhana.com/cont/download/menu/menu08/notice_1530125.pdf",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "대학생 자녀가 번 돈, 등록금 공제에 영향 줄까",
+      "summary": "2026년 귀속 연말정산부터 자녀의 교육비 세액공제에 소득 요건을 없앴다.",
+      "source": "국세청",
+      "category": "연말정산",
+      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978195&pWise=mSub&pWiseSub=RT3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "손주와 사는 집, 장보기 바우처 잔액은 언제까지",
+      "summary": "2027년 농식품 바우처는 월 지원액의 20%까지 다음 달로 넘길 수 있다.",
+      "source": "농림축산식품부",
+      "category": "식비",
+      "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978417",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "새벽 네 시 첫차도 교통비 추가 환급 대상",
+      "summary": "2027년 모두의카드 시차 이용 추가 환급이 오전 4시부터 적용된다.",
+      "source": "국토교통부",
+      "category": "교통비",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796150&pWiseMinistry=ministryNews&repCode=A00006&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "수원 70세 버스비, 카드 받고 한 번 더 할 일",
+      "summary": "수원에 주민등록을 둔 만 70세 이상은 별도 신청하면 분기 최대 7만 원을 지원받는다.",
+      "source": "수원시",
+      "category": "지역 지원",
+      "url": "https://www.suwon.go.kr/sw-www/saebitinfo/saebitinfo-01.jsp",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "상속세 1600만 원이라면 얼마까지 나눠 낼까",
+      "summary": "세액이 1천만 원 초과 2천만 원 이하라면 1천만 원을 넘는 부분을 분납할 수 있다.",
+      "source": "국세청",
+      "category": "상속세",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7724&mi=2331",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "미국 조기연금 수급자, 일하면 얼마나 보류될까",
+      "summary": "2027년 내내 정상 수급 연령 미만이면 근로소득 2만 5560달러 초과분 2달러당 1달러를 보류한다.",
+      "source": "미국 사회보장청",
+      "category": "해외 연금",
+      "url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270101"
+    },
+    {
       "date": "20261231",
       "title": "연금저축과 IRP, 오늘 몇 시에 마감할까?",
       "summary": "올해 세액공제 대상 납입은 오늘까지다. 같은 증권사도 계좌별로 마감이 다를 수 있다.",
