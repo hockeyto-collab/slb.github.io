@@ -2,6 +2,96 @@
   "project": "welldying",
   "entries": [
     {
+      "date": "20270101",
+      "title": "복지관을 오가며 웰다잉을 가르치는 사회복지사",
+      "summary": "전국 노인복지관 50곳이 3년간 웰다잉 교육에 참여했다.",
+      "source": "한국 · 더팩트",
+      "category": "국내외 정책·연구",
+      "url": "https://www.tabview.co.kr/views/view.php?ct=27001&num=260066",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "공영장례에서 상주를 맡은 시민",
+      "summary": "12월 31일 서울시립승화원 공영장례에 시민 봉사자 4명이 함께했다.",
+      "source": "한국 · 연합뉴스(김천일보)",
+      "category": "비즈니스·현장",
+      "url": "https://www.gcilbo.kr/news/articleView.html?idxno=101362",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "사별 3개월 뒤에 들은 말, “아직도?”",
+      "summary": "한 여성이 사별 3개월 뒤 세상을 떠난 형제가 그립다고 하자 동료가 “아직도?”라고 물었다.",
+      "source": "미국 · Psychology Today",
+      "category": "가족·생활",
+      "url": "https://www.psychologytoday.com/us/blog/psychology-in-the-real-world/202612/you-dont-have-to-get-over-your-grief-ever",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "재택 임종 준비, 퇴원 전에 넘겨야 할 정보",
+      "summary": "대한재택의료학회 전문가는 퇴원 전 환자의 통증 양상과 예상 합병증, 사전돌봄계획을 재택의료센터에 전하자고 제안했다.",
+      "source": "한국 · 뉴시스",
+      "category": "국내외 정책·연구",
+      "url": "https://www.newsis.com/view/NISX20261230_0003930129",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "강화군, 퇴원 후 머물 임시 주택 2실 운영 계획",
+      "summary": "강화군은 곧바로 귀가하기 어려운 65세 이상 어르신과 중증장애인 등을 위해 2027년 단기 주택 2실을 운영할 계획이다.",
+      "source": "한국 · 복지투데이",
+      "category": "국내외 정책·연구",
+      "url": "https://www.bokjitoday.com/news/articleView.html?idxno=21214",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "서귀포시, 퇴원 후 세탁과 이·미용까지",
+      "summary": "서귀포시는 2027년 통합돌봄 특화사업을 5개에서 9개로 늘릴 계획이다.",
+      "source": "한국 · 뉴스프리존",
+      "category": "국내외 정책·연구",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726737",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "장례식장과 금고가 정한 가족 지원 범위",
+      "summary": "속초의료원 장례식장은 12월 22일 금강새마을금고와 협약을 맺었다.",
+      "source": "한국 · 이코노미스트",
+      "category": "비즈니스·현장",
+      "url": "https://www02.economist.co.kr/article/view/ecn202612310036",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "여주, 방문진료 68건 의뢰·연계",
+      "summary": "여주시보건소는 의원 1곳과 한의원 1곳의 재택의료센터 참여를 이끌었다.",
+      "source": "한국 · 수도권지역뉴스",
+      "category": "비즈니스·현장",
+      "url": "https://www.mp-news.com/news/articleView.html?idxno=77809",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "후손 없는 이웃을 기억한 마을 사람들",
+      "summary": "원주시 호저면은 12월 30일 후손 없이 세상을 떠나며 시에 재산을 기부한 이들을 기렸다.",
+      "source": "한국 · 뉴스미터",
+      "category": "가족·생활",
+      "url": "https://newsmeter.co.kr/article/1010928",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
+      "date": "20270101",
+      "title": "공식 일정 · 집과 디지털 유품 정리 수업",
+      "summary": "일본 하쓰카이치시는 1월 13일 총 8회 중 6번째 인생노트 수업을 연다.",
+      "source": "일본 · 하쓰카이치시",
+      "category": "가족·생활",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/site/kujimasc/141694.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270101.html"
+    },
+    {
       "date": "20261231",
       "title": "고독사 현장, 누가 먼저 발견했나",
       "summary": "보건복지부가 집계한 2025년 고독사 사망자는 4,011명이다.",

@@ -1,0 +1,108 @@
+{
+  "public_editorial": true,
+  "date": "20270101",
+  "question": "새해 첫날, 그리운 사람을 어떻게 기억하고 싶나요?",
+  "lead": "“오늘 그분 이야기를 해도 괜찮을까요?”라고 먼저 묻고, 상대가 원하면 함께한 기억을 하나씩 나눠 보자.",
+  "items": [
+    {
+      "title": "복지관을 오가며 웰다잉을 가르치는 사회복지사",
+      "summary": "전국 노인복지관 50곳이 3년간 웰다잉 교육에 참여했다.",
+      "detail": "2026년에는 전문·심화 교육을 마친 사회복지사가 다른 복지관에서도 강의했다.",
+      "insight": "이웃 복지관과 강사를 교류하고 수업 뒤 참여자가 가족과 나눈 이야기를 들어 본다.",
+      "source": "한국 · 더팩트",
+      "date": "2026-12-31",
+      "category": "국내외 정책·연구",
+      "url": "https://www.tabview.co.kr/views/view.php?ct=27001&num=260066"
+    },
+    {
+      "title": "공영장례에서 상주를 맡은 시민",
+      "summary": "12월 31일 서울시립승화원 공영장례에 시민 봉사자 4명이 함께했다.",
+      "detail": "한 봉사자가 상주를 맡아 고인을 배웅하는 글을 읽었다.",
+      "insight": "공영장례 봉사 교육에서 추모 글을 읽는 역할과 조문객 맞이를 연습한다.",
+      "source": "한국 · 연합뉴스(김천일보)",
+      "date": "2026-12-31",
+      "category": "비즈니스·현장",
+      "url": "https://www.gcilbo.kr/news/articleView.html?idxno=101362"
+    },
+    {
+      "title": "사별 3개월 뒤에 들은 말, “아직도?”",
+      "summary": "한 여성이 사별 3개월 뒤 세상을 떠난 형제가 그립다고 하자 동료가 “아직도?”라고 물었다.",
+      "detail": "필자는 시간이 지나도 이야기를 들어 주자고 권했다.",
+      "insight": "오늘 그분 이야기를 나눠도 괜찮은지 먼저 묻는다.",
+      "source": "미국 · Psychology Today",
+      "date": "2026-12-30",
+      "category": "가족·생활",
+      "url": "https://www.psychologytoday.com/us/blog/psychology-in-the-real-world/202612/you-dont-have-to-get-over-your-grief-ever"
+    },
+    {
+      "title": "재택 임종 준비, 퇴원 전에 넘겨야 할 정보",
+      "summary": "대한재택의료학회 전문가는 퇴원 전 환자의 통증 양상과 예상 합병증, 사전돌봄계획을 재택의료센터에 전하자고 제안했다.",
+      "detail": "야간·휴일 상담망도 제안했다.",
+      "insight": "퇴원 상담에서 돌봄계획을 전달받는 기관과 연락처를 확인한다.",
+      "source": "한국 · 뉴시스",
+      "date": "2026-12-31",
+      "category": "국내외 정책·연구",
+      "url": "https://www.newsis.com/view/NISX20261230_0003930129"
+    },
+    {
+      "title": "강화군, 퇴원 후 머물 임시 주택 2실 운영 계획",
+      "summary": "강화군은 곧바로 귀가하기 어려운 65세 이상 어르신과 중증장애인 등을 위해 2027년 단기 주택 2실을 운영할 계획이다.",
+      "detail": "최대 3개월간 식사와 목욕 등도 지원한다.",
+      "insight": "퇴원 날짜가 잡히면 임시 거주 신청 대상과 빈방을 확인한다.",
+      "source": "한국 · 복지투데이",
+      "date": "2026-12-31",
+      "category": "국내외 정책·연구",
+      "url": "https://www.bokjitoday.com/news/articleView.html?idxno=21214"
+    },
+    {
+      "title": "서귀포시, 퇴원 후 세탁과 이·미용까지",
+      "summary": "서귀포시는 2027년 통합돌봄 특화사업을 5개에서 9개로 늘릴 계획이다.",
+      "detail": "정서 지원과 이·미용, 세탁을 추가하고 낙상 예방 사업도 추진한다.",
+      "insight": "혼자 하기 어려운 집안일을 적어 통합돌봄 창구에 문의한다.",
+      "source": "한국 · 뉴스프리존",
+      "date": "2026-12-31",
+      "category": "국내외 정책·연구",
+      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726737"
+    },
+    {
+      "title": "장례식장과 금고가 정한 가족 지원 범위",
+      "summary": "속초의료원 장례식장은 12월 22일 금강새마을금고와 협약을 맺었다.",
+      "detail": "회원과 가족에게 시설사용료를 깎아 주고 고인 이송과 근조화환을 제공한다.",
+      "insight": "장례 견적에서 감면되는 항목과 별도 비용을 구분한다.",
+      "source": "한국 · 이코노미스트",
+      "date": "2026-12-31",
+      "category": "비즈니스·현장",
+      "url": "https://www02.economist.co.kr/article/view/ecn202612310036"
+    },
+    {
+      "title": "여주, 방문진료 68건 의뢰·연계",
+      "summary": "여주시보건소는 의원 1곳과 한의원 1곳의 재택의료센터 참여를 이끌었다.",
+      "detail": "통합돌봄 창구를 통해 방문진료 68건을 의뢰·연계했다.",
+      "insight": "의뢰한 뒤 실제 첫 방문일이 정해졌는지도 확인한다.",
+      "source": "한국 · 수도권지역뉴스",
+      "date": "2026-12-31",
+      "category": "비즈니스·현장",
+      "url": "https://www.mp-news.com/news/articleView.html?idxno=77809"
+    },
+    {
+      "title": "후손 없는 이웃을 기억한 마을 사람들",
+      "summary": "원주시 호저면은 12월 30일 후손 없이 세상을 떠나며 시에 재산을 기부한 이들을 기렸다.",
+      "detail": "마을 이장과 지역 단체장 등 40여 명이 제향에 참석했다.",
+      "insight": "마을 기록에 남기고 싶은 이웃의 이야기를 당사자 뜻에 맞게 모은다.",
+      "source": "한국 · 뉴스미터",
+      "date": "2026-12-31",
+      "category": "가족·생활",
+      "url": "https://newsmeter.co.kr/article/1010928"
+    },
+    {
+      "title": "공식 일정 · 집과 디지털 유품 정리 수업",
+      "summary": "일본 하쓰카이치시는 1월 13일 총 8회 중 6번째 인생노트 수업을 연다.",
+      "detail": "빈집 대책과 스마트폰·컴퓨터에 남은 자료 정리를 함께 다룬다.",
+      "insight": "보관을 원하는 사진과 공개하고 싶지 않은 기록을 구분해 둔다.",
+      "source": "일본 · 하쓰카이치시",
+      "date": "2026-12-11",
+      "category": "가족·생활",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/site/kujimasc/141694.html"
+    }
+  ]
+}
