@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20270101",
+      "title": "부산 창업박람회, 퇴직예정자도 관심 고객",
+      "summary": "2월 11~13일 벡스코. 창업·카페 전시, 사전등록 무료·현장 5천원.",
+      "source": "제일좋은전람",
+      "category": "부산 · 창업·B2B",
+      "url": "https://yesexpo.co.kr/register?event=2027-busan-8",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "일본 히로시마, 돌봄기술을 현장에서 비교",
+      "summary": "1월 21~22일 CareTEX. 요양시설용 시스템·센서·로봇 전시 예정.",
+      "source": "토텍 미마모리라이프",
+      "category": "해외 · 돌봄 산업전시",
+      "url": "https://www.totec-mlife.jp/seminar/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "경남픽, 겨울 관광자원 5선 공동 홍보",
+      "summary": "진주 체험·창원 로봇랜드·함안 곶감축제·남해 먹거리·양산 야경.",
+      "source": "한국일보",
+      "category": "경남 · 지역 관광·홍보",
+      "url": "https://www.hankookilbo.com/news/article/A2026123108250000947",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "도쿄 세타가야, 돌봄 직무 체험과 면접",
+      "summary": "1월 27일 21개 법인 참여 예정. 입문 강의, 상담·면접, 복지용구 체험.",
+      "source": "세타가야 복지인재센터",
+      "category": "해외 · 복지 인력·채용",
+      "url": "https://setagaya-jinzai.jp/event/article-20261020152701",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "미국 BOLD, 교육·전시를 한 층에 배치",
+      "summary": "5월 18~21일 팜데저트. 주제별 회의·학습 실습·교류, 1월 등록 예정.",
+      "source": "LeadingAge California",
+      "category": "해외 · 노인서비스 컨퍼런스",
+      "url": "https://s1.goeshow.com/leadingage_ca/annual/2027/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "부산근현대역사관, 전시안내 봉사 모집",
+      "summary": "1월 4~13일 접수. 역사·문화에 관심 있고 꾸준히 활동 가능한 성인.",
+      "source": "부산시",
+      "category": "부산 · 문화관광·자원봉사",
+      "url": "https://www.busan.go.kr/mmch/mdboard/1767937?curPage=1&searchKey=&searchText=&srchBeginDt=2025-12-21&srchEndDt=2026-12-21",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "울산시립미술관, 전시에서 소원카드 쓰기",
+      "summary": "1월 31일까지 작가 협업 로비 전시. 사진 공간·소원카드 상시 운영.",
+      "source": "울산시",
+      "category": "울산 · 미술·참여 체험",
+      "url": "https://ulsan.go.kr/u/rep/bbs/view.do?bbsId=BBS_0000000000000027&dataId=185557&mId=001004003001000000",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "경북 동락관, 개관 10주년 음악회 마무리",
+      "summary": "12월 24일 공연 개최. 지역 성악가·오케스트라, 100분 프로그램.",
+      "source": "경북청년농부포털",
+      "category": "경북 · 지역 문화공연",
+      "url": "https://gbyfarmer.kr/pages/sub.htm?mode=view&mv_data=aWR4PTE5MjM0JnN0YXJ0UGFnZT0mbGlzdE5vPSZ0YWJsZT1jc19iYnNfZGF0YSZjb2RlPW5vdGljZTAwNiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPQ%3D%3D%7C%7C&nav_code=yfa1624608113",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "대구시향, 클래식 입문자도 즐기는 신년회",
+      "summary": "1월 8일 콘서트하우스. 1만~3만원, 왈츠·폴카와 바이올린 협연.",
+      "source": "대구문화예술진흥원",
+      "category": "대구 · 공연·여가",
+      "url": "https://www.dgfca.or.kr/article/REPORT_NEWS/detail/19941",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
+      "date": "20270101",
+      "title": "딜쿠샤, 관람객을 집의 손님으로 초대",
+      "summary": "6월 27일까지 생활사 전시. 기증 유물 19건 네 차례 공개, 앨범·엽서.",
+      "source": "서울역사박물관",
+      "category": "서울 · 생활사·문화전시",
+      "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1002&q_exhSttus=next&seq=20261120192459446&sso=ok",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270101"
+    },
+    {
       "date": "20261231",
       "title": "멜버른, 노후의 선택을 돕는 무료 전시",
       "summary": "3월 12~13일. 70개 이상 기업 예정, 금융·돌봄·디지털 안전 강연.",
