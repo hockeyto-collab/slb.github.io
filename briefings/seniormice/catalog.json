@@ -2,6 +2,96 @@
   "project": "seniormice",
   "entries": [
     {
+      "date": "20270102",
+      "title": "대구 퍼레이드, 실버 부문을 따로 운영",
+      "summary": "5월 29~30일 예정. 경연팀 20명 이상, 실버는 65세 이상 70% 이상.",
+      "source": "대구문화예술진흥원",
+      "category": "대구 · 참여형 지역축제",
+      "url": "https://www.dgfca.or.kr/article/NOTICE/detail/19884",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "부산펫쇼, 경로우대와 사전등록 혜택",
+      "summary": "1월 22~24일 벡스코. 65세 이상 무료 안내, 사전등록 1/21까지 무료.",
+      "source": "부산펫쇼",
+      "category": "부산 · 생활산업 전시",
+      "url": "https://www.pet-show.co.kr/page/page178",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "미국 엔시니타스, 생활전시의 부스 가격 공개",
+      "summary": "2월 20일 3시간 개최. 전시 테이블 375~475달러, 카드 수수료 별도.",
+      "source": "Encinitas Chamber",
+      "category": "해외 · 시니어 소비전시",
+      "url": "https://local.encinitaschamber.com/events/details/live-boldly-live-well-senior-lifestyle-expo-27-14259",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "캘리포니아 RISE, 돌봄과 위기대응 논의",
+      "summary": "2월 23~24일 새크라멘토. 재난대응·주거정책·AI 인사 리스크.",
+      "source": "LeadingAge California",
+      "category": "해외 · 정책·경영회의",
+      "url": "https://www.eventcreate.com/e/rise27",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "진주박물관, 한 사람의 수집이 공공유산으로",
+      "summary": "김용두 기증 30년 기념전. 1월 12일 일부 전시품 교체 예정.",
+      "source": "국립진주박물관",
+      "category": "경남 · 유산·문화전시",
+      "url": "https://jinju.museum.go.kr/kor/html/sub02/0202.html?mng_no=155&mode=V",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "영양 겨울축제, 가족별 선택 체험",
+      "summary": "1월 8~24일. 얼음·눈 체험, 송어낚시와 먹거리·쉼터 안내.",
+      "source": "문화체육관광부",
+      "category": "경북 · 겨울관광·체험",
+      "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=-1&pSeq=12112",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "울산 신년음악회, 가격대별 관람 선택",
+      "summary": "1월 28일 저녁 7시 30분. 좌석 4천~1만원, 일부 할인 대상.",
+      "source": "울산문화예술회관",
+      "category": "울산 · 문화공연",
+      "url": "https://ulsan.go.kr/ucac/art/page.do?cmd=2&mnu_code=mnu001002&per_sn=592&res_cate=ResCateCD_001",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "동작 50플러스, 홈클리닝 실무와 앱 교육",
+      "summary": "12월 22일부터 1월 22일까지 여성 교육생 모집. 현장 응대·앱 실습.",
+      "source": "서울시 50플러스",
+      "category": "서울 · 직무 교육·실습",
+      "url": "https://www.50plus.or.kr/education-detail.do?educationKind=centerEducation&id=79236699&viewCount=12",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "부산 역사관, 1950년대 일상 사진 전시",
+      "summary": "11월 24일~5월 30일. 당시 부산의 생활과 장소를 사진으로 소개.",
+      "source": "부산문화포털 다봄",
+      "category": "부산 · 기억·지역관광",
+      "url": "https://busandabom.net/play/view.nm?lang=ko&menuCd=8&res_no=2026110186&url=play",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "돌곶이, 온라인·방문 접수로 문화 강좌 모집",
+      "summary": "1~3월 11주 프로그램. 음악·미술·공예와 야간 프로그램 안내.",
+      "source": "서울문화포털",
+      "category": "서울 · 반복형 문화교육",
+      "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160570&menuNo=200011",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniormice.html?date=20270102"
+    },
+    {
       "date": "20270101",
       "title": "부산 창업박람회, 퇴직예정자도 관심 고객",
       "summary": "2월 11~13일 벡스코. 창업·카페 전시, 사전등록 무료·현장 5천원.",
