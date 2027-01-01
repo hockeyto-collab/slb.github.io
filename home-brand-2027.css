@@ -1,0 +1,70 @@
+/* SLB 2027 home opener. Existing portrait, copy and routes remain unchanged. */
+@media screen {
+  .institutional.page-home .slb-dashboard-hero {
+    background:linear-gradient(115deg,#fbf7ee 0%,#f5eee2 100%);
+    border:1px solid #e8dfd1;border-radius:9px;min-height:294px;
+    color:#101e37;align-items:center;isolation:isolate;
+  }
+  .institutional.page-home .slb-dashboard-hero::before {content:none}
+  .institutional.page-home .slb-brand-sweep {
+    position:absolute;z-index:-2;right:-1px;bottom:0;width:55%;height:100%;
+    pointer-events:none;overflow:hidden;
+    mask-image:linear-gradient(90deg,transparent 0%,#000 26%);
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 26%);
+  }
+  .institutional.page-home .slb-dashboard-hero picture {
+    z-index:-1;inset:0 0 0 auto;width:39%;overflow:hidden;
+  }
+  .institutional.page-home .slb-dashboard-hero picture img {
+    inset:auto auto 0 50%;height:108%;width:auto;max-width:none;
+    transform:translateX(-50%);object-fit:contain;
+  }
+  .institutional.page-home .slb-dashboard-hero-copy {
+    padding:26px 28px 28px;max-width:69%;
+  }
+  .institutional.page-home .slb-dashboard-byline {
+    color:#233650;font-weight:650;font-size:14px;line-height:1.5;
+    letter-spacing:-.035em;margin:0 0 12px;
+  }
+  .institutional.page-home .slb-dashboard-byline strong {color:#1648c4;font-weight:800}
+  .institutional.page-home .slb-dashboard-hero h1 {
+    color:#101a2e;font-size:clamp(34px,3.75vw,52px);font-weight:850;
+    line-height:1.07;letter-spacing:-.065em;margin:0 0 13px;
+    word-break:keep-all;
+  }
+  .institutional.page-home .slb-dashboard-hero h1 span {color:#1546c9}
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-lede {
+    color:#344151;font-size:15px;line-height:1.55;font-weight:560;
+    letter-spacing:-.035em;max-width:100%;
+  }
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-cta {
+    background:#1546c9;color:white;border-radius:5px;font-weight:750;
+    min-height:44px;margin-top:16px;padding-inline:14px;
+  }
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-cta:is(:hover,:focus-visible) {background:#103299;outline-color:#1546c9}
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-cta:focus-visible {outline-offset:3px}
+  /* Keep the neighboring actual workshop photo as evidence, not decoration. */
+  .slb-front .slb-field {border-radius:9px;background:#f7f3eb}
+}
+@media screen and (min-width:641px) and (max-width:940px) {
+  .institutional.page-home .slb-dashboard-hero {min-height:272px}
+  .institutional.page-home .slb-dashboard-hero h1 {font-size:clamp(36px,5.5vw,48px)}
+}
+@media screen and (max-width:640px) {
+  .institutional.page-home .slb-dashboard-hero {min-height:224px;border-radius:8px;align-items:center}
+  .institutional.page-home .slb-brand-sweep {width:51%;height:100%}
+  .institutional.page-home .slb-dashboard-hero picture {width:36%}
+  .institutional.page-home .slb-dashboard-hero picture img {height:94%;bottom:0;top:auto}
+  .institutional.page-home .slb-dashboard-hero-copy {padding:18px 14px;max-width:67%}
+  .institutional.page-home .slb-dashboard-byline {font-size:12px;margin:0 0 8px;line-height:1.4}
+  .institutional.page-home .slb-dashboard-hero h1 {font-size:clamp(26px,7.65vw,39px);line-height:1.09;margin:0 0 9px}
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-lede {display:block;font-size:12.6px;line-height:1.45;max-width:100%}
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-cta {font-size:12px;min-height:43px;padding:8px 10px;margin-top:11px}
+}
+@media screen and (max-width:360px) {
+  .institutional.page-home .slb-dashboard-hero-copy {padding-inline:11px}
+  .institutional.page-home .slb-dashboard-hero h1 {font-size:clamp(24px,7.45vw,28px)}
+  .institutional.page-home .slb-dashboard-hero picture img {height:86%}
+  .institutional.page-home .slb-dashboard-hero .slb-dashboard-lede {font-size:12px}
+}
+@media print {.slb-brand-sweep {display:none}}
