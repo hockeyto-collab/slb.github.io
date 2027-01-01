@@ -2,6 +2,96 @@
   "project": "nadaum",
   "entries": [
     {
+      "date": "20270102",
+      "title": "시니어 마을에 예술가의 작업실이 들어온다",
+      "summary": "해밀턴 6개월 입주작가 공모, 주 6시간 이상 문 열린 작업실",
+      "source": "Hamilton Arts Council",
+      "category": "캐나다 · 자기다움",
+      "url": "https://theartycrowd.ca/wentworth-heights-residency/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "세탁소에서 시작한 동네 거실은 집으로 옮겨도 이어진다",
+      "summary": "오야마 상설 살롱 2022년 개소, 2025년 이전, 무료 운영",
+      "source": "오야마 상설 살롱",
+      "category": "일본 · 지역사회",
+      "url": "https://sites.google.com/view/mjyaamatane/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "여행과 일상을 직접 찍어 동네에서 상영한다",
+      "summary": "은평노인복지관 15명 제작 영상 발표, 관람 약 50명",
+      "source": "인덕원삼천사복지재단",
+      "category": "한국 · 유산",
+      "url": "https://www.3004.or.kr/community/news.php?boardid=news&idx=4544&mode=view",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "기자단과 실버엔지니어 등 12개 봉사단이 모이다",
+      "summary": "울산 12월 7일 활동 평가회, 봉사단 어르신 70명",
+      "source": "울산광역시노인복지관",
+      "category": "한국 · 자기다움",
+      "url": "https://ulsansenior.org/bbs/board.php?bo_table=gallery&wr_id=5223",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "동아리가 1년 동안 쓸 시간과 공간을 조율한다",
+      "summary": "평택서부노인복지관, 1월 4일~12월 31일 활동 계획",
+      "source": "평택서부노인복지관",
+      "category": "한국 · 취향",
+      "url": "https://www.sbnoin.net/bbs/board.php?bo_table=sub05_01&page=1&wr_id=1472",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "동네 활동센터의 팀이 세대공동 스포츠 축제로",
+      "summary": "1월 17일 AgeWell, 피클볼·소프트배구 등, S$12 등록",
+      "source": "Tour de Care",
+      "category": "싱가포르 · 어울림",
+      "url": "https://www.tourdecare.sg/agewell-championship",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "공예와 보드게임을 마친 뒤 같이 점심을 먹는다",
+      "summary": "가오슝 광염교회 65세 이상 30명, 1~3월 수요일",
+      "source": "광염교회",
+      "category": "대만 · 라이프스타일",
+      "url": "https://event.oursweb.net/w/X8NmZcDW",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "연말 공백에도 동네 식탁과 게임을 연다",
+      "summary": "맨체스터 Inspired Taskforce 무료 겨울 모임 12월 28·30일",
+      "source": "Inspired Taskforce",
+      "category": "영국 · 어울림",
+      "url": "https://www.inspiredtaskforce.co.uk/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "도서관에서 직접 색을 고르고 접시를 꾸민다",
+      "summary": "킹스턴 도서관 55세 이상, 1월 11일 재료 제공",
+      "source": "Kingston Libraries",
+      "category": "호주 · 취향",
+      "url": "https://libraryevents.kingston.vic.gov.au/event?id=280280",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "수요일마다 교회에서 세대가 만나는 약속",
+      "summary": "퀸스 Hollis Avenue Senior Buddy System 12월 30일 일정",
+      "source": "The Ketcham House",
+      "category": "미국 · 지역사회",
+      "url": "https://www.theketchamhouse.org/community/calendar-of-events/upcoming-events/hacc-senior-buddy-system-2026/2026-12-30-10-00",
+      "issue_url": "https://seniorlifebusiness.vercel.app/nadaum.html?date=20270102"
+    },
+    {
       "date": "20270101",
       "title": "은퇴 뒤 배운 재능을 동네에 나눈다",
       "summary": "노노스쿨 9기 20명 모집, 9개월 무료 교육과 정기 봉사",
