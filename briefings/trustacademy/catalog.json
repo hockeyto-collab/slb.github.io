@@ -2,6 +2,33 @@
   "project": "trustacademy",
   "entries": [
     {
+      "date": "20270102",
+      "title": "지갑 속 카드로 집에 남은 동물을 알린다",
+      "summary": "일본 오사카시는 갑작스러운 입원에 대비해 휴대용 안심카드를 배포한다.",
+      "source": "일본 오사카시",
+      "category": "글로벌 트렌드",
+      "url": "https://www.city.osaka.lg.jp/kenko/page/0000616264.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=13"
+    },
+    {
+      "date": "20270102",
+      "title": "돌봄을 맡을 사람과 돈을 관리할 사람",
+      "summary": "미국의 반려동물 신탁 사례로 돌봄 담당자와 수탁자의 역할을 살핀다.",
+      "source": "미국 JP모건",
+      "category": "비즈니스 트렌드",
+      "url": "https://privatebank.jpmorgan.com/nam/en/insights/markets-and-investing/ideas-and-insights/protecting-pets-with-estate-planning",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=13"
+    },
+    {
+      "date": "20270102",
+      "title": "사료 봉투 옆에 두는 한 장의 메모",
+      "summary": "병원과 약, 평소 양육비를 가족이 함께 확인한다.",
+      "source": "일본 상속FP협회",
+      "category": "라이프스타일",
+      "url": "https://inheritancefp.com/column/life-inheritance/parent-pet-care/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/trustacademy.html?issue=13"
+    },
+    {
       "date": "20270101",
       "title": "위임장을 쓰기 전에 은행에 물을 일",
       "summary": "거래 은행에 대리 신청에 필요한 서류를 먼저 묻는다.",
