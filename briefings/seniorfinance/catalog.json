@@ -2,6 +2,96 @@
   "project": "seniorfinance",
   "entries": [
     {
+      "date": "20270102",
+      "title": "방문요양 월 48회, 우리 집도 가능할까",
+      "summary": "올해 3시간 방문요양은 1등급 월 최대 48회, 2등급은 45회까지 이용할 수 있다.",
+      "source": "보건복지부",
+      "category": "돌봄비",
+      "url": "https://www.korea.kr/news/policyNewsView.do?call_from=openData&newsId=148974757",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "영종구 난방비 30만 원, 1월 4일 접수 시작",
+      "summary": "도시가스 미공급 지역의 요건을 갖춘 가구가 대상이다. 에너지바우처 등과 중복 지원되지 않는다.",
+      "source": "영종뉴스",
+      "category": "난방비",
+      "url": "https://www.yeongjong.co.kr/news/articleView.html?idxno=21695",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "실손24가 찾은 진료비, 바로 입금될까",
+      "summary": "1분기 도입 예정인 서비스는 최근 3년의 미청구 추정 진료를 알려 준다. 청구는 별도다.",
+      "source": "뉴스1",
+      "category": "보험금",
+      "url": "https://www.news1.kr/finance/insurance-card/6402782",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "희귀질환 의료비, 자녀 소득을 계속 볼까",
+      "summary": "1월부터 극희귀질환 등 일부는 부양의무자 가구의 소득·재산 기준을 적용하지 않는다.",
+      "source": "질병관리청",
+      "category": "의료비",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977678&pWise=main&pWiseMain=L4",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "폐업한 가게의 빚, 새출발기금 신청 기한 연장",
+      "summary": "신청 기한이 2027년 말까지 연장되고 사업 영위 기간 요건도 넓어진다.",
+      "source": "파이낸셜뉴스",
+      "category": "채무조정",
+      "url": "https://www.fnnews.com/news/202612301538560704",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "늦게 청구한 노령연금, 몇 년 치 받을까",
+      "summary": "노령연금을 뒤늦게 청구하면 청구일에서 거슬러 최근 5년 이내의 급여분을 받는다.",
+      "source": "국민연금공단",
+      "category": "국민연금",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do?menuId=MN24001118",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "부모님 요양으로 따로 산 기간, 동거에 포함될까",
+      "summary": "법정 요양 사유로 떨어져 산 기간은 동거의 연속성을 인정받아도 동거 기간에서 빠진다.",
+      "source": "국세청",
+      "category": "상속세",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7956&mi=6528",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "봉화군 어르신 목욕비 카드, 올해도 충전될까",
+      "summary": "70세 이상 월 7천 원 지원 예산이 올해 본예산에서 빠졌다. 조례 폐지는 입법예고 단계다.",
+      "source": "한국신용신문",
+      "category": "지역 복지",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34468",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "현금을 신발 상자에 넣어 보내라는 기관 전화",
+      "summary": "미국 연방거래위원회가 돈을 보호해 주겠다며 현금을 우편으로 요구하는 사기를 경고했다.",
+      "source": "연방거래위원회",
+      "category": "사기 예방",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "영국 연금크레딧, 놓친 달도 받을 수 있나",
+      "summary": "영국 연금크레딧은 해당 기간 자격을 충족했다면 신청일 전 최대 3개월까지 소급할 수 있다.",
+      "source": "GOV.UK",
+      "category": "해외 연금",
+      "url": "https://www.gov.uk/pension-credit/how-to-claim",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorfinance.html?date=20270102"
+    },
+    {
       "date": "20270101",
       "title": "기초연금 월 38만 원, 언제부터 받을까",
       "summary": "4월부터 소득 하위 30% 어르신의 기초연금이 월 최대 38만 원으로 오른다.",
