@@ -2,6 +2,96 @@
   "project": "agetech",
   "entries": [
     {
+      "date": "20270102",
+      "title": "카카오T로 불러도 배차는 한곳에서",
+      "summary": "인천 반디콜은 1월부터 전 차량의 앱 접수를 공지했다. 전화와 같은 배차망을 쓴다.",
+      "source": "인천 반디콜",
+      "category": "이동·배차",
+      "url": "https://www.intis.or.kr/board?bd_idx=135&casc=desc&cdesc=bd_idx&mcode=nt&pcon=3",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "보청기부터 사면 놓치는 지원금",
+      "summary": "마치다시는 지원 결정 뒤 지정점에서 산 보청기를 지원한다. 진료·검사비는 별도다.",
+      "source": "마치다시",
+      "category": "청각·구매 지원",
+      "url": "https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/hocyouki.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "복약 보조기기, 혼자 쓸 수 있을까",
+      "summary": "복약 보조기기 13종의 사용성 점수가 달랐다. 한 사람이 시험한 기기는 최대 7종이다.",
+      "source": "JMIR HF",
+      "category": "복약·사용성",
+      "url": "https://humanfactors.jmir.org/2026/1/e88989",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "정부24에서 수목원 예약 찾기",
+      "summary": "행정안전부는 정부24 앱 내 지갑에서 제공하는 콘텐츠를 60종으로 확대한다고 밝혔다.",
+      "source": "행정안전부",
+      "category": "공공서비스·여가",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979115&pWise=sub&pWiseSub=R5",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "무료 AI 교실의 개강 조건",
+      "summary": "미키시 고령자복지센터는 1월 19일 60세 이상 주민에게 스마트폰 기본 조작과 생성 AI 입문을 가르칠 예정이다.",
+      "source": "미키시",
+      "category": "여가·AI 교육",
+      "url": "https://www.city.miki.lg.jp/site/koureishafukushicenter/50887.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "안부 전화 뒤 복지관에 갔을까",
+      "summary": "머니투데이는 서울 영등포구에서 매주 AI 안부 전화를 받던 어르신이 복지관 활동에도 참여한 사례를 전했다.",
+      "source": "머니투데이",
+      "category": "AI·사회 참여",
+      "url": "https://www.mt.co.kr/society/2027/01/01/2026123109345610700",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "피부 분석 30초, 상담은 몇 분?",
+      "summary": "CES 2027을 앞두고 소개된 로레알의 셀 바이오프린트는 피부 표면에서 채취한 시료로 노화 관련 단백질을 30초 안에 평가한다고 한다.",
+      "source": "연합뉴스",
+      "category": "생활·피부 관리",
+      "url": "https://www.yna.co.kr/view/AKR20270101017800030?section=industry%2Fall",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "심전도 알림 뒤 누가 확인할까",
+      "summary": "창업진흥원이 CES 2027 출품 예정 기술로 소개한 네스트의 ECG EGG는 착용형 심전도 기기를 활용한다.",
+      "source": "창업진흥원",
+      "category": "웨어러블·치매",
+      "url": "https://www.tmcnet.com/tmcnet/mobile-world-congress/news/2026/12/31/10500632.htm",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "물기가 적으면 청소도 끝났을까",
+      "summary": "미국 전문지 배큠워즈는 기존 사로스 20 플로의 롤러가 사로스 20의 회전 패드보다 물기를 덜 남겼지만 마른 얼룩 제거에는 약했다고 설명했다.",
+      "source": "Vacuum Wars",
+      "category": "주거·청소로봇",
+      "url": "https://vacuumwars.com/ces-2027-preview/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "35번째 탑승에도 카드를 찍는다",
+      "summary": "캐나다 궬프시는 1월 1일부터 한 달에 34회분을 낸 뒤 같은 달에는 카드를 찍고 추가 요금 없이 탈 수 있다고 안내했다.",
+      "source": "궬프시",
+      "category": "교통·요금 상한",
+      "url": "https://guelph.ca/2026/12/2027-changes-for-guelph-transit/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/agetech-20270102.html"
+    },
+    {
       "date": "20270101",
       "title": "반려로봇 제니, 첫 배송은 4월 목표",
       "summary": "사전 주문·대기자가 2만 5천 명을 넘었다. 결제 인원은 공개하지 않았다.",
