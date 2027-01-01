@@ -209,3 +209,142 @@
   .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast .hero-copy a { padding-inline:9px; gap:5px }
 }
 @media print { .slb-field { display:none } }
+
+
+/* 2027 editorial entrance system: warm paper, cobalt accents, real/public artwork.
+   All selectors are restricted to public section mastheads; content and links are unchanged. */
+@media screen {
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast {
+    position:relative;isolation:isolate;overflow:hidden;border:1px solid #e8dfd1;
+    border-radius:9px;background:linear-gradient(115deg,#fbf7ee,#f5eee2);color:#101a2e;
+  }
+  .institutional:is(.page-education,.page-lecture,.page-research) .hero.simple.slb-mast .hero-inner {
+    min-height:192px;padding:22px 30px;
+  }
+  .institutional:is(.page-consulting,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner {
+    min-height:170px;padding:20px 30px;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast .hero-copy {
+    display:block;width:100%;max-width:57%;position:relative;z-index:1;text-align:left;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast h1 {
+    color:#101a2e;font-size:clamp(30px,3.3vw,45px);font-weight:800;line-height:1.12;letter-spacing:-.055em;margin:0;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast h1 span {color:#1546c9}
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast h1 br {display:initial}
+  .institutional:is(.page-consulting,.page-magazine) .hero.simple.slb-mast h1 span {margin-left:0}
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .slb-mast .slb-mast-top {
+    color:#35516c;font-size:14px;font-weight:700;margin:0 0 7px;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine) .hero.simple.slb-mast .hero-copy a {
+    background:#1546c9;color:white;border:0;border-radius:5px;font-weight:750;
+    min-height:44px;margin:10px 0 0;padding:8px 12px;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine) .hero.simple.slb-mast .hero-copy a:is(:hover,:focus-visible) {
+    background:#103299;outline-color:#1546c9;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast::before,
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::before,
+  .institutional.page-home #senior-projects .sp-mast::before {
+    display:block;content:"";position:absolute;inset:0 0 0 auto;width:46%;z-index:-2;
+    background:linear-gradient(130deg,#1546c9,#3976f5);clip-path:polygon(13% 0,100% 0,100% 100%,0 100%);
+    pointer-events:none;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast::after,
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::after,
+  .institutional.page-home #senior-projects .sp-mast::after {
+    content:"";display:block;position:absolute;inset:0 0 0 auto;z-index:-1;width:44%;height:100%;aspect-ratio:auto;
+    clip-path:polygon(13% 0,100% 0,100% 100%,0 100%);pointer-events:none;
+    -webkit-mask-image:none;mask-image:none;
+    background:var(--brand-section-art) var(--brand-section-pos,center) / var(--brand-section-size,cover) no-repeat;
+  }
+  .institutional.page-education .hero.simple.slb-mast {
+    --brand-section-art:url("assets/lecture-global-strategy-workshop.webp");--brand-section-pos:center 44%;
+  }
+  .institutional.page-lecture .hero.simple.slb-mast {
+    --brand-section-art:url("assets/lecture-press-seminar.webp");--brand-section-pos:center 48%;
+  }
+  .institutional.page-consulting .hero.simple.slb-mast {
+    --brand-section-art:url("assets/choi-scenes.webp");--brand-section-pos:right top;--brand-section-size:200% auto;
+  }
+  .institutional.page-research .hero.simple.slb-mast {
+    --brand-section-art:url("assets/research-writing-record.webp");--brand-section-pos:center 87%;
+  }
+  .institutional.page-media .hero.simple.slb-mast {
+    --brand-section-art:url("assets/mbn-bobusang-20261224-portrait.jpg");--brand-section-pos:center 41%;
+  }
+  .institutional.page-magazine .hero.simple.slb-mast {
+    --brand-section-art:url("assets/magazine-marketing.webp");
+  }
+  .institutional.page-magazine .hero.simple.slb-mast::after {
+    background-color:#dce6fa;background-image:url("assets/magazine-business.webp"),url("assets/magazine-marketing.webp");
+    background-size:auto 88%,auto 78%;background-position:61% 50%,93% 50%;background-repeat:no-repeat;
+  }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {
+    position:relative;isolation:isolate;overflow:hidden;border:1px solid #e8dfd1;border-radius:9px;
+    background:linear-gradient(115deg,#fbf7ee,#f5eee2);min-height:136px;padding:18px 25px;gap:5px;
+    --brand-section-art:url("assets/choi-inquiry.webp");--brand-section-pos:center 39%;
+  }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast>span {
+    color:#35516c;font-weight:700;font-size:15px;margin:0;
+  }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a {
+    font-family:Arial,"Noto Sans KR",sans-serif;font-style:normal;font-weight:800;font-size:clamp(30px,3.4vw,45px);
+    letter-spacing:-.05em;color:#1546c9;max-width:58%;line-height:1.13;text-wrap:balance;
+  }
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a:focus-visible {outline:2px solid #1546c9;outline-offset:4px}
+  .institutional.page-home #senior-projects .sp-mast {
+    display:flex;position:relative;isolation:isolate;overflow:hidden;align-items:center;min-height:108px;
+    background:linear-gradient(115deg,#fbf7ee,#f5eee2);border:1px solid #e8dfd1;border-radius:9px;padding:14px 24px;
+    --brand-section-art:url("assets/choi-project-field.webp");--brand-section-pos:center 31%;
+  }
+  .institutional.page-home #senior-projects .sp-mast h2 {
+    color:#101a2e;font-size:clamp(27px,3vw,36px);font-weight:800;line-height:1.2;max-width:55%;
+  }
+  .institutional.page-contact #slb-inquiry .slb-contact-mast {
+    position:relative;isolation:isolate;overflow:hidden;min-height:133px;padding:18px 24px;border:1px solid #e8dfd1;border-radius:9px;
+    background:linear-gradient(115deg,#fbf7ee,#f5eee2);
+  }
+  .institutional.page-contact #slb-inquiry .slb-contact-mast::before {
+    content:"";position:absolute;inset:0 0 0 auto;width:40%;z-index:-2;background:linear-gradient(135deg,#164fe5,#3976f5);
+    clip-path:polygon(45% 0,100% 0,100% 100%,0 100%);pointer-events:none;
+  }
+  .institutional.page-contact #slb-inquiry .slb-contact-mast img {
+    inset:auto auto 0 80%;height:121%;width:auto;max-width:none;object-fit:contain;transform:translateX(-50%);
+  }
+  .institutional.page-contact #slb-inquiry .slb-contact-intro {color:#35516c;font-weight:700;max-width:66%}
+  .institutional.page-contact #slb-inquiry .slb-contact-mast h1 {color:#101a2e;font-weight:800;font-size:clamp(27px,3.2vw,37px);max-width:66%;word-break:keep-all}
+}
+@media screen and (max-width:760px) {
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner {
+    min-height:145px;padding:13px 15px;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast .hero-copy {max-width:65%}
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast h1 {
+    font-size:clamp(22px,6.4vw,29px);line-height:1.13;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .slb-mast .slb-mast-top {font-size:12px;margin-bottom:5px}
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine) .hero.simple.slb-mast .hero-copy a {
+    font-size:13px;min-height:42px;margin-top:9px;padding:7px 9px;
+  }
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast::before,
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::before,
+  .institutional.page-home #senior-projects .sp-mast::before {width:36%}
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast::after,
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::after,
+  .institutional.page-home #senior-projects .sp-mast::after {width:34%}
+  .institutional.page-consulting .hero.simple.slb-mast {--brand-section-size:auto 400%;--brand-section-pos:82% top}
+  .institutional.page-magazine .hero.simple.slb-mast::after {background-image:url("assets/magazine-business.webp");background-size:auto 84%;background-position:70% center}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {min-height:106px;padding:11px 14px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast>span {font-size:12px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a {font-size:clamp(24px,6.5vw,31px);max-width:65%;line-height:1.08;text-wrap:wrap}
+  .institutional.page-home #senior-projects .sp-mast {min-height:82px;padding:10px 14px}
+  .institutional.page-home #senior-projects .sp-mast h2 {font-size:clamp(21px,6vw,27px);max-width:65%}
+  .institutional.page-contact #slb-inquiry .slb-contact-mast {min-height:102px;padding:12px 14px}
+  .institutional.page-contact #slb-inquiry .slb-contact-intro {font-size:12px}
+  .institutional.page-contact #slb-inquiry .slb-contact-mast h1 {font-size:clamp(22px,6vw,28px)}
+}
+@media screen and (max-width:355px) {
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner {padding-inline:11px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a {font-size:22px}
+}
