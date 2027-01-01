@@ -368,3 +368,5 @@
   .institutional.page-home #senior-projects .sp-mast::before {width:34%}
   .institutional.page-home #senior-projects .sp-mast::after {width:32%}
 }
+
+@media screen {.institutional.page-home #senior-projects .sp-mast {flex-direction:row;justify-content:flex-start;align-items:center}}
