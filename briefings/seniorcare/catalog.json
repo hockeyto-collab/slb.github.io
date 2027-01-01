@@ -2,6 +2,96 @@
   "project": "seniorcare",
   "entries": [
     {
+      "date": "20270102",
+      "title": "전북 대설주의보, 귀가 편부터 확인",
+      "summary": "새벽 기준 전북 12개 시·군에 대설주의보가 내려졌다. 밤에도 강한 눈이 예상된다.",
+      "source": "뉴시스",
+      "category": "주말 안전·송영",
+      "url": "https://www.newsis.com/view/NISX20270102_0003932484",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "요양원 57만 8,280원에 식비도 들었나",
+      "summary": "1등급 일반실 30일, 본인부담률 20% 기준이다. 식재료비는 별도다.",
+      "source": "여성경제신문",
+      "category": "시설 수가·인력",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262928",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "1등급 재가급여 월 한도 289만 1,400원",
+      "summary": "복지용구 제외 기준이다. 2등급 월 한도도 268만 2,300원으로 올랐다.",
+      "source": "간호사신문",
+      "category": "재가급여·가족 상담",
+      "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=49848",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "손 씻은 사람과 비누 쓴 사람의 차이",
+      "summary": "공중화장실 성인 관찰 결과 손 씻기는 86.5%, 비누 사용은 47.1%였다.",
+      "source": "머니투데이",
+      "category": "감염관리·환경",
+      "url": "https://www.mt.co.kr/thebio/2026/12/31/2026123016112914536",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "퇴원 뒤 일시보호가 필요한 시흥 가족",
+      "summary": "시흥시는 11개 분야 제공기관 55곳을 선정했다. 일시보호도 상담할 수 있다.",
+      "source": "뉴시스",
+      "category": "지역 연계·퇴원",
+      "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261229_0003927511",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "미국 214가구 개발, 관심 등록은 10명",
+      "summary": "뉴저지 주거단지 운영사가 밝힌 10명은 입주에 관심을 보인 예비 고객이다.",
+      "source": "시니어하우징뉴스",
+      "category": "입주 영업·가동률",
+      "url": "https://seniorhousingnews.com/2026/12/30/distinctive-living-takes-on-200m-renovation-of-campus-formerly-used-by-pfizer/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "담당자 교체 때 기록 수정 권한은 누구에게",
+      "summary": "일본의 돌봄 문서 서비스는 담당자를 바꾸면 새 담당자에게 편집 권한을 넘긴다.",
+      "source": "민나노케어",
+      "category": "돌봄 기술·인계",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000186995.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "국수 한 그릇에 곁들인 반찬은 남았나",
+      "summary": "국수에 달걀을 곁들인 식단을 소개했다. 신장질환은 개별 상담이 필요하다.",
+      "source": "뉴시스",
+      "category": "식사·영양",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930904",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "기차표 예매가 인지활동 교재가 됐다",
+      "summary": "대교의 시니어 교재에는 기차표 예매와 통신비 청구서 읽기가 들어 있다.",
+      "source": "뉴시스",
+      "category": "생활기술·프로그램",
+      "url": "https://www.newsis.com/view/NISX20261229_0003927671",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
+      "date": "20270102",
+      "title": "아이와 함께 만든 장터, 이웃을 돕다",
+      "summary": "영국 요양원 성탄 행사에서 아이들과 입주자가 어울리고 지역 호스피스 기금을 모았다.",
+      "source": "케어UK",
+      "category": "여가·지역 관계",
+      "url": "https://www.careuk.com/news/2026/12/purley-care-home-hosts-christmas-festival-and-raises-over-%C2%A3700-for-charity",
+      "issue_url": "https://seniorlifebusiness.vercel.app/seniorcare.html?date=20270102"
+    },
+    {
       "date": "20270101",
       "title": "인천 체감 영하 20도, 어디서 내릴까",
       "summary": "인천은 오늘 최저 체감온도 영하 20도 안팎이 예상된다. 빙판길에 주의한다.",
