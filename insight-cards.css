@@ -17,3 +17,6 @@
 @media(max-width:560px){.ic-wrap{width:calc(100% - 28px)}.ic-entry{padding:12px;gap:10px}.ic-entry .ic-mark{width:40px;height:40px}.ic-entry .ic-entry-go{font-size:.83rem}.ic-entry small{font-size:.82rem}.ic-entry strong{font-size:1.01rem}.ic-learning-entry{padding:0 14px}.ic-head .ic-wrap{height:58px}.ic-toolbar{top:58px;padding:10px 0 7px}.ic-head nav{gap:8px}.ic-head nav a{font-size:12px}.ic-head nav a:last-child{padding:6px 8px}.ic-logo{font-size:14px}.ic-logo img{width:30px;height:30px}.ic-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding:15px 0}.ic-art{height:205px}.ic-card h2{min-height:unset;font-size:1.35rem}.ic-original{min-height:unset}.ic-hero{padding:25px 0 20px}.ic-filter{font-size:13px;min-height:40px;padding:8px 11px}.ic-filters{gap:6px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}.ic-bottom{display:block;padding:18px}.ic-bottom a{margin-top:10px}.ic-page{padding-bottom:0}}
 
 .ic-card{scroll-margin-top:210px}@media(max-width:560px){.ic-card{scroll-margin-top:190px}}
+
+/* Keep compact filter labels horizontal on narrow phones. The shared SLB bottom navigation supplies its own safe-area spacing. */
+@media(max-width:560px){.ic-filters .ic-filter{flex:0 0 auto;white-space:nowrap}}

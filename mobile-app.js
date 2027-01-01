@@ -104,7 +104,7 @@
   function active(){
     const name=route();
     if(isHome())return location.hash==='#senior-projects'?'projects':'home';
-    if(name==='education.html')return 'education';
+    if(name==='education.html'||name==='insight-cards.html')return 'education';
     if(/^(lecture|media)\.html$/.test(name))return 'media';
     if(/^(consulting|services)\.html$/.test(name))return 'consulting';
     if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine)\.html$/.test(name))return 'research';
