@@ -348,3 +348,23 @@
   .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast .hero-inner {padding-inline:11px}
   .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast a {font-size:22px}
 }
+
+/* Final visual checks: the graphic band spans the masthead; subjects and type stay intact. */
+@media screen {
+  .institutional:is(.page-education,.page-consulting,.page-lecture,.page-research,.page-magazine,.page-media) .hero.simple.slb-mast::before {height:100%;max-height:none}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {
+    --brand-section-pos:center 3%;
+  }
+  .institutional.page-home #senior-projects .sp-mast {
+    justify-content:flex-start;text-align:left;--brand-section-pos:center 0%;
+  }
+  .institutional.page-home #senior-projects .sp-mast h2 {margin:0;text-align:left;align-self:center}
+}
+@media screen and (min-width:761px) {
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast {min-height:151px}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::before {width:39%}
+  .institutional.page-daily .dt[data-edition] .dt-title.slb-daily-mast::after {width:37%}
+  .institutional.page-home #senior-projects .sp-mast {min-height:118px}
+  .institutional.page-home #senior-projects .sp-mast::before {width:34%}
+  .institutional.page-home #senior-projects .sp-mast::after {width:32%}
+}
