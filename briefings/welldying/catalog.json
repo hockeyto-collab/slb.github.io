@@ -2,6 +2,96 @@
   "project": "welldying",
   "entries": [
     {
+      "date": "20270102",
+      "title": "내 장례에 빈소를 원하지 않는 사람은?",
+      "summary": "전국 20~60대 1,500명 중 62.1%가 본인 장례에 빈소를 두고 싶지 않다고 답했다.",
+      "source": "한국 · 세계일보",
+      "category": "국내외 정책·연구",
+      "url": "https://web.segye.com/newsView/20270101506304",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "개인택시 면허 중개 고객을 위한 후불 상조",
+      "summary": "소노스테이션은 개인택시 면허 중개 서비스 KOLA 고객과 가족을 위한 상조 협약을 맺었다.",
+      "source": "한국 · 데일리팝",
+      "category": "비즈니스·현장",
+      "url": "https://www.dailypop.kr/news/articleView.html?idxno=106513",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "엔딩노트에 적는 나의 바람",
+      "summary": "미나토구는 2월 2일 약 24명이 참여하는 무료 강좌를 연다.",
+      "source": "일본 · 도쿄도 미나토구",
+      "category": "가족·생활",
+      "url": "https://www.city.minato.tokyo.jp/sougouchousei/koukaikouza0202-1.html",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "80세 이상 장기요양 인정 비율 32.9%",
+      "summary": "2025년 의료보장 적용 인구 중 장기요양 인정 비율은 70대 6.5%, 80세 이상 32.9%였다.",
+      "source": "한국 · 보험매일",
+      "category": "국내외 정책·연구",
+      "url": "https://www.fins.co.kr/news/articleView.html?idxno=111226",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "요양병원 간병비, 건강보험 적용 추진",
+      "summary": "보건복지부 장관은 신년사에서 요양병원 간병에 건강보험을 적용하는 시범사업을 예고했다.",
+      "source": "한국 · 약업신문",
+      "category": "국내외 정책·연구",
+      "url": "https://www.yakup.com/news/index.html?cat=11&mode=view&nid=337300",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "호스피스 단체가 원격 처방 규정에 이의",
+      "summary": "호스피스 단체 NPHI는 미국 마약단속국의 원격 처방 규정에 이의를 제기하는 소송을 냈다고 밝혔다.",
+      "source": "미국 · NPHI",
+      "category": "국내외 정책·연구",
+      "url": "https://www.nphihealth.org/nphi-files-lawsuit-challenging-dea-rule-that-threatens-access-to-pain-and-symptom-relief-for-hospice-patients/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "산청군, 병원과 약국까지 택시비 지원",
+      "summary": "산청군은 1월부터 이동이 어려운 통합돌봄 대상자에게 경남 지역 병원·약국 택시비를 월 최대 14만 원 지원한다.",
+      "source": "한국 · 경향신문",
+      "category": "비즈니스·현장",
+      "url": "https://www.khan.co.kr/article/202612301125001/amp",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "손뜨개로 마련한 호스피스 후원금",
+      "summary": "세인트자일스 호스피스 병동 부책임자가 직접 뜬 거북이와 새 등을 성탄 장터에서 팔았다.",
+      "source": "영국 · 리치필드라이브",
+      "category": "비즈니스·현장",
+      "url": "https://lichfieldlive.co.uk/crochet-creations-help-raise-funds-for-st-giles-hospice/",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "사후에 남는 일, 누구에게 부탁할까",
+      "summary": "후쿠오카시가 2월 4일 사망 후 필요한 일을 다른 사람에게 맡기는 방법을 소개하는 강좌를 안내했다.",
+      "source": "일본 · 후쿠오카시",
+      "category": "가족·생활",
+      "url": "https://www.city.fukuoka.lg.jp/shicho/koho/shisei/shisei/documents/1-16_20270101_web.pdf#page=14",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
+      "date": "20270102",
+      "title": "자필 유언장, 주소는 어디에 썼나",
+      "summary": "유언장 본문에 주소가 없고 봉투에 주소가 적힌 상담 사례가 소개됐다.",
+      "source": "한국 · 뉴시스",
+      "category": "가족·생활",
+      "url": "https://www.newsis.com/view/NISX20261230_0003928708",
+      "issue_url": "https://seniorlifebusiness.vercel.app/welldying-20270102.html"
+    },
+    {
       "date": "20270101",
       "title": "복지관을 오가며 웰다잉을 가르치는 사회복지사",
       "summary": "전국 노인복지관 50곳이 3년간 웰다잉 교육에 참여했다.",
