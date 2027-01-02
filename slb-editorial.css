@@ -444,3 +444,23 @@
   .institutional.page-daily .dt .dt-project-cards .dt-project-private p {font-size:12px}
   .institutional.page-home .slb-dashboard-latest .slb-research-card .slb-research-fields a {font-size:12px;min-height:32px;padding:3px 7px}
 }
+
+/* Private research shortcuts: labels only; authorization stays at the destination. */
+@media screen {
+  .institutional.page-daily .dt .dt-project-cards .dt-project-private {display:block}
+  .institutional.page-daily .dt .dt-project-cards .dt-project-private h3 {margin:0 0 7px}
+  .slb-private-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;min-width:0}
+  .slb-private-grid a {display:flex;align-items:center;gap:8px;min-height:43px;padding:7px 10px;min-width:0;box-sizing:border-box;border:1px solid #d6dfe9;border-radius:6px;background:#f0f3f8;color:#253e56;font-size:15px;font-weight:700;line-height:1.35;text-decoration:none;word-break:keep-all}
+  .slb-private-grid a .slb-private-lock {flex:0 0 17px;color:#64768d}
+  .slb-private-grid a .slb-private-arrow {margin-left:auto;color:#64768d;font-size:23px;line-height:1;flex:0 0 auto}
+  .slb-private-grid a:is(:hover,:focus-visible) {background:#fff;border-color:#315dc8;color:#1846a5;text-decoration:none;outline-offset:2px}
+  .slb-private-grid a:focus-visible {outline:2px solid #315dc8}
+  .institutional.page-home .slb-research-card .slb-home-private {display:block}
+  .slb-home-private>.slb-private-grid {grid-template-columns:repeat(4,minmax(0,1fr));margin-top:7px}
+  .slb-home-private .slb-private-grid a {font-size:13px;min-height:36px;padding:5px 8px;gap:5px}
+}
+@media screen and (max-width:640px) {
+  .slb-private-grid,.slb-home-private>.slb-private-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+  .slb-private-grid a,.slb-home-private .slb-private-grid a {min-height:43px;font-size:14px;padding:6px 8px;gap:6px}
+}
+@media print {.slb-private-grid {display:none!important}}
