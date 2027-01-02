@@ -1,3 +1,6 @@
 # This repository publishes public pages only. Sensitive document assets belong in the authenticated server, not here (including encrypted copies).
 /assets/insnews-04-*.bin
 /assets/education-profile-*.bin
+
+# PNU student PDF is stored in private Vercel Blob, never public GitHub Pages.
+/assets/education/pnu-lifecare-2027.pdf

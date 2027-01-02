@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/assets/education/pnu-lifecare-2027.pdf",
+      "destination": "/api/pnu-course-material"
+    },
+    {
       "source": "/dear-senior/media/script.woff",
       "destination": "https://hockeyto-collab.github.io/dear-senior/media/script.woff"
     },
