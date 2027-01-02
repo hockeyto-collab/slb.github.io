@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/assets/education/pnu-lifecare-2027.pdf",
-      "destination": "/api/pnu-course-material"
+      "destination": "https://slb-course-access.vercel.app/api/pnu-course-material"
     },
     {
       "source": "/dear-senior/media/script.woff",
