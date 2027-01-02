@@ -53,9 +53,24 @@
         "url": "https://www.50plus.or.kr/education-detail.do?educationKind=centerEducation&id=79236699&viewCount=12"
       }
     ],
-    "tags": [],
-    "images": [],
-    "alt": {}
+    "tags": [
+      "#시니어트렌드",
+      "#중장년일자리",
+      "#홈클리닝",
+      "#동작50플러스센터",
+      "#직무교육",
+      "#최학희"
+    ],
+    "images": [
+      "cover",
+      "comic",
+      "summary"
+    ],
+    "alt": {
+      "cover": "밝은 베란다에서 홈클리닝 매니저가 휴대전화를 들여다본다.",
+      "comic": "베란다 바닥을 닦을지 고객과 상의한 매니저가 퇴근길 버스에서 두 번째 일감을 생각한다.",
+      "summary": "동작50플러스센터 홈클리닝 교육. 여성 10명 무료 선착순 모집. 2027년 1월 22일 접수 마감, 1월 26일 오후 1시부터 6시까지 교육."
+    }
   },
   {
     "id": "20270102-canteen",
