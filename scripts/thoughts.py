@@ -256,10 +256,10 @@ def permalink(a, index):
 <link rel="stylesheet" href="institutional.css?v=20261212-1">
 <link rel="stylesheet" href="daily-entry.css?v=20261218">
 <link rel="stylesheet" href="daily.css?v=20261218">
-<link rel="stylesheet" href="thoughts.css?v=20261230-sync">
+<link rel="stylesheet" href="thoughts.css?v=20270102-reading">
 <script defer src="assets/analytics-config.js?v=20261201-ga4"></script>
 <script defer src="assets/site-analytics.js?v=20261226-original"></script>
-<script defer src="thoughts.js?v=20261226-original"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
+<script defer src="thoughts.js?v=20270102-reading"></script><link rel="stylesheet" href="inquiry.css?v=20261222"/>
 <!-- SLB mobile navigation -->
 <link rel="stylesheet" href="mobile-app.css?v=20261222-dashboard">
 <script defer src="mobile-app.js?v=20261225-project-art"></script>
@@ -311,7 +311,7 @@ def read_originals():
 
 
 def version_assets(src):
-    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20261230-sync", src)
+    return re.sub(r"(thoughts\.(?:css|js))\?v=[^\"']+", r"\1?v=20270102-reading", src)
 
 
 def approved_thoughts():
@@ -332,7 +332,7 @@ def sync_views(articles=None):
         raise ValueError("No approved thoughts")
     index = version_assets(replace_block(read("index.html"), teaser(latest)))
     if 'src="thoughts.js?' not in index:
-        index = index.replace('</head>', '<script defer src="thoughts.js?v=20261230-sync"></script>\n</head>', 1)
+        index = index.replace('</head>', '<script defer src="thoughts.js?v=20270102-reading"></script>\n</head>', 1)
     daily = version_assets(replace_block(read("daily.html"), panel(latest)))
     output = {
         "index.html": index,

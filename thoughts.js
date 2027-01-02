@@ -52,11 +52,11 @@
         }
       } catch { /* Keep the working static card. */ }
     }
-    if (!feature) return;
+    if (!feature && !$('#rd-previous')) return;
   }
 
   const rolling = !document.body.classList.contains('th-page') && /(?:^|\/)daily\.html$/.test(location.pathname);
-  if (rolling && newerThan(latest, feature.dataset.id, feature.querySelector('.th-meta time')?.dateTime)) {
+  if (rolling && feature && newerThan(latest, feature.dataset.id, feature.querySelector('.th-meta time')?.dateTime)) {
     try {
       const response = await fetch('thought-' + latest.id + '.html', {cache:'no-cache'});
       const doc = response.ok ? new DOMParser().parseFromString(await response.text(), 'text/html') : null;
@@ -98,6 +98,12 @@
       }
     } catch { /* Keep the working static feature and archive. */ }
   }
+
+  feature?.querySelectorAll('.th-full').forEach(detail => {
+    detail.addEventListener('toggle', () => {
+      detail.querySelector('summary').textContent = detail.open ? '단상 전문 접기' : '단상 전문 펼쳐보기';
+    });
+  });
 
   function setupDialog(dialog) {
     if (!dialog || typeof dialog.showModal !== 'function') return null;
@@ -196,88 +202,171 @@
     }
   }
 
-  const archive = $('#th-archive');
-  if (!archive) return;
+  // The featured essay is already readable. Show earlier essays in groups of five.
+  const archive = $('#th-archive'), homeList = $('#rd-previous');
+  if (!archive && !homeList) return;
   function compact(value) {
     return value.normalize('NFC').toLowerCase().replace(/(\d)[년월일]/g, '$1').replace(/[\s./-]+/g, '');
   }
-  // Brunch posts, in-house research and standalone originals share a reading list.
-  function bindArchive([essays, research, originals, sns]) {
-    const seen = new Set([feature.dataset.id]), others = [];
-    const dated = $('.dt-top .dt-latest') && $('main[data-edition]');
-    for (const item of [...research, ...sns, ...originals, ...essays]) {
-      if (!item || seen.has(String(item.id)) || (dated && item.date > dated.dataset.edition) ||
-          !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || typeof item.title !== 'string' ||
-          typeof item.summaryTitle !== 'string') continue;
-      const slug = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
-      if (slug ? slug[2] !== item.date.replace(/-/g, '') : !/^[1-9]\d*$/.test(String(item.id))) continue;
-      const original = item.source === 'original', social = item.source === 'sns';
-      if ((original || social) && !slug) continue;
-      const report = Boolean(slug && !original && !social);
-      seen.add(String(item.id));
-      const tags = Array.isArray(item.tags) ? item.tags : [];
-      const thumbnail = report ? slug[2] + '-' + slug[1] + '/share.jpg' : item.id + '/cover.webp';
-      const kind = social ? 'SNS 단상' : report ? '한 장 리서치' : '';
-      others.push({...item, thumbnail, kind, report, key: compact([item.title, item.summaryTitle, item.date, kind, ...tags].join(' '))});
-    }
-    others.sort((a,b) => b.date.localeCompare(a.date) || Number(/^\d+$/.test(String(b.id))) - Number(/^\d+$/.test(String(a.id))) || (Number(b.id) - Number(a.id) || String(b.id).localeCompare(String(a.id))));
-    if (!others.length) return;
-    const input = $('#th-query'), list = $('#th-list'), more = $('#th-more'), count = $('#th-count');
-    const batch = 15;
+  function button(id, label, target) {
+    const b = document.createElement('button');
+    b.id = id;
+    b.type = 'button';
+    b.textContent = label;
+    b.setAttribute('aria-controls', target.id);
+    return b;
+  }
+  const batch = 5;
+  function readingList(list, entries, input, toggle, more, count, expanded) {
     let limit = batch;
-    const firstReport = others.findIndex(item => item.report);
-    if (location.hash === '#thought-research') limit = Math.max(limit, firstReport + 1);
+    const controls = document.createElement('div');
+    controls.className = 'th-controls';
+    const fold = button('th-fold', '목록 접기', list);
+    const pane = homeList || document.createElement('div');
+    if (!homeList) {
+      pane.id = 'th-pane';
+      list.before(pane);
+      pane.append(list);
+    }
+    controls.append(more, fold);
+    pane.append(controls);
+    toggle.setAttribute('aria-controls', pane.id);
     function draw() {
-      // Treat a spaced date as one search term so "20" cannot match the year 2026.
-      const query = input.value.trim().replace(/(\d)\s*([년월./-])\s*(?=\d)/g, '$1$2');
+      const query = (input?.value || '').trim().replace(/(\d)\s*([년월./-])\s*(?=\d)/g, '$1$2');
       const tokens = query.split(/\s+/).map(compact);
-      const hits = others.filter(item => tokens.every(term => item.key.includes(term)));
+      const hits = entries.filter(item => tokens.every(term => item.key.includes(term)));
+      const shown = Math.min(limit, hits.length);
+      toggle.setAttribute('aria-expanded', String(expanded));
+      toggle.textContent = expanded ? '단상 접기' : (homeList ? '단상 모아보기' : '단상 펼치기');
+      pane.hidden = !expanded;
+      if (!expanded) { count.textContent = '총 ' + hits.length + '편'; return; }
       const fragment = document.createDocumentFragment();
-      for (const item of hits.slice(0, limit)) {
-        const a = document.createElement('a'), thumb = document.createElement('img');
-        const info = document.createElement('div'), time = document.createElement('time');
-        const title = document.createElement('b'), summary = document.createElement('span');
+      for (const item of hits.slice(0, shown)) {
+        const a = document.createElement('a'), time = document.createElement('time');
+        const title = document.createElement('b');
         a.href = 'thought-' + item.id + '.html';
-        thumb.loading = 'lazy';
-        thumb.alt = '';
-        thumb.src = 'thoughts/' + item.thumbnail;
         time.dateTime = item.date;
         time.textContent = item.date.replace(/-/g, '. ');
         title.textContent = item.title;
-        summary.textContent = item.summaryTitle;
-        info.append(time);
-        if (item.kind) {
-          const kind = document.createElement('small');
-          kind.textContent = item.kind;
-          info.append(kind);
-          if (item.report) a.className = 'th-research';
-          if (item === others[firstReport]) a.id = 'thought-research';
+        if (homeList) {
+          a.append(time, title);
+        } else {
+          const frame = document.createElement('div'), thumb = document.createElement('img');
+          const info = document.createElement('div'), summary = document.createElement('span');
+          frame.className = 'th-thumb';
+          thumb.loading = 'lazy';
+          thumb.alt = '';
+          thumb.src = 'thoughts/' + item.id + '/cover.webp';
+          frame.append(thumb);
+          summary.textContent = item.summaryTitle;
+          info.append(time, title, summary);
+          a.append(frame, info);
         }
-        info.append(title, summary);
-        const frame = document.createElement('div');
-        frame.className = 'th-thumb';
-        frame.append(thumb);
-        a.append(frame, info);
         fragment.append(a);
       }
       if (!hits.length) fragment.append('검색 결과가 없습니다. 다른 단어나 날짜를 입력해 보세요.');
       list.replaceChildren(fragment);
-      more.hidden = hits.length <= limit;
-      count.textContent = '단상 ' + hits.length + '편 중 ' + Math.min(limit, hits.length) + '편 표시';
+      more.hidden = shown >= hits.length;
+      more.textContent = Math.min(batch, hits.length - shown) + '편 더 보기';
+      count.textContent = hits.length + '편 중 ' + shown + '편';
     }
-    input.addEventListener('input', () => { limit = batch; draw(); });
+    function collapse() {
+      expanded = false;
+      limit = batch;
+      draw();
+      toggle.focus({preventScroll:true});
+      toggle.scrollIntoView({block:'nearest'});
+    }
+    input?.addEventListener('input', () => { expanded = true; limit = batch; draw(); });
     more.addEventListener('click', () => {
       const start = limit;
       limit += batch;
       draw();
       list.children[start]?.focus();
     });
+    fold.addEventListener('click', collapse);
+    toggle.addEventListener('click', () => {
+      if (expanded) collapse();
+      else { expanded = true; draw(); }
+    });
+    function reveal() {
+      if (archive && location.hash === '#th-archive') {
+        expanded = true;
+        draw();
+        archive.scrollIntoView({block:'start'});
+      }
+    }
+    if (archive) {
+      archive.hidden = false;
+      window.addEventListener('hashchange', reveal);
+      document.querySelectorAll('a[href="#th-archive"]').forEach(a => a.addEventListener('click', reveal));
+    }
     draw();
-    archive.hidden = false;
-    if (location.hash === '#thought-research') $('#thought-research')?.scrollIntoView();
+    reveal();
+  }
+
+  const dated = $('.dt-top .dt-latest') && $('main[data-edition]');
+  const current = feature?.dataset.id || home?.getAttribute('href')?.match(/thought-([^/]+)\.html$/)?.[1];
+  const seen = new Set([String(current)]);
+  const older = [];
+  function collect(items) {
+    for (const item of items) {
+      if (!item || seen.has(String(item.id)) || (dated && item.date > dated.dataset.edition) ||
+          !/^\d{4}-\d{2}-\d{2}$/.test(item.date) || typeof item.title !== 'string' ||
+          typeof item.summaryTitle !== 'string') continue;
+      const slug = /^([a-z][a-z0-9-]*)-(\d{8})$/.exec(item.id);
+      if (slug ? slug[2] !== item.date.replace(/-/g, '') || !['original','sns'].includes(item.source)
+               : !/^[1-9]\d*$/.test(String(item.id))) continue;
+      seen.add(String(item.id));
+      const tags = Array.isArray(item.tags) ? item.tags : [];
+      older.push({...item, key:compact([item.title,item.summaryTitle,item.date,...tags].join(' '))});
+    }
+  }
+  collect(indices[0] || []);
+  collect(indices[1] || []);
+  if (homeList) {
+    if (older.length) {
+      const toggle = button('rd-open', '단상 모아보기', homeList);
+      toggle.className = 'rd-more';
+      $('#rd-open').replaceWith(toggle);
+      const count = document.createElement('span'), list = document.createElement('div');
+      count.setAttribute('role', 'status');
+      list.id = 'rd-list';
+      homeList.append(count, list);
+      readingList(list, older.sort(compare), null, toggle, button('rd-more', '', list), count, false);
+    }
+    return;
   }
   const [research, sns] = await Promise.all([
     readIndex('thoughts/research.json'), readIndex('thoughts/sns.json')
   ]);
-  bindArchive([indices[0] || [], research || [], indices[1] || [], sns || []]);
+  collect(sns || []);
+  if (older.length) {
+    const list=$('#th-list'), count=$('#th-count'), more=$('#th-more');
+    const toggle = button('th-toggle', '단상 접기', list);
+    const bar = document.createElement('div');
+    bar.className = 'th-list-summary';
+    $('#th-archive-title').textContent = '다른 단상';
+    count.classList.remove('visually-hidden');
+    more.setAttribute('aria-controls',list.id);
+    list.before(bar);
+    bar.append(count, toggle);
+    readingList(list,older.sort(compare),$('#th-query'),toggle,more,count,true);
+  }
+  // Preserve the one-page research links without counting them as personal essays.
+  const reports = $('#rd-reports') || document.createElement('div');
+  for (const item of (research || [])) {
+    if (!item || !/^[a-z][a-z0-9-]*-\d{8}$/.test(item.id) || seen.has(String(item.id)) ||
+        typeof item.title !== 'string' || (dated && item.date > dated.dataset.edition)) continue;
+    const a=document.createElement('a');
+    a.href='thought-'+item.id+'.html';
+    a.textContent='한 장 리서치 · '+item.title;
+    reports.append(a);
+  }
+  if (reports.childElementCount) {
+    if (!reports.isConnected) archive.after(reports);
+    reports.className='rd-reports';
+    reports.firstElementChild.id='thought-research';
+    if (location.hash === '#thought-research') reports.firstElementChild.scrollIntoView();
+  }
 })();

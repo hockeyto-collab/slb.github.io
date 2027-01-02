@@ -107,7 +107,7 @@
     if(name==='education.html'||name==='insight-cards.html')return 'education';
     if(/^(lecture|media)\.html$/.test(name))return 'media';
     if(/^(consulting|services)\.html$/.test(name))return 'consulting';
-    if(/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine)\.html$/.test(name))return 'research';
+    if(/^(daily(?:-\d+)?|thought-[\w-]+|blog(?:-[\w-]+)?|publication|magazine)\.html$/.test(name))return 'research';
     if(/^(agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?|trustacademy)\.html$/.test(name))return 'projects';
     return '';
   }
@@ -138,7 +138,7 @@
   // instead of link text or order. The original inline SVG remains the fallback.
   const artwork = new Map(Object.entries({
     'education.html':'education','consulting.html':'consulting','lecture.html':'lecture',
-    'daily.html':'daily','daily.html#thoughts':'pen','#senior-projects':'projects',
+    'daily.html':'daily','daily.html#project-research':'daily','blog.html':'books','#blog':'books','#project-research':'research','briefings/index.html':'report','daily.html#thoughts':'pen','#senior-projects':'projects',
     'publication.html':'books','magazine.html':'magazine','media.html':'media','contact.html':'mail',
     '#thoughts':'pen','#th-archive':'folder','#briefing':'question','#brief':'report',
     '#archive':'calendar','#shelf':'library',
@@ -219,7 +219,7 @@
   if(dailyGrid&&/^daily(?:-\d+)?\.html$/.test(route())){
     const nav=document.createElement('nav');nav.className='slb-context-nav slb-research-shortcuts';nav.setAttribute('aria-label','연구·저서 및 매거진');
     nav.style.gridColumn='1/-1';nav.style.width='100%';nav.style.margin='0';
-    for(const [label,href] of [['연구·저서','publication.html'],['리서치 매거진','magazine.html']]){
+    for(const [label,href] of [['단상 모아보기','#th-archive'],['연구 서가','#shelf'],['연구·저서','publication.html'],['리서치 매거진','magazine.html']]){
       const a=document.createElement('a');a.href=href;a.textContent=label;nav.append(a);
     }
     dailyGrid.after(nav);
@@ -228,7 +228,7 @@
     document.body.classList.add('slb-project-page');
   }
   // A single quiet inquiry route on long editorial/project pages.
-  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|publication|magazine|media|agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
+  const researchPage=/^(daily(?:-\d+)?|thought-[\w-]+|blog(?:-[\w-]+)?|publication|magazine|media|agetech(?:-\d+)?|seniormice|nadaum|seniorcare(?:-\d+)?|seniorfinance(?:-\d+)?|welldying(?:-\d+)?)\.html$/.test(route());
   const main=document.querySelector('main');
   if(researchPage&&main&&!document.querySelector('.ask-service-end, .home-inquiry, #consult')){
     const inquiry=document.createElement('aside');

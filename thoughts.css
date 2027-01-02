@@ -218,3 +218,21 @@
 
 /* One chronological list for all authored reflections. */
 #th-list{grid-template-columns:minmax(0,1fr);gap:0}
+
+/* Accessible archive controls also work on previously published permalinks. */
+#th-archive,#thought-research{scroll-margin-top:100px}
+#th-archive .th-list-summary,#th-archive .th-controls,#rd-previous .th-controls{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:12px 0 0}
+#th-archive .th-list-summary{justify-content:space-between;margin-top:6px}
+#th-count,#rd-previous span[role=status]{font-size:14px;color:#536678}
+#th-archive .th-controls button,#th-archive #th-toggle,#rd-previous button{
+  font:inherit;font-size:15px;font-weight:650;padding:8px 18px;margin:0;line-height:1.4;
+  min-height:44px;border-radius:6px;border:1px solid #b8cbc8;background:white;color:#09574f;cursor:pointer}
+#th-archive #th-more,#rd-previous #rd-more{background:#135d55;border-color:#135d55;color:#fff}
+#th-archive #th-toggle{border:0;background:transparent;padding-right:0}
+#th-archive #th-toggle::after,#rd-open[aria-expanded]::after{content:'';display:inline-block;width:7px;height:7px;margin:0 2px 3px 9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg)}
+#th-archive #th-toggle[aria-expanded=true]::after,#rd-open[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:-1px}
+#th-archive button:hover,#rd-previous button:hover{text-decoration:underline;text-underline-offset:3px}
+#th-archive #th-list{margin-top:0}
+.rd-reports{grid-column:1/-1}
+.rd-reports a{display:block;font-size:16px;font-weight:650;padding:13px 0;color:#1b455e;line-height:1.55}
+.rd-reports a:hover{text-decoration:underline}

@@ -112,7 +112,7 @@ if latest:
     if latest_essay:
         index=version_assets(replace_block(index,teaser(latest_essay)))
         if 'src="thoughts.js?' not in index:
-            index=index.replace('</head>', '<script defer src="thoughts.js?v=20261230-sync"></script>\n</head>', 1)
+            index=index.replace('</head>', '<script defer src="thoughts.js?v=20270102-reading"></script>\n</head>', 1)
     save('index.html',index)
 render(False)
 sitemap=Path('sitemap.xml').read_text()
